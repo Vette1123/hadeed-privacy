@@ -26,7 +26,7 @@ page builder and SEO gate. A change to the shared look goes into all four.
 | `partials/` | The shared look: theme (Hadeed's iron-and-copper palette), the one header, both footers, language and theme switches. `node scripts/build-pages.mjs` fills them into `index.html` and `404.html`. |
 | `scripts/check-site.mjs` | The SEO gate: unique titles, descriptions and canonicals, lengths, og/twitter tags, JSON-LD parses, reciprocal hreflang, internal links resolve. |
 | `scripts/build-sitemap.mjs`, `sitemap.xml`, `lastmod.json` | Every indexable page at its canonical URL, dated from `lastmod.json`, which the lastmod workflow writes from git. |
-| `.github/workflows/` | `deploy-portfolio.yml` rebuilds mohamedgado.com on push (`CF_DEPLOY_HOOK` secret), `indexnow.yml` pings changed pages, `lastmod.yml` dates them. |
+| `.github/workflows/` | `deploy-portfolio.yml` rebuilds mohamedgado.com on push (`CF_DEPLOY_HOOK` secret), `lastmod.yml` dates them. |
 | `404.html` | Sends a wrong path back to the site. |
 | `review/` | Store-review material, not indexed (`robots.txt`). |
 
