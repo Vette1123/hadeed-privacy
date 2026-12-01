@@ -3,7 +3,7 @@
 // and every page's JSON-LD sameAs are checked against this list (scripts/partials.test.mjs).
 // who: 'app' goes in the MobileApplication sameAs, who: 'owner' in the Person's.
 export const SOCIAL = [
-  { key: 'tiktok', who: 'owner', url: 'https://www.tiktok.com/@vetteop' },
+  { key: 'tiktok', who: 'gaming', url: 'https://www.tiktok.com/@vetteop' },
   { key: 'x', who: 'owner', url: 'https://x.com/Sadge1996' },
   { key: 'linkedin', who: 'owner', url: 'https://www.linkedin.com/in/mgado' },
 ];
