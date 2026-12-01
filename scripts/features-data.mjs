@@ -29,6 +29,7 @@ export const FEATURES = [
         'Your week starts on the day you choose.',
       ],
       faq: [
+        ['Is Hadeed a gym app or a home workout app?', 'Both. Pick the gym or home and Hadeed writes the week for where you train. It is free, has no ads, and works offline.'],
         ['How many days a week can I plan?', 'Any number from one to seven, at the gym or at home. Hadeed builds the week around the days you pick.'],
         ['Does the plan include sets, reps and rest?', 'Yes. Each day comes with its moves, sets, reps and rest written in, plus a warm-up and a cool-down.'],
         ['Can I see how my weeks have gone?', 'Yes. The week view marks each day done, part done or still to come, with six weeks of history.'],
@@ -49,6 +50,7 @@ export const FEATURES = [
         'يبدأ أسبوعك من اليوم الذي تختاره.',
       ],
       faq: [
+        ['هل حديد تطبيق للجيم أم لتمارين البيت؟', 'للاثنين. اختر الجيم أو البيت فيكتب حديد الأسبوع لمكان تدريبك. مجاني وبلا إعلانات ويعمل دون إنترنت.'],
         ['كم يومًا في الأسبوع أستطيع أن أخطط؟', 'أي عدد من يوم إلى سبعة، في الجيم أو في البيت. يبني حديد الأسبوع حول الأيام التي تختارها.'],
         ['هل تتضمن الخطة المجموعات والتكرارات والراحة؟', 'نعم. كل يوم يأتي بتمارينه ومجموعاته وتكراراته وراحته مكتوبة، مع إحماء وتهدئة.'],
         ['هل أرى كيف مضت أسابيعي؟', 'نعم. يعرض الأسبوع كل يوم مكتملًا أو جزئيًا أو لم يحن بعد، مع سجل ستة أسابيع.'],
