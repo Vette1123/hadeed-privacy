@@ -38,7 +38,7 @@ test('a page with an FAQ says so in JSON-LD, with the same questions it shows', 
 
 // Rafiq's page depth: an offline section and four questions, in the page and in its FAQ schema.
 // The built pages on disk are checked too, so a data change that was never rebuilt fails here.
-test('every feature page carries the offline section and every FAQ answer plus the shared one', async () => {
+test('every feature page carries the offline section and every FAQ answer', async () => {
   const fs = await import('node:fs');
   const built = buildAll();
   for (const f of FEATURES) {
@@ -46,7 +46,7 @@ test('every feature page carries the offline section and every FAQ answer plus t
       const file = lang === 'ar' ? `features/${f.slug}.html` : `features/en/${f.slug}.html`;
       for (const html of [built.get(file), fs.readFileSync(new URL(`../${file}`, import.meta.url), 'utf8')]) {
         assert.ok(html.includes(`<h2>${f[lang].offline.h}</h2>`), `${file}: offline section`);
-        assert.equal((html.match(/"@type":\s*"Question"/g) || []).length, f[lang].faq.length + 1, `${file}: FAQ schema`);
+        assert.equal((html.match(/"@type":\s*"Question"/g) || []).length, f[lang].faq.length, `${file}: FAQ schema`);
       }
     }
   }
