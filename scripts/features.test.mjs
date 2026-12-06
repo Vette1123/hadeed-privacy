@@ -63,3 +63,23 @@ test('the hero shot loads first and reserves its real size', () => {
     assert.doesNotMatch(img, /loading="lazy"/, `${file}: hero must not be lazy`);
   }
 });
+
+// Thin pages were crawled and declined ("Crawled - currently not indexed"): every built feature
+// page keeps real depth in <main>. Reads the files on disk, so an unbuilt data change fails too.
+export const mainWords = (html) => {
+  const main = html.match(/<main>([\s\S]*?)<\/main>/)?.[1] ?? '';
+  const text = main.replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/g, ' ');
+  return text.split(/\s+/).filter(Boolean).length;
+};
+
+test('every feature page has enough real text in <main> to be worth indexing', async () => {
+  const fs = await import('node:fs');
+  const min = { en: 700, ar: 550 };
+  for (const f of FEATURES) {
+    for (const lang of ['ar', 'en']) {
+      const file = lang === 'ar' ? `features/${f.slug}.html` : `features/en/${f.slug}.html`;
+      const words = mainWords(fs.readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'));
+      assert.ok(words >= min[lang], `${file}: ${words} words in <main>, needs ${min[lang]}`);
+    }
+  }
+});

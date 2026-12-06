@@ -49,6 +49,18 @@ ${c.points.map((p) => `          <li>${esc(p)}</li>`).join('\n')}
       </section>
 
       <section class="sec">
+        <h2>${esc(ui.howH)}</h2>
+        <ol class="how">
+${c.how.map((p) => `          <li>${esc(p)}</li>`).join('\n')}
+        </ol>
+      </section>
+
+${c.sections.map(([h, p]) => `      <section class="sec">
+        <h2>${esc(h)}</h2>
+        <p>${esc(p)}</p>
+      </section>`).join('\n\n')}
+
+      <section class="sec">
         <h2>${esc(c.offline.h)}</h2>
         <p>${esc(c.offline.p)}</p>
       </section>
@@ -72,6 +84,11 @@ function hubPage(lang) {
   const altLang = lang === 'ar' ? 'en' : 'ar';
   const trail = [[ui.brand, BASE], [ui.features, url]];
   const body = `${head(lang, ui, { trail: [trail[0], [ui.features]], h1: ui.hubH1, lede: ui.hubLede, campaign: 'feature-index', shotFile: shotFor(lang, 'week'), shotAlt: ui.shotAlt.week })}
+
+      <section class="sec">
+        <h2>${esc(ui.hubIntroH)}</h2>
+${ui.hubIntro.map((p) => `        <p>${esc(p)}</p>`).join('\n')}
+      </section>
 
       <section class="sec">
         <h2>${esc(ui.features)}</h2>

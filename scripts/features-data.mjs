@@ -454,3 +454,369 @@ for (const f of FEATURES) {
     f[lang].faq = [...f[lang].faq, d[lang].faq];
   }
 }
+
+// Page depth, added after Google crawled the thin pages and declined to index them. Same rule as
+// the header: each line is the store listing's, or what the app's own screens show (More holds
+// Routines, Exercises, Measures, Medals and Settings; Settings holds backup, CSV export and
+// "Import from another app"). `how` is an ordered walk through the app, `sections` are
+// [heading, paragraph] pairs, `faq` is appended to the entry's own questions.
+const MORE = {
+  'workout-planner': {
+    en: {
+      how: [
+        'Open Hadeed and say whether you train at the gym or at home.',
+        'Pick the days you can train, anywhere from one to seven a week.',
+        'Open the Plan tab to see your week, with each day\'s moves, sets, reps and rest written in.',
+        'Start a day: follow the warm-up, do the moves in order, then the cool-down.',
+        'Look back at the week as you go: each day shows as done, part done or still to come.',
+      ],
+      sections: [
+        ['Who the weekly planner is for', 'It is for anyone who has stood on a gym floor wondering what comes next, and for anyone whose week keeps changing. If you can train three days, you pick three. If next month you can manage five, you pick five and the plan is rebuilt around them. Nothing asks you to keep a schedule you cannot keep. Your week also starts on the day you choose, so the week view reads the way you actually live it. If you already run your own program, custom routines sit on this same week.'],
+        ['One training day, start to finish', 'Open today\'s day and it starts with a warm-up, written step by step. Then come the moves in order, each with its sets, reps and rest, and each shown as a drawn figure that loops through the rep. When the last move is done there is a cool-down, again step by step. Finish only some of it and the week records that honestly: a day with 3 of its 6 moves done shows as part done, not as done and not as missed.'],
+        ['What the planner does not do', 'Hadeed plans and records. It does not coach your body toward a number, and nothing on this page promises a result from following it. It does not need an account, so there is nothing to sign in to. The session videos are the one part that needs a connection, because they open on YouTube. If you have an injury or a health condition, ask a qualified person before you start any program, this one included.'],
+      ],
+      faq: [
+        ['Is the plan different for gym and home?', 'Yes. You tell Hadeed whether you train at the gym or at home, and the week is written for where you train.'],
+        ['What if I only finish part of a workout?', 'The week shows that day as part done, for example 3 of 6 moves, so it is not counted as a full day or as a missed one.'],
+        ['Do I need to pay for the weekly plan?', 'No. Hadeed is free, with no ads, no account and nothing behind a paywall.'],
+      ],
+    },
+    ar: {
+      how: [
+        'افتح حديد وحدّد إن كنت تتدرب في الجيم أو في البيت.',
+        'اختر الأيام التي تستطيع التدريب فيها، من يوم واحد إلى سبعة أيام في الأسبوع.',
+        'افتح تبويب الخطة لترى أسبوعك، وفي كل يوم تمارينه ومجموعاته وتكراراته وراحته مكتوبة.',
+        'ابدأ يومًا: اتبع الإحماء، ثم نفّذ التمارين بالترتيب، ثم التهدئة.',
+        'راجع الأسبوع أثناء التقدم: يظهر كل يوم مكتملًا أو جزئيًا أو لم يحن بعد.',
+      ],
+      sections: [
+        ['لمن هذا المخطط الأسبوعي', 'هو لكل من وقف في صالة الجيم وتساءل ماذا يفعل بعد ذلك، ولكل من يتغير أسبوعه باستمرار. إن كنت تستطيع التدريب ثلاثة أيام فاختر ثلاثة، وإن استطعت الشهر القادم خمسة فاختر خمسة وتُعاد الخطة حول أيامك الجديدة. لا شيء يطلب منك جدولًا لا تقدر على الالتزام به. ويبدأ أسبوعك من اليوم الذي تختاره، فتُقرأ شاشة الأسبوع كما تعيشه فعلًا. وإن كنت تتبع برنامجك الخاص فالروتينات الخاصة تُوضع على الأسبوع نفسه.'],
+        ['يوم تدريب واحد من أوله إلى آخره', 'عند فتح يوم اليوم تبدأ بإحماء مكتوب خطوة بخطوة. ثم تأتي التمارين بالترتيب، لكل منها مجموعاته وتكراراته وراحته، وكل منها معروض كشخصية مرسومة تكرر الحركة. وبعد آخر تمرين تأتي تهدئة، خطوة بخطوة أيضًا. وإن أنهيت جزءًا فقط سجّل الأسبوع ذلك بصدق: يوم أُنجز منه 3 من 6 تمارين يظهر جزئيًا، لا مكتملًا ولا فائتًا.'],
+        ['ما لا يفعله المخطط', 'حديد يخطط ويسجل. هو لا يقود جسمك نحو رقم معين، ولا يعد هذا الموقع بنتيجة من اتباعه. ولا يحتاج إلى حساب، فليس هناك ما تسجل الدخول إليه. وفيديوهات الجلسات هي الجزء الوحيد الذي يحتاج إلى اتصال، لأنها تُفتح على يوتيوب. وإن كانت لديك إصابة أو حالة صحية فاسأل مختصًا قبل أن تبدأ أي برنامج، ومنه هذا البرنامج.'],
+      ],
+      faq: [
+        ['هل تختلف الخطة بين الجيم والبيت؟', 'نعم. تخبر حديد إن كنت تتدرب في الجيم أو في البيت، فيُكتب الأسبوع لمكان تدريبك.'],
+        ['ماذا لو أنهيت جزءًا من التمرين فقط؟', 'يعرض الأسبوع ذلك اليوم جزئيًا، مثل 3 من 6 تمارين، فلا يُحسب يومًا كاملًا ولا فائتًا.'],
+        ['هل أدفع مقابل الخطة الأسبوعية؟', 'لا. حديد مجاني، بلا إعلانات ولا حساب ولا شيء خلف اشتراك مدفوع.'],
+      ],
+    },
+  },
+  'gym-workout-log': {
+    en: {
+      how: [
+        'Start a day from Home or Plan, or start a session you built yourself.',
+        'Tap a set and enter its reps and weight, in kilograms or pounds.',
+        'Add RPE or RIR to the set if you train by effort.',
+        'Finish the set: the rest timer starts itself and shows your next set.',
+        'Finish the session and it is saved on your phone, notes included.',
+      ],
+      sections: [
+        ['What one logged set holds', 'Each set holds its reps and its weight, in kilograms or pounds, whichever you lift in. If you train by effort you can add RPE, where 10 means nothing left in the tank and 8 means two reps to spare, or RIR, where 0 means nothing left and 2 means two reps to spare. Warm-up sets are counted apart from working sets, so a light ramp-up set does not blur the numbers of the sets that matter. You enter it once and every other screen uses it.'],
+        ['Supersets, notes and the rest timer', 'To pair two exercises, chain one with the next: there is no rest between chained exercises, you go straight to the next. A note can sit on any exercise or on the whole session, for cues, setup or how it felt. The rest timer starts the moment you finish a set and shows the next set while it counts down. The default rest lives in settings, and an exercise can have its own. A Wear OS app can run the session from your watch.'],
+        ['Who the log replaces', 'It replaces the notebook, and the arithmetic that came with it. You do not copy last week\'s weights onto a new page, add up the totals or flick back to find a number. The history stays on your phone, builds your records and charts on its own, and loads the weights from last time into a session you build. It does not tell you what to lift or promise a result; it keeps an honest record of what you did.'],
+      ],
+      faq: [
+        ['Can I use RPE and RIR together?', 'Both can be logged on every set. Use whichever way of judging effort you already train by.'],
+        ['Are warm-up sets counted as working sets?', 'No. Warm-up sets are counted apart from working sets.'],
+        ['Can I add notes to a workout?', 'Yes. A note can go on any exercise or on the whole session.'],
+        ['Does it work on a smartwatch?', 'A Wear OS app can run the session from your watch.'],
+      ],
+    },
+    ar: {
+      how: [
+        'ابدأ يومًا من الرئيسية أو من الخطة، أو ابدأ جلسة بنيتها بنفسك.',
+        'المس مجموعة وأدخل تكراراتها ووزنها، بالكيلوجرام أو الرطل.',
+        'أضف RPE أو RIR للمجموعة إن كنت تتدرب بالإحساس بالجهد.',
+        'أنهِ المجموعة: يبدأ مؤقت الراحة تلقائيًا وتظهر مجموعتك التالية.',
+        'أنهِ الجلسة فتُحفظ على هاتفك، بملاحظاتها.',
+      ],
+      sections: [
+        ['ماذا تحمل المجموعة المسجلة', 'كل مجموعة تحمل تكراراتها ووزنها، بالكيلوجرام أو الرطل، بحسب ما ترفع به. وإن كنت تتدرب بالإحساس بالجهد فيمكنك إضافة RPE، حيث تعني 10 أنه لم يبق شيء في خزانك وتعني 8 أنه بقي تكراران، أو RIR، حيث يعني 0 أنه لم يبق شيء ويعني 2 أنه بقي تكراران. وتُحسب مجموعات الإحماء منفصلة عن مجموعات العمل، فلا تشوّش مجموعة إحماء خفيفة أرقام المجموعات المهمة. تُدخل الرقم مرة واحدة وتستعمله كل الشاشات الأخرى.'],
+        ['المجموعات المتعاقبة والملاحظات ومؤقت الراحة', 'لتجمع تمرينين اربط أحدهما بالتالي: لا راحة بين التمارين المربوطة، فتنتقل مباشرة إلى التالي. ويمكن وضع ملاحظة على أي تمرين أو على الجلسة كلها، لإرشادات أو إعداد أو لما شعرت به. يبدأ مؤقت الراحة لحظة إنهاء المجموعة ويعرض المجموعة التالية أثناء العد. والراحة الافتراضية في الإعدادات، ويمكن أن يكون لتمرين راحته الخاصة. ويمكن تشغيل الجلسة من ساعتك عبر تطبيق Wear OS.'],
+        ['من يحل السجل محله', 'يحل محل الدفتر، ومحل الحساب الذي كان يرافقه. لا تنقل أوزان الأسبوع الماضي إلى صفحة جديدة، ولا تجمع المجاميع، ولا تقلّب الصفحات بحثًا عن رقم. يبقى التاريخ على هاتفك، ويبني أرقامك القياسية ورسومك البيانية وحده، ويحمّل أوزان المرة السابقة في جلسة تبنيها. وهو لا يقول لك ماذا ترفع ولا يعد بنتيجة، بل يحتفظ بسجل صادق لما فعلته.'],
+      ],
+      faq: [
+        ['هل أستخدم RPE وRIR معًا؟', 'يمكن تسجيل الاثنين لكل مجموعة. استخدم الطريقة التي تقيس بها جهدك أصلًا.'],
+        ['هل تُحسب مجموعات الإحماء مجموعات عمل؟', 'لا. مجموعات الإحماء تُحسب منفصلة عن مجموعات العمل.'],
+        ['هل أضيف ملاحظات على التمرين؟', 'نعم. يمكن وضع ملاحظة على أي تمرين أو على الجلسة كلها.'],
+        ['هل يعمل على الساعة الذكية؟', 'يمكن تشغيل الجلسة من ساعتك عبر تطبيق Wear OS.'],
+      ],
+    },
+  },
+  'exercise-library': {
+    en: {
+      how: [
+        'Open More, then Exercises.',
+        'Search by name, or filter by the equipment you have.',
+        'Open an exercise and watch the drawn figure loop through the rep.',
+        'Read the form steps, the mistakes people make and the muscles it works.',
+        'Pick the moves that suit your equipment: one pair of dumbbells covers a lot of them.',
+      ],
+      sections: [
+        ['Seeing the movement, not just a name', 'A name like Romanian deadlift or cable row tells a beginner very little, and a still photo shows one instant of a movement that has a start, a middle and an end. In Hadeed, over 5,000 of the 5,800+ exercises are a drawn figure that loops through the whole rep, so you see the path of the weight before you pick it up. The drawing is a standard rep. It cannot see your body, so treat it as a reference, not a verdict on your own form.'],
+        ['Form steps, mistakes and muscles', 'Under the figure, each exercise lists its form steps in order, then the mistakes people make, then the muscles it works. That is the part you read once, standing at the machine, before the first set. The muscle list also helps when you build a routine: you can see what a move works before you add it. None of this replaces a coach who can watch you, and if a movement hurts, stop and ask someone qualified.'],
+        ['Gym equipment or a home setup', 'The library covers barbell, dumbbell, machine, cable, kettlebell, band and bodyweight, so it is not written for one kind of gym. A home gym with one pair of dumbbells works as well as a full gym floor, because the exercises that fit your equipment are in there too. It is all inside the app, so it opens in a gym with no signal, and the exercises feed the plan, your routines and your log.'],
+      ],
+      faq: [
+        ['Do I need internet to see the exercises?', 'No. The exercises and their drawn figures are inside the app, so the library opens with no signal.'],
+        ['Are the exercises photos or videos?', 'Over 5,000 are a drawn figure that loops through the rep. The session videos are separate and open on YouTube.'],
+        ['Can I find exercises that need no equipment?', 'Yes. Bodyweight exercises are in the library alongside dumbbell, band, kettlebell, cable, machine and barbell moves.'],
+        ['Does it tell me which muscles an exercise works?', 'Yes. Every exercise lists the muscles it works, next to its form steps and common mistakes.'],
+      ],
+    },
+    ar: {
+      how: [
+        'افتح المزيد ثم التمارين.',
+        'ابحث بالاسم، أو صفِّ بحسب المعدات التي لديك.',
+        'افتح تمرينًا وشاهد الشخصية المرسومة تكرر الحركة.',
+        'اقرأ خطوات الأداء والأخطاء الشائعة والعضلات العاملة.',
+        'اختر التمارين المناسبة لمعداتك: زوج دمبل واحد يغطي الكثير منها.',
+      ],
+      sections: [
+        ['ترى الحركة لا الاسم فقط', 'اسم مثل الرفعة الميتة الرومانية أو سحب الكابل لا يقول للمبتدئ الكثير، والصورة الثابتة تعرض لحظة واحدة من حركة لها بداية ووسط ونهاية. في حديد أكثر من 5000 تمرين من أصل أكثر من 5800 هي شخصية مرسومة تكرر الحركة كاملة، فترى مسار الوزن قبل أن تحمله. والرسم يمثل تكرارًا معياريًا، ولا يرى جسمك، فاعتبره مرجعًا لا حكمًا على أدائك أنت.'],
+        ['خطوات الأداء والأخطاء والعضلات', 'تحت الشخصية يعرض كل تمرين خطوات أدائه بالترتيب، ثم الأخطاء التي يقع فيها الناس، ثم العضلات التي يعمل عليها. وهذا ما تقرؤه مرة واحدة وأنت واقف عند الجهاز، قبل المجموعة الأولى. وتفيدك قائمة العضلات أيضًا عند بناء روتين، فترى ما يعمل عليه التمرين قبل أن تضيفه. ولا يغني ذلك عن مدرب يراقبك، وإن آلمتك حركة فتوقف واسأل مختصًا.'],
+        ['معدات الجيم أو تجهيز البيت', 'تشمل المكتبة البار والدمبل والأجهزة والكابل والكيتلبل والأحزمة المطاطية ووزن الجسم، فهي ليست مكتوبة لنوع واحد من الصالات. وجيم منزلي بزوج دمبل يعمل مثل صالة كاملة، لأن التمارين المناسبة لمعداتك موجودة فيها أيضًا. وكل ذلك داخل التطبيق، فيُفتح في جيم بلا إشارة، وتغذي التمارين الخطة والروتينات والسجل.'],
+      ],
+      faq: [
+        ['هل أحتاج إلى إنترنت لأرى التمارين؟', 'لا. التمارين ورسومها المتحركة داخل التطبيق، فتُفتح المكتبة دون إشارة.'],
+        ['هل التمارين صور أم فيديوهات؟', 'أكثر من 5000 منها شخصية مرسومة تكرر الحركة. أما فيديوهات الجلسات فمنفصلة وتُفتح على يوتيوب.'],
+        ['هل أجد تمارين لا تحتاج إلى معدات؟', 'نعم. تمارين وزن الجسم موجودة في المكتبة إلى جانب تمارين الدمبل والأحزمة والكيتلبل والكابل والأجهزة والبار.'],
+        ['هل يخبرني بالعضلات التي يعمل عليها التمرين؟', 'نعم. كل تمرين يعرض العضلات التي يعمل عليها، بجانب خطوات أدائه وأخطائه الشائعة.'],
+      ],
+    },
+  },
+  'progress-tracker': {
+    en: {
+      how: [
+        'Log your sets as you train: there is nothing extra to enter.',
+        'Open the Progress tab to see your records, charts and muscle map.',
+        'Add your bodyweight there, and your body measurements from More.',
+        'Check the estimated 1RM for a lift instead of testing your max.',
+        'Watch your streak, weekly goal, medals and level build up.',
+      ],
+      sections: [
+        ['Records you never have to enter', 'Personal records are caught for every lift as you log, so there is no list to keep. When a session beats an earlier one, the finish screen says so: a new personal record, with how many exercises it covers. Before you have logged anything the records page is empty, and it fills as you log sets. The records come from your own sets, so they are only as complete as your log.'],
+        ['Estimated 1RM without testing it', 'A one-rep max is the most you could lift for a single rep, and finding it by testing is hard on the body and the nerves. Hadeed shows an estimated 1RM from the sets you already logged, so you know roughly where your max sits without testing it. It is an estimate, not a measurement, and it gets more useful the more sets you log. It is a number to plan around, not a promise about what you can lift on the day.'],
+        ['Charts, the muscle map and the limits', 'Volume and bodyweight each get a chart, and body measurements are kept beside them. The muscle map shows which muscles you have been training and which you have been skipping. Streaks, a weekly goal, medals and levels count the habit, and on Android, home-screen widgets show today and this week. All of it is worked out on your phone from your own log. It shows what happened, and it does not judge your body or promise a change.'],
+      ],
+      faq: [
+        ['Do I have to enter my records by hand?', 'No. Records are caught automatically from the sets you log.'],
+        ['Is the 1RM a real test?', 'No, it is an estimate worked out from your logged sets, so you do not need to test your max.'],
+        ['Does Hadeed have widgets?', 'Yes. Home-screen widgets for today and this week are available on Android.'],
+        ['Does my progress data leave my phone?', 'No. Records, 1RM and charts are worked out on your phone from your own log, which is never sent to a server.'],
+      ],
+    },
+    ar: {
+      how: [
+        'سجّل مجموعاتك أثناء التدريب: لا شيء إضافيًا تدخله.',
+        'افتح تبويب التقدم لترى أرقامك القياسية ورسومك وخريطة العضلات.',
+        'أضف وزن جسمك هناك، وقياسات جسمك من المزيد.',
+        'اطّلع على تقدير 1RM لتمرين بدل أن تختبر أقصى وزنك.',
+        'تابع سلسلة أيامك وهدفك الأسبوعي وميدالياتك ومستواك وهي تنمو.',
+      ],
+      sections: [
+        ['أرقام قياسية لا تدخلها بيدك', 'تُلتقط الأرقام القياسية الشخصية لكل تمرين أثناء التسجيل، فلا توجد قائمة تحتفظ بها. وحين تتجاوز جلسة ما سبقها تخبرك شاشة الإنهاء بذلك: رقم قياسي جديد، مع عدد التمارين التي شملها. وقبل أن تسجل أي شيء تكون صفحة الأرقام فارغة، ثم تمتلئ كلما سجلت مجموعات. والأرقام مصدرها مجموعاتك أنت، فهي مكتملة بقدر اكتمال سجلك.'],
+        ['تقدير 1RM دون اختباره', 'أقصى تكرار واحد هو أكبر وزن تستطيع رفعه مرة واحدة، والوصول إليه بالاختبار مرهق للجسم والأعصاب. يعرض حديد تقديرًا لـ1RM من المجموعات التي سجلتها فعلًا، فتعرف تقريبًا أين يقع أقصى وزنك دون اختباره. وهو تقدير لا قياس، ويزداد نفعًا كلما سجلت مجموعات أكثر. هو رقم تخطط حوله، لا وعد بما سترفعه في يوم الاختبار.'],
+        ['الرسوم وخريطة العضلات والحدود', 'للحجم ولوزن الجسم رسم بياني لكل منهما، وتُحفظ قياسات الجسم بجانبهما. وتعرض خريطة العضلات ما تدربت عليه وما أهملته. وتعدّ السلاسل والهدف الأسبوعي والميداليات والمستويات عادتك، وعلى أندرويد تعرض ويدجت الشاشة الرئيسية اليوم والأسبوع. وكل ذلك يُحسب على هاتفك من سجلك أنت. هو يعرض ما حدث، ولا يحكم على جسمك ولا يعد بتغيير.'],
+      ],
+      faq: [
+        ['هل أدخل أرقامي القياسية يدويًا؟', 'لا. تُلتقط الأرقام القياسية تلقائيًا من المجموعات التي تسجلها.'],
+        ['هل 1RM اختبار حقيقي؟', 'لا، هو تقدير يُحسب من مجموعاتك المسجلة، فلا تحتاج إلى اختبار أقصى وزنك.'],
+        ['هل في حديد ويدجت؟', 'نعم. ويدجت الشاشة الرئيسية لليوم وللأسبوع متاحة على أندرويد.'],
+        ['هل تغادر بيانات تقدمي هاتفي؟', 'لا. الأرقام القياسية و1RM والرسوم تُحسب على هاتفك من سجلك الذي لا يُرسل إلى أي خادم.'],
+      ],
+    },
+  },
+  'calorie-counter': {
+    en: {
+      how: [
+        'Open the Food tab.',
+        'Set your goal as lose, keep or gain, and Hadeed sets your targets from it.',
+        'Add what you ate from the 122 common foods built in.',
+        'If a food is missing, add your own, or use quick add for a one-off entry.',
+        'Read the calories left today, with protein, carbs and fat beside them.',
+      ],
+      sections: [
+        ['What the diary shows', 'The main number is calories left today, so you can see at a glance how much room is left and not do the subtraction yourself. Beside it are protein, carbs and fat, the macros behind the calories. The diary sits in the same app as your plan and your log, so a day of training and a day of eating are one tap apart instead of in two apps.'],
+        ['Targets set from your goal', 'You pick a goal: lose, keep or gain. Hadeed sets your calorie and macro targets from that goal, and the diary counts down from them. They are numbers to plan a day around. Hadeed does not promise that a target will change your weight by any amount, and it is not medical or dietetic advice. If you have a health condition or an eating concern, a doctor or dietitian should set your targets, not an app.'],
+        ['Your own foods, and the limits', 'The built-in list has 122 common foods, which is a starting set and not every product on a shelf. For anything else you add your own food once and reuse it, or use quick add to enter calories for a single meal. Quick add is the fast route when you only need the total. There is no account and no email: the diary and your own foods stay on your phone, and nothing you eat leaves the device.'],
+      ],
+      faq: [
+        ['How many foods are built in?', '122 common foods, plus any foods you add yourself.'],
+        ['Does the diary work offline?', 'Yes. The built-in foods and your own foods live on your phone, so the diary works with no signal.'],
+        ['Is the calorie target medical advice?', 'No. Targets are set from your goal of lose, keep or gain, and they are not medical advice or a promise of results.'],
+        ['Is my food data sent anywhere?', 'No. Nothing you eat leaves the device, and there is no account.'],
+      ],
+    },
+    ar: {
+      how: [
+        'افتح تبويب الطعام.',
+        'حدّد هدفك: خسارة أو ثبات أو زيادة، فيضبط حديد أهدافك منه.',
+        'أضف ما أكلته من الأطعمة الشائعة المدمجة وعددها 122.',
+        'إن لم تجد طعامًا فأضف طعامك الخاص، أو استخدم الإضافة السريعة لمرة واحدة.',
+        'اقرأ السعرات المتبقية اليوم، وبجانبها البروتين والكربوهيدرات والدهون.',
+      ],
+      sections: [
+        ['ماذا تعرض اليوميات', 'الرقم الرئيسي هو السعرات المتبقية اليوم، فترى بنظرة كم بقي لك دون أن تجري عملية الطرح بنفسك. وبجانبه البروتين والكربوهيدرات والدهون، أي الماكروز التي وراء السعرات. وتقع اليوميات في التطبيق نفسه الذي فيه خطتك وسجلك، فيكون يوم التدريب ويوم الأكل على بعد لمسة واحدة بدل تطبيقين منفصلين.'],
+        ['أهداف تُحسب من هدفك', 'تختار هدفًا: خسارة أو ثبات أو زيادة. ويضبط حديد أهداف السعرات والماكروز من هذا الهدف، وتعد اليوميات تنازليًا منها. هي أرقام تبني حولها يومك. وحديد لا يعد بأن هدفًا ما سيغير وزنك بأي مقدار، وهو ليس نصيحة طبية أو غذائية. وإن كانت لديك حالة صحية أو مشكلة في الأكل فينبغي أن يحدد طبيب أو أخصائي تغذية أهدافك، لا تطبيق.'],
+        ['أطعمتك الخاصة والحدود', 'القائمة المدمجة فيها 122 طعامًا شائعًا، وهي مجموعة بداية وليست كل منتج على الرف. ولأي شيء آخر تضيف طعامك الخاص مرة واحدة وتعيد استخدامه، أو تستخدم الإضافة السريعة لإدخال سعرات وجبة واحدة. والإضافة السريعة هي الطريق الأسرع حين لا تحتاج إلا إلى المجموع. لا حساب ولا بريد إلكتروني: اليوميات وأطعمتك تبقى على هاتفك، ولا يغادر ما تأكله جهازك.'],
+      ],
+      faq: [
+        ['كم طعامًا مدمجًا في التطبيق؟', '122 طعامًا شائعًا، إضافة إلى ما تضيفه بنفسك.'],
+        ['هل تعمل اليوميات دون إنترنت؟', 'نعم. الأطعمة المدمجة وأطعمتك الخاصة على هاتفك، فتعمل اليوميات دون إشارة.'],
+        ['هل هدف السعرات نصيحة طبية؟', 'لا. تُحدد الأهداف من هدفك: خسارة أو ثبات أو زيادة، وهي ليست نصيحة طبية ولا وعدًا بنتيجة.'],
+        ['هل تُرسل بيانات طعامي إلى أي مكان؟', 'لا. لا يغادر ما تأكله جهازك، ولا يوجد حساب.'],
+      ],
+    },
+  },
+  'beginner-workout-plan': {
+    en: {
+      how: [
+        'Open Hadeed and pick the days you can train, at the gym or at home.',
+        'Open the Plan tab: your first plan is full body, with sets, reps and rest written in.',
+        'Start a day and follow the warm-up, then the moves in order, then the cool-down.',
+        'Tap a move to watch its figure loop through the rep and read its form steps.',
+        'Watch the session video, in English or Arabic, then come back for the next day.',
+      ],
+      sections: [
+        ['Why a beginner plan starts full body', 'A full body plan means each session has moves for the whole body, so a person who can only train two or three days a week is not leaving areas out. Hadeed starts there. As the number of days you pick goes up, the plan grows into an upper/lower split and then into splits, so you do not have to rebuild it by hand each time your week changes. The days you pick decide the shape of the plan.'],
+        ['A first week, walked through', 'Say you pick three days. On the first one you open the day and begin with the warm-up, step by step. The first move shows a figure that loops through the rep, with form steps under it. You do your sets, the rest is written in, and the rest timer counts it down. After the last move comes the cool-down. The day turns to done on the week view, and you can watch the session video, in English or Arabic, any time.'],
+        ['What it will not do', 'The plan tells you what to do today. It does not promise a result, it does not set a bodyweight target, and it cannot watch you lift, so a person who can stand next to you is still worth having. If you have an injury or a health condition, ask a qualified person before you begin. When the plan feels too small for you, build your own routines: they go on the same week as the plan.'],
+      ],
+      faq: [
+        ['How many days a week should a beginner pick?', 'Pick the days you can actually keep. Hadeed takes anything from one to seven and builds the plan around them.'],
+        ['Can I do the beginner plan at home?', 'Yes. Say you train at home and the plan is written for home, with the exercises that fit your equipment.'],
+        ['What if I want to leave the plan later?', 'You can build your own routines, from push pull legs to 5x5, and put them on the same week as the plan.'],
+        ['Does the beginner plan work without internet?', 'Yes. The plan, the moves and their figures are inside the app. Only the session videos need a connection.'],
+      ],
+    },
+    ar: {
+      how: [
+        'افتح حديد واختر الأيام التي تستطيع التدريب فيها، في الجيم أو في البيت.',
+        'افتح تبويب الخطة: خطتك الأولى للجسم كامل، بمجموعاتها وتكراراتها وراحتها مكتوبة.',
+        'ابدأ يومًا واتبع الإحماء، ثم التمارين بالترتيب، ثم التهدئة.',
+        'المس تمرينًا لتشاهد شخصيته تكرر الحركة وتقرأ خطوات أدائه.',
+        'شاهد فيديو الجلسة، بالعربية أو الإنجليزية، ثم عد لليوم التالي.',
+      ],
+      sections: [
+        ['لماذا تبدأ خطة المبتدئين بالجسم كامل', 'خطة الجسم كامل تعني أن في كل جلسة تمارين للجسم كله، فمن لا يستطيع التدريب إلا يومين أو ثلاثة في الأسبوع لا يترك مناطق دون عمل. ويبدأ حديد من هناك. وكلما زاد عدد الأيام التي تختارها تتحول الخطة إلى تقسيم علوي وسفلي ثم إلى تقسيمات، فلا تحتاج إلى إعادة بنائها بيدك كلما تغير أسبوعك. أيامك هي التي تحدد شكل الخطة.'],
+        ['أسبوع أول خطوة بخطوة', 'لنفترض أنك اخترت ثلاثة أيام. في أولها تفتح اليوم وتبدأ بالإحماء، خطوة بخطوة. يعرض أول تمرين شخصية تكرر الحركة، وتحتها خطوات الأداء. تؤدي مجموعاتك، والراحة مكتوبة، ويعدّها مؤقت الراحة تنازليًا. وبعد آخر تمرين تأتي التهدئة. فيتحول اليوم إلى مكتمل في شاشة الأسبوع، ويمكنك مشاهدة فيديو الجلسة، بالعربية أو الإنجليزية، في أي وقت.'],
+        ['ما لا تفعله الخطة', 'الخطة تقول لك ماذا تفعل اليوم. هي لا تعد بنتيجة، ولا تضع هدفًا لوزن جسمك، ولا تستطيع أن تراقبك وأنت ترفع، فيبقى وجود شخص يقف بجانبك مفيدًا. وإن كانت لديك إصابة أو حالة صحية فاسأل مختصًا قبل أن تبدأ. وحين تشعر أن الخطة صارت صغيرة عليك فابنِ روتيناتك الخاصة: توضع على أسبوع الخطة نفسه.'],
+      ],
+      faq: [
+        ['كم يومًا في الأسبوع يختار المبتدئ؟', 'اختر الأيام التي تستطيع المواظبة عليها فعلًا. يقبل حديد من يوم إلى سبعة أيام ويبني الخطة حولها.'],
+        ['هل أستطيع تنفيذ خطة المبتدئين في البيت؟', 'نعم. قل إنك تتدرب في البيت فتُكتب الخطة للبيت، بالتمارين التي تناسب معداتك.'],
+        ['ماذا لو أردت ترك الخطة لاحقًا؟', 'يمكنك بناء روتيناتك الخاصة، من الدفع والسحب والأرجل إلى 5x5، ووضعها على أسبوع الخطة نفسه.'],
+        ['هل تعمل خطة المبتدئين دون إنترنت؟', 'نعم. الخطة والتمارين ورسومها داخل التطبيق. فقط فيديوهات الجلسات تحتاج إلى اتصال.'],
+      ],
+    },
+  },
+  'custom-routines': {
+    en: {
+      how: [
+        'Open More, then Routines.',
+        'Create a routine and give it a name, such as Push, Pull or Legs.',
+        'Add exercises from the library to it.',
+        'Put the routine on a day of your week, next to the plan.',
+        'Or tap the muscles you want on the body map and let Hadeed build the session.',
+      ],
+      sections: [
+        ['Programs you already run', 'Push pull legs, upper lower, full body, a bro split and 5x5 are all programs people already follow, and Hadeed does not ask you to give them up. You build each as a routine, with your own exercises, in your own order. Hadeed does not judge the program or swap it for its own. It gives your program a place to live, a week to sit on and a log that adds itself up.'],
+        ['Building a session from the body map', 'Some days you have no routine and just know what you want to train. Tap the muscles you want on a front and back body map and Hadeed builds the session from them. The session comes loaded with the weights you lifted last time, so you start where you left off and do not look back through old entries. Pair exercises into a superset when you want to go straight from one to the next.'],
+        ['How routines sit beside the plan', 'Your routines go on the same week as the plan, so a lifter who runs push pull legs on three days and uses Hadeed\'s plan for the rest of the week sees both in one place. Routines are built and stored on your phone, so you can plan a new split on a plane and train it in a gym with no signal. They are your program: Hadeed will not change them behind your back.'],
+      ],
+      faq: [
+        ['Can I run 5x5 in Hadeed?', 'Yes. 5x5 is one of the programs you can build as your own routine.'],
+        ['Can I use supersets in a routine?', 'Yes. Supersets are for the exercises you pair together.'],
+        ['Does Hadeed change my routine for me?', 'No. A routine is the program you built. The plan is separate, and both go on the same week.'],
+        ['Can I build a routine without internet?', 'Yes. Routines are built and stored on your phone, so no connection is needed.'],
+      ],
+    },
+    ar: {
+      how: [
+        'افتح المزيد ثم الروتينات.',
+        'أنشئ روتينًا وسمِّه، مثل الدفع أو السحب أو الأرجل.',
+        'أضف إليه تمارين من المكتبة.',
+        'ضع الروتين في يوم من أسبوعك، بجانب الخطة.',
+        'أو المس العضلات التي تريدها على خريطة الجسم ودع حديد يبني الجلسة.',
+      ],
+      sections: [
+        ['برامج تتبعها بالفعل', 'الدفع والسحب والأرجل، والعلوي والسفلي، والجسم كامل، وتقسيمة البودي بلدر، و5x5 كلها برامج يتبعها الناس أصلًا، ولا يطلب منك حديد التخلي عنها. تبني كل برنامج كروتين، بتمارينك أنت وبترتيبك أنت. وحديد لا يحكم على البرنامج ولا يستبدل به برنامجه. بل يمنح برنامجك مكانًا يعيش فيه، وأسبوعًا يوضع عليه، وسجلًا يجمع الأرقام وحده.'],
+        ['بناء جلسة من خريطة الجسم', 'في بعض الأيام لا يكون لديك روتين، وتعرف فقط ما تريد تدريبه. المس العضلات التي تريدها على خريطة الجسم من الأمام والخلف فيبني حديد الجلسة منها. وتأتي الجلسة محمّلة بالأوزان التي رفعتها آخر مرة، فتبدأ من حيث انتهيت ولا تعود إلى السجلات القديمة. واجمع التمارين في مجموعة متعاقبة حين تريد الانتقال مباشرة من تمرين إلى آخر.'],
+        ['كيف تجلس الروتينات بجانب الخطة', 'توضع روتيناتك على أسبوع الخطة نفسه، فمن يتبع الدفع والسحب والأرجل في ثلاثة أيام ويستخدم خطة حديد لبقية الأسبوع يراهما معًا في مكان واحد. وتُبنى الروتينات وتُحفظ على هاتفك، فتستطيع تخطيط تقسيم جديد في الطائرة والتدرب عليه في جيم بلا إشارة. هي برنامجك أنت: لا يغيّرها حديد من وراء ظهرك.'],
+      ],
+      faq: [
+        ['هل أستطيع تنفيذ 5x5 في حديد؟', 'نعم. 5x5 من البرامج التي تستطيع بناءها كروتين خاص بك.'],
+        ['هل أستخدم المجموعات المتعاقبة في الروتين؟', 'نعم. المجموعات المتعاقبة للتمارين التي تجمعها معًا.'],
+        ['هل يغيّر حديد روتيني من تلقاء نفسه؟', 'لا. الروتين هو البرنامج الذي بنيته. الخطة منفصلة، ويوضع الاثنان على الأسبوع نفسه.'],
+        ['هل أبني روتينًا دون إنترنت؟', 'نعم. تُبنى الروتينات وتُحفظ على هاتفك، فلا حاجة إلى اتصال.'],
+      ],
+    },
+  },
+  'offline-gym-app': {
+    en: {
+      how: [
+        'Install Hadeed from the App Store or Google Play and open it: no account, no email.',
+        'Plan, log, browse exercises and count calories with no signal, or with airplane mode on.',
+        'Open More, then Settings, to choose units, theme, rest timer and the day your week starts.',
+        'In Settings, back up to one file, or export your workouts as a CSV.',
+        'Coming from another workout app? Use Import from another app in Settings.',
+      ],
+      sections: [
+        ['What works with no signal', 'The plan is built on your phone, and so are the logging, the rest timer, your routines, the food diary and your progress charts. The 5,800+ exercises and their drawn figures are inside the app. That is why Hadeed opens instantly in a basement gym, on a plane or anywhere else the signal drops, and never waits on a connection. The only part that needs one is the session videos, which open on YouTube.'],
+        ['What stays on your phone', 'Your training history lives on your phone. There is no account, no email, no ads and nothing behind a paywall. Anonymous usage statistics and crash reports, which help fix bugs, are sent when there is a connection, and they never include your workouts, weights, notes or food. One limit follows from having no account: your history does not follow you to a new phone by itself, which is what the backup file is for.'],
+        ['Backups, exports and moving in', 'Back up everything to one file whenever you want, and restore it on another phone. Export a CSV and the sessions open in any spreadsheet. If you are moving from another workout app, Hadeed imports the common export formats, so your history comes with you instead of starting at zero. The app is available in sixteen languages, including full right-to-left Arabic, and has big buttons, a dark or light theme and a screen that can stay on mid-set.'],
+      ],
+      faq: [
+        ['Does Hadeed collect my workout data?', 'No. Your history stays on your phone. Anonymous usage statistics and crash reports are sent when there is a connection, and they never include your workouts, weights, notes or food.'],
+        ['How do I move to a new phone?', 'Back up to one file in Settings and restore it on the new phone. There is no account, so the file is how your history travels.'],
+        ['Which languages does Hadeed support?', 'Sixteen languages, including full right-to-left Arabic.'],
+        ['Which phones does it run on?', 'Hadeed is on the App Store and Google Play, with a Wear OS app that runs the session from your watch.'],
+      ],
+    },
+    ar: {
+      how: [
+        'ثبّت حديد من App Store أو Google Play وافتحه: بلا حساب ولا بريد إلكتروني.',
+        'خطط وسجّل وتصفح التمارين واحسب السعرات دون إشارة، أو مع وضع الطيران.',
+        'افتح المزيد ثم الإعدادات لتختار الوحدات والمظهر ومؤقت الراحة واليوم الذي يبدأ منه أسبوعك.',
+        'من الإعدادات انسخ بياناتك احتياطيًا في ملف واحد، أو صدّر تمارينك بصيغة CSV.',
+        'قادم من تطبيق تمارين آخر؟ استخدم الاستيراد من تطبيق آخر في الإعدادات.',
+      ],
+      sections: [
+        ['ما الذي يعمل دون إشارة', 'تُبنى الخطة على هاتفك، وكذلك التسجيل ومؤقت الراحة وروتيناتك ويوميات الطعام ورسوم تقدمك. وأكثر من 5800 تمرين برسومها المتحركة داخل التطبيق. لهذا يفتح حديد فورًا في جيم تحت الأرض أو في الطائرة أو أي مكان تنقطع فيه الإشارة، ولا ينتظر اتصالًا أبدًا. والجزء الوحيد الذي يحتاج إلى اتصال هو فيديوهات الجلسات التي تُفتح على يوتيوب.'],
+        ['ما الذي يبقى على هاتفك', 'تاريخك التدريبي يعيش على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع. وتُرسل إحصاءات الاستخدام المجهولة وتقارير الأعطال، التي تساعد في إصلاح الأخطاء، عند وجود اتصال، ولا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك. وتنتج عن غياب الحساب حدود واحدة: تاريخك لا ينتقل إلى هاتف جديد من تلقاء نفسه، ولهذا وُجد ملف النسخ الاحتياطي.'],
+        ['النسخ الاحتياطي والتصدير والانتقال إلى حديد', 'انسخ كل شيء احتياطيًا في ملف واحد متى شئت، واستعده على هاتف آخر. وصدّر ملف CSV فتُفتح الجلسات في أي جدول بيانات. وإن كنت قادمًا من تطبيق تمارين آخر فيستورد حديد صيغ التصدير الشائعة، فيأتي تاريخك معك بدل أن تبدأ من الصفر. والتطبيق متاح بست عشرة لغة، منها العربية بدعم كامل لاتجاه اليمين إلى اليسار، وفيه أزرار كبيرة ومظهر داكن أو فاتح وشاشة يمكن إبقاؤها مضاءة أثناء المجموعة.'],
+      ],
+      faq: [
+        ['هل يجمع حديد بيانات تمريني؟', 'لا. تاريخك يبقى على هاتفك. وتُرسل إحصاءات الاستخدام المجهولة وتقارير الأعطال عند وجود اتصال، ولا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك.'],
+        ['كيف أنتقل إلى هاتف جديد؟', 'انسخ بياناتك احتياطيًا في ملف واحد من الإعدادات واستعده على الهاتف الجديد. لا يوجد حساب، فالملف هو وسيلة انتقال تاريخك.'],
+        ['ما اللغات التي يدعمها حديد؟', 'ست عشرة لغة، منها العربية بدعم كامل لاتجاه اليمين إلى اليسار.'],
+        ['على أي هواتف يعمل؟', 'حديد على App Store وGoogle Play، مع تطبيق Wear OS يشغّل الجلسة من ساعتك.'],
+      ],
+    },
+  },
+};
+for (const f of FEATURES) {
+  const m = MORE[f.slug];
+  if (!m) throw new Error(`features-data: no depth content for ${f.slug}`);
+  for (const lang of ['en', 'ar']) {
+    f[lang].how = m[lang].how;
+    f[lang].sections = m[lang].sections;
+    f[lang].faq = [...f[lang].faq, ...m[lang].faq];
+  }
+}
+
+UI.en.howH = 'How it works';
+UI.ar.howH = 'كيف يعمل';
+UI.en.hubIntroH = 'What Hadeed is';
+UI.ar.hubIntroH = 'ما هو حديد';
+UI.en.hubIntro = [
+  'Hadeed is a gym workout tracker and planner that works offline. Open it, pick the days you can train, at the gym or at home, and it lays out the week: what to train each day, how many sets and reps, and how long to rest. Then it tracks each day as you go, so the plan and the log are one thing and not two.',
+  'It shows every move as a drawn figure that loops through the rep, logs your sets with a rest timer that starts itself, and counts your calories next to your training. Records, an estimated 1RM, charts and a muscle map come from the sets you log. It is made for beginners who want to be told what to do today, for lifters chasing progressive overload, and for anyone who kept a gym log in a notebook.',
+  'Your training stays on your phone. There is no account, no email, no ads and nothing behind a paywall, and it works without signal. It is available on the App Store and Google Play in sixteen languages, including right-to-left Arabic. Hadeed is Arabic for iron. Each page below goes into one part of the app.',
+];
+UI.ar.hubIntro = [
+  'حديد تطبيق لتسجيل تمارين الجيم وتخطيطها يعمل دون إنترنت. افتحه واختر الأيام التي تستطيع التدريب فيها، في الجيم أو في البيت، فيرتب لك الأسبوع: ماذا تتدرب كل يوم، وكم مجموعة وتكرارًا، وكم تستريح. ثم يتابع كل يوم أثناء التقدم، فتكون الخطة والسجل شيئًا واحدًا لا شيئين.',
+  'يعرض كل تمرين كشخصية مرسومة تكرر الحركة، ويسجل مجموعاتك بمؤقت راحة يبدأ تلقائيًا، ويحسب سعراتك بجانب تمرينك. والأرقام القياسية وتقدير 1RM والرسوم البيانية وخريطة العضلات كلها تأتي من المجموعات التي تسجلها. وهو مصنوع للمبتدئين الذين يريدون أن يُقال لهم ماذا يفعلون اليوم، وللمتدربين الذين يطاردون التحميل التدريجي، ولكل من كان يدوّن تمارينه في دفتر.',
+  'تدريبك يبقى على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع، ويعمل بدون إشارة. وهو متاح على App Store وGoogle Play بست عشرة لغة، منها العربية من اليمين إلى اليسار. وحديد معناها الحديد بالعربية. وكل صفحة في الأسفل تتناول جزءًا واحدًا من التطبيق.',
+];
