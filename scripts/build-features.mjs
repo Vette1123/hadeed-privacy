@@ -12,6 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { applyPartials, css, localImages, SITE } from './partials.mjs';
 import { FEATURES, UI } from './features-data.mjs';
+import { WIDGETS } from './calculators.mjs';
 import { BASE, cards, crumbs, cta, esc, faqHtml, featureUrl, featuresUrl, graph, shell, shot, stores } from './components.mjs';
 
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -40,7 +41,7 @@ function featurePage(lang, f) {
   const altLang = lang === 'ar' ? 'en' : 'ar';
   const trail = [[ui.brand, BASE], [ui.features, featuresUrl(lang)], [c.name, url]];
   const body = `${head(lang, ui, { trail: [trail[0], trail[1], [c.name]], h1: c.h1, lede: c.lede, campaign: `feature-${f.slug}`, shotFile: f.shot && shotFor(lang, f.shot), shotAlt: f.shot && ui.shotAlt[f.shot] })}
-
+${WIDGETS[f.slug]?.(lang) ?? ''}
       <section class="sec">
         <h2>${esc(ui.whatH)}</h2>
         <ul class="points">

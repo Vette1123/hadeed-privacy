@@ -2,5 +2,6 @@
 
 | Date | Lesson | The one thing |
 |---|---|---|
+| 2026-12-22 | [One-rep max and calorie calculators](2026-12-22-one-rep-max-and-calorie-calculators.md) | A calculator on the site uses the app's own formula, held by known values in a test. |
 | 2026-12-01 | [The Person entity carries no gaming handle](2026-12-01-one-person-entity.md) | Pages that share an @id are one entity: their sameAs lists add up. |
 | 2026-12-06 | [Feature pages: depth for "Crawled, not indexed"](2026-12-06-feature-pages-depth.md) | Count words inside `<main>`; a clean, thin page needs content, and a test now holds the floor. |

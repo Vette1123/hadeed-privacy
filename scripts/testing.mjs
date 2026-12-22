@@ -6,7 +6,7 @@
 export const JOIN = 'mailto:hello@mohamedgado.com?subject=Hadeed%20Android%20closed%20testing';
 const T = {
   en: { tag: 'Closed testing', note: 'On Android, Hadeed is in closed testing on Google Play. To join the test, email' },
-  ar: { tag: 'اختبار مغلق', note: 'على أندرويد، حديد في مرحلة الاختبار المغلق على Google Play. للانضمام إلى الاختبار راسلنا على' },
+  ar: { tag: 'اختبار مغلق', note: 'على أندرويد، حديد في مرحلة الاختبار المغلق على Google Play. للانضمام إلى الاختبار راسلنا على' },
 };
 export const playTag = (lang) => `<span class="tag">${T[lang].tag}</span>`;
 export const testingNote = (lang) =>

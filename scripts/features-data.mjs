@@ -9,6 +9,8 @@
 // Arabic pages show the Arabic capture (<name>-ar). `related` are slugs of other features,
 // shown as cards under the FAQ.
 
+import { CALCULATOR_PAGES } from './calculator-pages.mjs';
+
 export const FEATURES = [
   {
     slug: 'workout-planner',
@@ -148,7 +150,7 @@ export const FEATURES = [
   {
     slug: 'progress-tracker',
     shot: 'progress',
-    related: ['gym-workout-log', 'calorie-counter', 'workout-planner'],
+    related: ['one-rep-max-calculator', 'gym-workout-log', 'calorie-counter', 'workout-planner'],
     en: {
       name: 'Progress tracker',
       h1: 'Progress you can see, without a spreadsheet',
@@ -193,7 +195,7 @@ export const FEATURES = [
   {
     slug: 'calorie-counter',
     shot: 'food',
-    related: ['progress-tracker', 'workout-planner', 'offline-gym-app'],
+    related: ['calorie-calculator', 'progress-tracker', 'workout-planner', 'offline-gym-app'],
     en: {
       name: 'Calorie counter',
       h1: 'A food diary and calorie counter next to your training',
@@ -805,6 +807,9 @@ for (const f of FEATURES) {
     f[lang].faq = [...f[lang].faq, ...m[lang].faq];
   }
 }
+
+// Written whole in their own file, so they join after the loops above.
+FEATURES.push(...CALCULATOR_PAGES);
 
 UI.en.howH = 'How it works';
 UI.ar.howH = 'كيف يعمل';
