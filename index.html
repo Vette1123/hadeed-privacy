@@ -109,7 +109,7 @@
         "alternateName": "سياسة الخصوصية لتطبيق حديد",
         "url": "https://www.mohamedgado.com/projects/hadeed/privacy",
         "inLanguage": ["ar", "en"],
-        "dateModified": "2026-12-23",
+        "dateModified": "2026-12-24",
         "isPartOf": { "@id": "https://www.mohamedgado.com/#website" },
         "about": {
           "@type": "MobileApplication",
@@ -171,10 +171,10 @@
           <h1 class="title">سياسة الخصوصية لتطبيق حديد</h1>
         <p class="lede">
           حديد تطبيق لتخطيط تمارين الجيم وتسجيلها، مع يوميات للطعام والسعرات. يعمل بدون إنترنت،
-          بلا حساب وبلا إعلانات، وكل ما تسجله يبقى على هاتفك.
+          بلا حساب وبلا إعلانات، وكل ما تسجله يبقى على هاتفك ما لم ترسله أنت.
         </p>
         <p class="meta">
-          آخر تحديث: <b><time datetime="2026-12-23">٢٣ ديسمبر ٢٠٢٦</time></b> · على iPhone وأندرويد
+          آخر تحديث: <b><time datetime="2026-12-24">٢٤ ديسمبر ٢٠٢٦</time></b> · على iPhone وأندرويد
           · معرّف الحزمة <code>com.mohamedgado.hadeed</code>
         </p>
         </div>
@@ -184,8 +184,13 @@
         <div class="glance">
           <h2>باختصار</h2>
           <ul>
-            <li>لا حساب، ولا إعلانات، ولا مزامنة، ولا بيع بيانات.</li>
-            <li>تمارينك وأوزانك وطعامك وملاحظاتك وصورك محفوظة <strong>على جهازك فقط</strong>.</li>
+            <li>لا حساب، ولا إعلانات، ولا خادم لحديد يستقبل ما تسجله، ولا بيع بيانات.</li>
+            <li>تمارينك وأوزانك وطعامك وملاحظاتك وصورك محفوظة <strong>على جهازك</strong>.</li>
+            <li>
+              ميزتان اختياريتان، مغلقتان حتى تفعّلهما، تمرّران بياناتك إلى غير حديد: المزامنة مع
+              Health Connect أو Apple Health على هاتفك، ومدرّب ذكاء اصطناعي تستخدمه بمفتاحك الخاص.
+            </li>
+            <li>الموقع اختياري، ولا يغادر هاتفك.</li>
             <li>
               يرسل التطبيق إحصاءات استخدام مجهولة وتقارير أعطال (PostHog، خوادم في الاتحاد الأوروبي)،
               وهي <strong>لا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك</strong>.
@@ -203,13 +208,14 @@
             <li><a href="#ar-3">ما يرسله حديد</a></li>
             <li><a href="#ar-4">الكاميرا والميكروفون والصور وNFC وFace ID</a></li>
             <li><a href="#ar-5">الإشعارات ومؤقت الراحة</a></li>
-            <li><a href="#ar-6">أذونات أندرويد</a></li>
-            <li><a href="#ar-7">النسخ الاحتياطي والمشاركة</a></li>
-            <li><a href="#ar-8">روابط خارجية</a></li>
-            <li><a href="#ar-9">خصوصية الأطفال</a></li>
+            <li><a href="#ar-6">ميزات اختيارية تستخدم بيانات أكثر</a></li>
+            <li><a href="#ar-7">أذونات أندرويد</a></li>
+            <li><a href="#ar-8">النسخ الاحتياطي والمشاركة</a></li>
+            <li><a href="#ar-9">روابط خارجية</a></li>
+            <li><a href="#ar-10">خصوصية الأطفال</a></li>
             <li><a href="#delete-ar">حذف بياناتك</a></li>
-            <li><a href="#ar-11">تعديلات السياسة</a></li>
-            <li><a href="#ar-12">التواصل</a></li>
+            <li><a href="#ar-12">تعديلات السياسة</a></li>
+            <li><a href="#ar-13">التواصل</a></li>
           </ol>
         </nav>
 
@@ -225,7 +231,7 @@
         </p>
 
         <h2 id="ar-2">٢. ما يبقى على جهازك</h2>
-        <p>يحفظ التطبيق ما يلي <strong>على جهازك فقط</strong> ليعرض لك سجلك، ولا يُرسل منه شيء:</p>
+        <p>يحفظ التطبيق ما يلي <strong>على جهازك</strong> ليعرض لك سجلك. لا يصل منه شيء إلى المطوّر، ولا يغادر التطبيق إلا إذا فعّلت إحدى الميزتين في <a href="#ar-6">القسم ٦</a> أو صدّرته بنفسك:</p>
         <ul>
           <li>تمارينك: الحركات والمجموعات والتكرارات والأوزان والتواريخ وأوقات الراحة والملاحظات.</li>
           <li>روتيناتك وخطتك الأسبوعية.</li>
@@ -234,9 +240,10 @@
           <li>إعداداتك: اللغة والوحدات والمظهر ومدة الراحة والأهداف.</li>
           <li>الصور والفيديوهات التي تلتقطها أو تختارها: صورة الملف الشخصي وصور التقدم وفيديوهات مجموعاتك، محفوظة في مساحة التطبيق الخاصة.</li>
           <li>بطاقات اشتراك الجيم التي تضيفها: الرقم والاسم وصورة البطاقة إن أضفتها.</li>
+          <li>الجيمات التي تضيفها: الاسم والمعدات، وموقع الجيم على الخريطة إن حدّدته.</li>
           <li>إن أضفت ويدجت الشاشة الرئيسية، فهو يعرض خطة اليوم من البيانات نفسها على جهازك، فيراها كل من يرى شاشتك الرئيسية.</li>
         </ul>
-        <p>لا يُشارك شيء من ذلك ولا يُباع ولا يُستخدم للإعلان، ولا يستطيع المطوّر الاطلاع عليه.</p>
+        <p>لا يُباع شيء من ذلك ولا يُستخدم للإعلان، ولا يستطيع المطوّر الاطلاع عليه.</p>
 
         <h2 id="ar-3">٣. ما يرسله حديد: إحصاءات استخدام وتقارير أعطال مجهولة</h2>
         <p>يستخدم التطبيق خدمة <a href="https://posthog.com/privacy">PostHog</a> المستضافة في الاتحاد الأوروبي (فرانكفورت) لاستقبال:</p>
@@ -264,7 +271,33 @@
           جهازك، ولا يوجد خادم يرسلها.
         </p>
 
-        <h2 id="ar-6">٦. أذونات أندرويد</h2>
+        <h2 id="ar-6">٦. ميزات اختيارية تستخدم بيانات أكثر</h2>
+        <p>كل ميزة هنا مغلقة حتى تفعّلها أنت، ويمكنك إيقافها في أي وقت. لا يتلقى المطوّر أي شيء منها.</p>
+        <h3 id="ar-health">المزامنة مع Health Connect أو Apple Health</h3>
+        <ul>
+          <li>عند تفعيلها يكتب حديد تمارينك (الوقت والمدة والتمارين والتكرارات والمسافة) ووزن جسمك ونسبة الدهون في مخزن الصحة على هاتفك.</li>
+          <li>ويقرأ منه وزن الجسم ونسبة الدهون والطول التي سجّلتها تطبيقات أخرى، ليظهرها في سجلك فقط. لكل نوع مفتاح مستقل.</li>
+          <li>يحدث ذلك بين حديد ومخزن الصحة على الهاتف نفسه. لا تُرسل بيانات الصحة إلى المطوّر ولا إلى PostHog، ولا تُستخدم للإعلان، ولا تُباع، ولا تُسلَّم لأي طرف آخر.</li>
+          <li>لا يُرسل إلى المدرّب الذكي أي شيء من بيانات الصحة إلا وزن الجسم إن اخترته بنفسك في الميزة التالية.</li>
+          <li>لإيقافها: الإعدادات ← البيانات. ولسحب الإذن: من Health Connect أو تطبيق Health نفسه. ما كُتب هناك يبقى حتى تحذفه منه.</li>
+        </ul>
+        <h3 id="ar-coach">مدرّب الذكاء الاصطناعي بمفتاحك</h3>
+        <ul>
+          <li>يعمل فقط بعد أن تختار مزوّدًا (Anthropic أو OpenAI أو Google Gemini، أو خادمًا تكتب عنوانه) وتُدخل مفتاحك الخاص من حسابك لديه.</li>
+          <li>عندها يرسل هاتفك مباشرة إلى المزوّد الذي اخترته: رسائلك، وأنواع البيانات التي حدّدتها. التمارين والأرقام القياسية والروتينات محدّدة افتراضيًا، ووزن الجسم والطعام والملاحظات غير محدّدة. لا يُرسل اسمك ولا أسماء جيماتك ولا صورك ولا موقعك، وتعرض لك الشاشة النص الكامل المرسل.</li>
+          <li>لا يمرّ شيء من ذلك بخادم لحديد. يتعامل المزوّد مع ما يصله وفق حسابك لديه وشروطه: <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>، <a href="https://openai.com/policies/privacy-policy">OpenAI</a>، <a href="https://policies.google.com/privacy">Google</a>.</li>
+          <li>يُحفظ المفتاح والمحادثة مشفّرين في مخزن المفاتيح الآمن على هاتفك (Android Keystore أو iOS Keychain)، ولا يدخلان في أي نسخة احتياطية. يمكنك مسح المحادثة أو إزالة المفتاح من شاشة المدرّب. وعلى iPhone قد يبقيان بعد حذف التطبيق، فأزلهما قبل حذفه.</li>
+          <li>الاتصال مشفّر (HTTPS)، إلا إذا كتبت أنت عنوان خادم على شبكتك المنزلية يبدأ بـ<code>http://</code>، والشاشة تنبّهك إلى ذلك.</li>
+        </ul>
+        <h3 id="ar-location">الموقع</h3>
+        <ul>
+          <li>يقرأ حديد موقعك الدقيق حين تحفظ مكان جيم، وإذا فعّلت التبديل التلقائي إلى الجيم الذي أنت فيه، فعند فتح التطبيق ليعرف أي جيم هو.</li>
+          <li>إذا فعّلت تذكير الوصول أو المغادرة (حيث يكون متاحًا)، يراقب الهاتف نطاق الجيمات التي اخترتها <strong>حتى والتطبيق مغلق</strong>، ليذكّرك عند وصولك أو مغادرتك فقط.</li>
+          <li>يُحفظ مكان الجيم على هاتفك، ويدخل في ملف النسخة الاحتياطية إن صنعت واحدة. لا يُرسل موقعك إلى المطوّر ولا إلى أي أحد، ولا يحتفظ حديد بسجل لتحركاتك.</li>
+          <li>لحذفه: افتح الجيم ثم الموقع وأزله، أو اسحب الإذن من إعدادات الهاتف.</li>
+        </ul>
+
+        <h2 id="ar-7">٧. أذونات أندرويد</h2>
         <ul>
           <li><code>POST_NOTIFICATIONS</code> و<code>POST_PROMOTED_NOTIFICATIONS</code>: لعرض الجلسة الجارية ومؤقت الراحة.</li>
           <li><code>SCHEDULE_EXACT_ALARM</code>: ليرنّ مؤقت الراحة في وقته بالضبط حتى والشاشة مطفأة.</li>
@@ -276,17 +309,23 @@
           <li><code>CAMERA</code>: لالتقاط الصور وتصوير المجموعات كما هو موضّح أعلاه، وعند استخدامك لهما فقط.</li>
           <li><code>NFC</code>: لكتابة رابط على ملصق NFC عندما تطلب ذلك.</li>
           <li><code>WRITE_EXTERNAL_STORAGE</code>: على إصدارات أندرويد القديمة فقط، لحفظ نسخة احتياطية أو صورة في المكان الذي تختاره.</li>
-          <li><code>INTERNET</code>: فقط لإرسال الإحصاءات وتقارير الأعطال المجهولة الموضّحة أعلاه.</li>
+          <li><code>FOREGROUND_SERVICE</code>: لإبقاء الجلسة الجارية ومؤقت الراحة يعملان وأنت خارج التطبيق.</li>
+          <li><code>CAMERA</code>: فقط عند التقاط صورة أو قراءة رمز، كما في القسم ٤.</li>
+          <li><code>NFC</code>: لقراءة ملصق NFC تربطه أنت بتمرين أو روتين، أو الكتابة عليه.</li>
+          <li><code>ACCESS_COARSE_LOCATION</code> و<code>ACCESS_FINE_LOCATION</code>: لحفظ مكان الجيم ومعرفة أي جيم أنت فيه، بعد طلبك.</li>
+          <li><code>ACCESS_BACKGROUND_LOCATION</code>: لتذكير الوصول والمغادرة فقط، في الإصدارات التي تتضمنه وبعد أن تفعّله.</li>
+          <li>أذونات <code>health</code> (كتابة التمارين والمسافة والوزن ونسبة الدهون، وقراءة الوزن ونسبة الدهون والطول): للمزامنة مع Health Connect بعد أن تفعّلها.</li>
+          <li><code>INTERNET</code> و<code>ACCESS_NETWORK_STATE</code>: لإرسال الإحصاءات وتقارير الأعطال المجهولة، وللوصول إلى مزوّد المدرّب الذكي إن أعددته.</li>
         </ul>
 
-        <h2 id="ar-7">٧. النسخ الاحتياطي والمشاركة</h2>
+        <h2 id="ar-8">٨. النسخ الاحتياطي والمشاركة</h2>
         <p>
           يمكنك تصدير بياناتك إلى ملف أو بصيغة CSV واستيرادها لاحقًا. ملف النسخة الاحتياطية يضم صورك وبطاقات الجيم أيضًا، أما فيديوهات مجموعاتك فتبقى على الهاتف ولا تدخل فيه. الملف يذهب إلى حيث ترسله أنت،
           ومن تلك اللحظة تحكمه سياسة خصوصية الخدمة التي اخترتها، لا هذه السياسة. ومشاركة روتين أو
           بطاقة تمرين تعمل بالطريقة نفسها: يسلّم التطبيق الملف لقائمة المشاركة في النظام وأنت تختار الوجهة.
         </p>
 
-        <h2 id="ar-8">٨. روابط خارجية</h2>
+        <h2 id="ar-9">٩. روابط خارجية</h2>
         <p>
           زر «شاهد فيديو» يفتح بحثًا على YouTube في تطبيقه أو في المتصفح، ورابط التقييم يفتح متجر
           التطبيقات. ما يحدث هناك تحكمه سياسة خصوصية تلك الخدمة.
@@ -298,10 +337,10 @@
           جزء من تقييمك أو حسابك.
         </p>
 
-        <h2 id="ar-9">٩. خصوصية الأطفال</h2>
+        <h2 id="ar-10">١٠. خصوصية الأطفال</h2>
         <p>حديد تطبيق لياقة لعموم المستخدمين وليس موجّهًا للأطفال. لا يجمع معلومات شخصية من أي شخص مهما كان عمره، والتقارير المجهولة أعلاه واحدة لكل المستخدمين.</p>
 
-        <h2 id="delete-ar">١٠. حذف بياناتك</h2>
+        <h2 id="delete-ar">١١. حذف بياناتك</h2>
         <p>
           حذف التطبيق يمحو بياناته. وعلى أندرويد يمكنك مسحها أيضًا من
           <strong>الإعدادات ← التطبيقات ← حديد ← التخزين ← مسح البيانات</strong>. لا يوجد حساب لتغلقه.
@@ -309,13 +348,13 @@
           التثبيت تبدأ بمعرّف جديد غير مرتبط بالسابق.
         </p>
 
-        <h2 id="ar-11">١١. تعديلات السياسة</h2>
+        <h2 id="ar-12">١٢. تعديلات السياسة</h2>
         <p>
           إذا أرسل إصدار مستقبلي من حديد أي شيء يتجاوز ما هو موضّح هنا، ستُحدَّث هذه الصفحة قبل إطلاق
           ذلك الإصدار، وسيُوضَّح التغيير بلغة صريحة.
         </p>
 
-        <h2 id="ar-12">١٢. التواصل</h2>
+        <h2 id="ar-13">١٣. التواصل</h2>
         <p>
           <span lang="en">Mohamed Gado</span> (محمد جادو): <a href="mailto:booogado@gmail.com">booogado@gmail.com</a>
         </p>
@@ -341,10 +380,10 @@
           <h2 class="title">Privacy Policy for Hadeed</h2>
         <p class="lede">
           Hadeed plans and logs your gym workouts, with a food diary and calorie counter. It works
-          offline, with no account and no ads, and everything you log stays on your phone.
+          offline, with no account and no ads, and everything you log stays on your phone unless you send it somewhere.
         </p>
         <p class="meta">
-          Last updated: <b><time datetime="2026-12-23">23 December 2026</time></b> · iPhone and Android
+          Last updated: <b><time datetime="2026-12-24">24 December 2026</time></b> · iPhone and Android
           · Package <code>com.mohamedgado.hadeed</code>
         </p>
         </div>
@@ -354,8 +393,13 @@
         <div class="glance">
           <h2>At a glance</h2>
           <ul>
-            <li>No account, no ads, no sync, no data sales.</li>
-            <li>Your workouts, weights, food, notes and photos are stored <strong>on your device only</strong>.</li>
+            <li>No account, no ads, no Hadeed server that receives what you log, no data sales.</li>
+            <li>Your workouts, weights, food, notes and photos are stored <strong>on your device</strong>.</li>
+            <li>
+              Two optional features, off until you turn them on, pass data out of Hadeed: sync with
+              Health Connect or Apple Health on your phone, and an AI coach you use with your own key.
+            </li>
+            <li>Location is optional and never leaves your phone.</li>
             <li>
               The app sends anonymous usage statistics and crash reports (PostHog, EU servers). They
               <strong>never include your workouts, weights, notes or food</strong>.
@@ -373,13 +417,14 @@
             <li><a href="#en-3">What Hadeed sends</a></li>
             <li><a href="#en-4">Camera, microphone, photos, NFC and Face ID</a></li>
             <li><a href="#en-5">Notifications and the rest timer</a></li>
-            <li><a href="#en-6">Android permissions</a></li>
-            <li><a href="#en-7">Backups and sharing</a></li>
-            <li><a href="#en-8">External links</a></li>
-            <li><a href="#en-9">Children's privacy</a></li>
+            <li><a href="#en-6">Optional features that use more data</a></li>
+            <li><a href="#en-7">Android permissions</a></li>
+            <li><a href="#en-8">Backups and sharing</a></li>
+            <li><a href="#en-9">External links</a></li>
+            <li><a href="#en-10">Children's privacy</a></li>
             <li><a href="#delete">Deleting your data</a></li>
-            <li><a href="#en-11">Changes to this policy</a></li>
-            <li><a href="#en-12">Contact</a></li>
+            <li><a href="#en-12">Changes to this policy</a></li>
+            <li><a href="#en-13">Contact</a></li>
           </ol>
         </nav>
 
@@ -394,7 +439,7 @@
         </p>
 
         <h2 id="en-2">2. What stays on your device</h2>
-        <p>The app stores the following <strong>on your device only</strong>, so it can show you your own history. None of it is sent:</p>
+        <p>The app stores the following <strong>on your device</strong>, so it can show you your own history. None of it reaches the developer, and it leaves the app only if you turn on one of the two features in <a href="#en-6">section 6</a> or export it yourself:</p>
         <ul>
           <li>Your workouts: exercises, sets, reps, weights, dates, rest times and notes.</li>
           <li>Your routines and your week plan.</li>
@@ -403,9 +448,10 @@
           <li>Your settings: language, units, theme, rest-timer length, goals.</li>
           <li>Photos and videos you take or choose: a profile picture, progress pictures and videos of your sets, kept in the app's own storage.</li>
           <li>Gym membership cards you add: the number, the name and a photo of the card if you add one.</li>
+          <li>The gyms you add: name, equipment, and the gym's position if you set it.</li>
           <li>If you add the home-screen widget, it shows today's plan from the same on-device data, so anyone who sees your home screen can see it.</li>
         </ul>
-        <p>None of it is shared, sold or used for advertising, and the developer has no way to see it.</p>
+        <p>None of it is sold or used for advertising, and the developer has no way to see it.</p>
 
         <h2 id="en-3">3. What Hadeed sends: anonymous usage and crash reports</h2>
         <p>The app uses <a href="https://posthog.com/privacy">PostHog</a>, hosted in the European Union (Frankfurt), to receive:</p>
@@ -433,7 +479,33 @@
           scheduled on your device; no server sends them.
         </p>
 
-        <h2 id="en-6">6. Android permissions</h2>
+        <h2 id="en-6">6. Optional features that use more data</h2>
+        <p>Each of these is off until you turn it on, and you can turn it off at any time. The developer receives nothing from any of them.</p>
+        <h3 id="en-health">Sync with Health Connect or Apple Health</h3>
+        <ul>
+          <li>When it is on, Hadeed writes your workouts (time, length, exercises, reps and distance), body weight and body fat to the health store on your phone.</li>
+          <li>It reads body weight, body fat and height that other apps saved there, only to show them in your log. Each kind has its own switch.</li>
+          <li>This happens between Hadeed and the health store on the same phone. Health data is never sent to the developer or to PostHog, never used for advertising, never sold and never handed to anybody else.</li>
+          <li>Nothing from the health store goes to the AI coach, except body weight if you pick it yourself in the feature below.</li>
+          <li>To stop: Settings, Data. To take back access: in Health Connect or in the Health app itself. What was written there stays until you delete it there.</li>
+        </ul>
+        <h3 id="en-coach">AI coach on your own key</h3>
+        <ul>
+          <li>It works only after you choose a provider (Anthropic, OpenAI, Google Gemini, or a server whose address you type) and enter your own key from your account with them.</li>
+          <li>Your phone then sends straight to the provider you chose: your messages, and the kinds of data you ticked. Workouts, records and routines are ticked at first; body weight, food and notes are not. Your name, your gyms' names, photos and location are not sent, and the screen shows you the exact text that is.</li>
+          <li>None of it passes through a Hadeed server. The provider handles what it receives under your account and its terms: <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>, <a href="https://policies.google.com/privacy">Google</a>.</li>
+          <li>The key and the chat are kept encrypted in your phone's secure key storage (Android Keystore or iOS Keychain) and are in no backup. You can clear the chat or remove the key on the coach's screen. On an iPhone they can outlive the app, so remove them before you delete it.</li>
+          <li>The connection is encrypted (HTTPS), unless you type an <code>http://</code> address of a server on your own network; the screen warns you about that.</li>
+        </ul>
+        <h3 id="en-location">Location</h3>
+        <ul>
+          <li>Hadeed reads your precise location when you save where a gym is and, if you turn on “Switch to the gym I’m at”, when you open the app, to see which one that is.</li>
+          <li>If you turn on arrive or leave reminders (where they are offered), the phone watches the area round the gyms you chose, <strong>also while the app is closed</strong>, only to remind you when you arrive or leave.</li>
+          <li>A gym's position is kept on your phone, and is in your backup file if you make one. Your location is not sent to the developer or to anybody else, and Hadeed keeps no history of where you have been.</li>
+          <li>To delete it: open the gym, then Location, and remove it, or take the permission back in the phone's settings.</li>
+        </ul>
+
+        <h2 id="en-7">7. Android permissions</h2>
         <div class="table-scroll">
           <table>
             <caption>Each Android permission and why Hadeed asks for it</caption>
@@ -451,12 +523,16 @@
               <tr><td><code>CAMERA</code></td><td>To take photos and film sets as described above, only while you use those screens.</td></tr>
               <tr><td><code>NFC</code></td><td>To write a link to an NFC tag when you ask for it.</td></tr>
               <tr><td><code>WRITE_EXTERNAL_STORAGE</code></td><td>Old Android versions only: to save a backup or an image where you choose.</td></tr>
-              <tr><td><code>INTERNET</code></td><td>Only to send the anonymous usage and crash reports described above.</td></tr>
+              <tr><td><code>FOREGROUND_SERVICE</code></td><td>To keep the live session and the rest timer running while you are outside the app.</td></tr>
+              <tr><td><code>ACCESS_COARSE_LOCATION</code><br /><code>ACCESS_FINE_LOCATION</code></td><td>To save where a gym is and to see which gym you are at, after you ask for it.</td></tr>
+              <tr><td><code>ACCESS_BACKGROUND_LOCATION</code></td><td>Only for arrive and leave reminders, in versions that offer them and after you turn them on.</td></tr>
+              <tr><td><code>health.WRITE_EXERCISE</code><br /><code>health.WRITE_DISTANCE</code><br /><code>health.WRITE_WEIGHT</code><br /><code>health.WRITE_BODY_FAT</code><br /><code>health.READ_WEIGHT</code><br /><code>health.READ_BODY_FAT</code><br /><code>health.READ_HEIGHT</code></td><td>To sync with Health Connect after you turn that on.</td></tr>
+              <tr><td><code>INTERNET</code><br /><code>ACCESS_NETWORK_STATE</code></td><td>To send the anonymous usage and crash reports, and to reach the AI coach's provider if you set one up.</td></tr>
             </tbody>
           </table>
         </div>
 
-        <h2 id="en-7">7. Backups and sharing</h2>
+        <h2 id="en-8">8. Backups and sharing</h2>
         <p>
           You can export your data to a file or a CSV and import it again. A backup file also holds your photos and gym cards; videos of your sets stay on the phone and are left out of it. That file goes wherever you
           send it, and from that point it is covered by the privacy policy of the service you chose, not
@@ -464,7 +540,7 @@
           system share sheet and you pick the destination.
         </p>
 
-        <h2 id="en-8">8. External links</h2>
+        <h2 id="en-9">9. External links</h2>
         <p>
           The "Watch video" button opens a YouTube search in its app or your browser, and the rating link
           opens the app store. What happens there is covered by that service's privacy policy.
@@ -476,10 +552,10 @@
           Apple's privacy policy, and the app receives no part of your rating or account.
         </p>
 
-        <h2 id="en-9">9. Children's privacy</h2>
+        <h2 id="en-10">10. Children's privacy</h2>
         <p>Hadeed is a general-audience fitness app, not directed at children. It collects no personal information from anyone, of any age; the anonymous reports above are the same for every user.</p>
 
-        <h2 id="delete">10. Deleting your data</h2>
+        <h2 id="delete">11. Deleting your data</h2>
         <p>
           Deleting the app removes its data. On Android you can also clear it from
           <strong>Settings → Apps → Hadeed → Storage → Clear data</strong>. There is no account to close.
@@ -487,13 +563,13 @@
           below; reinstalling also starts a new, unlinked ID.
         </p>
 
-        <h2 id="en-11">11. Changes to this policy</h2>
+        <h2 id="en-12">12. Changes to this policy</h2>
         <p>
           If a future version of Hadeed sends anything beyond what is described here, this page will be
           updated before that version ships, and the change will be described plainly.
         </p>
 
-        <h2 id="en-12">12. Contact</h2>
+        <h2 id="en-13">13. Contact</h2>
         <p>
           Mohamed Gado: <a href="mailto:booogado@gmail.com">booogado@gmail.com</a>
         </p>

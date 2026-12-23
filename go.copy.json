@@ -7,7 +7,7 @@
   "image": "og.jpg?v=2",
   "en": {
     "title": "Hadeed: Gym Workout Tracker, Week Plan & Calorie Counter",
-    "description": "Hadeed is a free, offline gym workout tracker and planner: a week plan for any schedule, 5,800+ exercises you see move, sets, PRs, calories. No ads, no account.",
+    "description": "Hadeed is a free, offline gym workout tracker and planner: a week plan, 2,100+ exercises with moving figures, sets, PRs, calories. No ads, no account.",
     "ogAlt": "Hadeed: the week plan screen, days trained over six weeks and today's push session",
     "ldName": "Hadeed",
     "ldAlt": "حديد",
@@ -21,7 +21,7 @@
     "play": "Get it on Google Play",
     "facts": [
       [
-        "5,800+",
+        "2,100+",
         "exercises, most drawn in motion"
       ],
       [
@@ -63,8 +63,8 @@
       [
         "exercise",
         "Exercises",
-        "5,800+ exercises, and you see each one move",
-        "Over 5,000 come with a drawn figure that loops through the rep, plus form steps, common mistakes and the muscles worked. Barbell, dumbbell, machine, cable, kettlebell, band and bodyweight."
+        "2,100+ exercises, with figures that move",
+        "Over 1,500 come with a drawn figure that loops through the rep, plus form steps, common mistakes and the muscles worked. Barbell, dumbbell, machine, cable, kettlebell, band and bodyweight."
       ],
       [
         "progress",
@@ -108,7 +108,7 @@
       "Sixteen languages, full right-to-left Arabic"
     ],
     "privH": "No ads. Your training stays on your phone.",
-    "privP": "Hadeed needs no account and no email. Your workouts, weights, notes and food stay on your device. Anonymous usage statistics and crash reports help fix bugs and never include them.",
+    "privP": "Hadeed needs no account and no email. Your workouts, weights, notes and food stay on your device unless you send them somewhere yourself. Anonymous usage statistics and crash reports help fix bugs and never include them.",
     "priv": [
       "No ads",
       "No account needed",
@@ -166,7 +166,7 @@
   },
   "ar": {
     "title": "حديد: تطبيق جدول تمارين الجيم وسجل التمرين وحساب السعرات",
-    "description": "حديد تطبيق مجاني لتسجيل تمارين الجيم وتخطيطها بدون إنترنت: خطة أسبوعية لأي جدول، وأكثر من 5800 تمرين تراها تتحرك، ومجموعات وأرقام قياسية وسعرات. بلا إعلانات.",
+    "description": "حديد تطبيق مجاني لتسجيل تمارين الجيم وتخطيطها بدون إنترنت: خطة أسبوعية لأي جدول، وأكثر من 2100 تمرين بشخصيات تتحرك، ومجموعات وأرقام قياسية وسعرات. بلا إعلانات.",
     "ogAlt": "حديد: شاشة خطة الأسبوع، أيام التمرين في آخر ستة أسابيع وتمرين الدفع اليوم",
     "ldName": "حديد",
     "ldAlt": "Hadeed",
@@ -180,7 +180,7 @@
     "play": "احصل عليه من Google Play",
     "facts": [
       [
-        "+5800",
+        "+2100",
         "تمرين، أغلبها مرسوم يتحرك"
       ],
       [
@@ -222,8 +222,8 @@
       [
         "exercise-ar",
         "التمارين",
-        "أكثر من 5800 تمرين، وترى كل واحد يتحرك",
-        "أكثر من 5000 تمرين بشخصية مرسومة تكرر الحركة، مع خطوات الأداء والأخطاء الشائعة والعضلات العاملة. بار ودمبل وأجهزة وكابل وكيتلبل وأحزمة مطاطية ووزن الجسم."
+        "أكثر من 2100 تمرين، بشخصيات تتحرك",
+        "أكثر من 1500 تمرين بشخصية مرسومة تكرر الحركة، مع خطوات الأداء والأخطاء الشائعة والعضلات العاملة. بار ودمبل وأجهزة وكابل وكيتلبل وأحزمة مطاطية ووزن الجسم."
       ],
       [
         "progress-ar",
@@ -267,7 +267,7 @@
       "ست عشرة لغة، مع عربية كاملة من اليمين إلى اليسار"
     ],
     "privH": "بلا إعلانات. تمارينك تبقى على هاتفك.",
-    "privP": "حديد لا يحتاج حسابًا ولا بريدًا إلكترونيًا. تمارينك وأوزانك وملاحظاتك وطعامك تبقى على جهازك. إحصاءات الاستخدام المجهولة وتقارير الأعطال تساعد على إصلاح الأخطاء ولا تتضمنها أبدًا.",
+    "privP": "حديد لا يحتاج حسابًا ولا بريدًا إلكترونيًا. تمارينك وأوزانك وملاحظاتك وطعامك تبقى على جهازك ما لم ترسلها أنت. إحصاءات الاستخدام المجهولة وتقارير الأعطال تساعد على إصلاح الأخطاء ولا تتضمنها أبدًا.",
     "priv": [
       "بلا إعلانات",
       "بدون حساب",
