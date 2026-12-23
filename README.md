@@ -37,7 +37,8 @@ page builder and SEO gate. A change to the shared look goes into all four.
 
 - **Permissions** list the merged release manifest: the app's own plus what plugins add
   (`local_auth` adds `USE_BIOMETRIC`). Re-check after a dependency change.
-- **iPhone** asks for camera, photos and Face ID; each is described in section 4.
+- **iPhone** asks for camera, microphone, photos and Face ID; each is described in section 4.
+  Android also declares `CAMERA` and `NFC`, and removes the camera plugin's `RECORD_AUDIO`.
 - **Analytics:** PostHog EU, counts and choices only, never workouts, weights, notes or food.
   The page footers disclose the cookieless count on mohamedgado.com; keep them in step.
 - If the app ever sends something new, update the policy before that version ships.

@@ -109,7 +109,7 @@
         "alternateName": "سياسة الخصوصية لتطبيق حديد",
         "url": "https://www.mohamedgado.com/projects/hadeed/privacy",
         "inLanguage": ["ar", "en"],
-        "dateModified": "2026-12-06",
+        "dateModified": "2026-12-23",
         "isPartOf": { "@id": "https://www.mohamedgado.com/#website" },
         "about": {
           "@type": "MobileApplication",
@@ -174,7 +174,7 @@
           بلا حساب وبلا إعلانات، وكل ما تسجله يبقى على هاتفك.
         </p>
         <p class="meta">
-          آخر تحديث: <b><time datetime="2026-12-06">٦ ديسمبر ٢٠٢٦</time></b> · على iPhone وأندرويد
+          آخر تحديث: <b><time datetime="2026-12-23">٢٣ ديسمبر ٢٠٢٦</time></b> · على iPhone وأندرويد
           · معرّف الحزمة <code>com.mohamedgado.hadeed</code>
         </p>
         </div>
@@ -190,7 +190,7 @@
               يرسل التطبيق إحصاءات استخدام مجهولة وتقارير أعطال (PostHog، خوادم في الاتحاد الأوروبي)،
               وهي <strong>لا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك</strong>.
             </li>
-            <li>الكاميرا والصور وFace ID اختيارية، وتتم معالجتها على الجهاز.</li>
+            <li>الكاميرا والميكروفون والصور وNFC وFace ID اختيارية، وتتم معالجتها على الجهاز.</li>
             <li>حذف التطبيق يمحو كل بياناتك المخزّنة على الجهاز.</li>
           </ul>
         </div>
@@ -201,7 +201,7 @@
             <li><a href="#ar-1">من نحن ونطاق السياسة</a></li>
             <li><a href="#ar-2">ما يبقى على جهازك</a></li>
             <li><a href="#ar-3">ما يرسله حديد</a></li>
-            <li><a href="#ar-4">الكاميرا والصور وFace ID</a></li>
+            <li><a href="#ar-4">الكاميرا والميكروفون والصور وNFC وFace ID</a></li>
             <li><a href="#ar-5">الإشعارات ومؤقت الراحة</a></li>
             <li><a href="#ar-6">أذونات أندرويد</a></li>
             <li><a href="#ar-7">النسخ الاحتياطي والمشاركة</a></li>
@@ -232,7 +232,8 @@
           <li>يوميات الطعام والسعرات وقياسات الجسم ووزنك.</li>
           <li>ملفك الشخصي الذي تدخله بنفسك: الاسم والمعرّف، واختياريًا النوع والعمر والطول والوزن، لحساب إحصاءاتك وأهدافك.</li>
           <li>إعداداتك: اللغة والوحدات والمظهر ومدة الراحة والأهداف.</li>
-          <li>الصور التي تختارها: صورة الملف الشخصي وصور التقدم، منسوخة إلى مساحة التطبيق الخاصة.</li>
+          <li>الصور والفيديوهات التي تلتقطها أو تختارها: صورة الملف الشخصي وصور التقدم وفيديوهات مجموعاتك، محفوظة في مساحة التطبيق الخاصة.</li>
+          <li>بطاقات اشتراك الجيم التي تضيفها: الرقم والاسم وصورة البطاقة إن أضفتها.</li>
           <li>إن أضفت ويدجت الشاشة الرئيسية، فهو يعرض خطة اليوم من البيانات نفسها على جهازك، فيراها كل من يرى شاشتك الرئيسية.</li>
         </ul>
         <p>لا يُشارك شيء من ذلك ولا يُباع ولا يُستخدم للإعلان، ولا يستطيع المطوّر الاطلاع عليه.</p>
@@ -247,10 +248,12 @@
         </ul>
         <p>تُرسل هذه البيانات مشفّرة (HTTPS)، وتُستخدم فقط لفهم استخدام التطبيق وإصلاح الأعطال، ولا تُباع ولا تُشارك مع معلنين. تعالجها PostHog نيابةً عن المطوّر، وتُحفظ مدة أقصاها 12 شهرًا.</p>
 
-        <h2 id="ar-4">٤. الكاميرا والصور وFace ID</h2>
+        <h2 id="ar-4">٤. الكاميرا والميكروفون والصور وNFC وFace ID</h2>
         <ul>
-          <li><strong>الكاميرا</strong>: لتسمية جهاز في الجيم من صورة، ولصورة ملفك الشخصي. التعرّف على الجهاز يتم بنموذج يعمل على هاتفك، والصورة لا تُرفع إلى أي مكان.</li>
-          <li><strong>الصور</strong>: لاختيار صورة للملف الشخصي أو صور التقدم أو جهاز تريد التعرّف عليه، ولحفظ بطاقات التمرين والملصقات التي تصنعها في ألبوم الصور. يمرّر منتقي النظام الصورة التي تختارها فقط.</li>
+          <li><strong>الكاميرا</strong>: لتسمية جهاز في الجيم من صورة، ولصورة ملفك الشخصي وصور التقدم وصورة بطاقة الجيم، ولتصوير مجموعة بالفيديو. التعرّف على الجهاز يتم بنموذج يعمل على هاتفك، ولا تُرفع أي صورة أو فيديو إلى أي مكان.</li>
+          <li><strong>الميكروفون</strong>: على iPhone فقط، لتسجيل الصوت مع فيديو المجموعة أثناء تصويرك له. لا يستخدمه التطبيق في أي وقت آخر، ولا يطلبه على أندرويد.</li>
+          <li><strong>الصور</strong>: لاختيار صورة للملف الشخصي أو صور التقدم أو جهاز تريد التعرّف عليه، ولحفظ بطاقات التمرين والملصقات التي تصنعها في ألبوم الصور. يمرّر منتقي النظام الصورة التي تختارها فقط. عند إضافة صور تقدم قديمة يقرأ التطبيق تاريخ التقاطها من الملف ليضعها في يومها الصحيح.</li>
+          <li><strong>NFC</strong>: على أندرويد فقط، لكتابة رابط على ملصق NFC تقرّبه من الهاتف، يفتح بطاقتك أو تمرينًا بعينه أو يبدأ الجلسة. الملصق يحمل الرابط فقط، لا رقم بطاقتك ولا بياناتك.</li>
           <li><strong>Face ID أو البصمة</strong>: لفتح التطبيق عند تفعيل قفل التطبيق. يتحقق النظام من وجهك أو بصمتك، والتطبيق لا يرى إلا النتيجة: نجح أو لم ينجح.</li>
         </ul>
         <p>كل ذلك اختياري، والتطبيق يعمل كاملًا بدونه.</p>
@@ -270,13 +273,15 @@
           <li><code>RECEIVE_BOOT_COMPLETED</code>: لاستعادة تذكيراتك بعد إعادة تشغيل الهاتف.</li>
           <li><code>WAKE_LOCK</code>: لإبقاء المؤقت دقيقًا أثناء التمرين.</li>
           <li><code>USE_BIOMETRIC</code>: لفتح التطبيق ببصمتك أو وجهك عند تفعيل قفل التطبيق فقط.</li>
+          <li><code>CAMERA</code>: لالتقاط الصور وتصوير المجموعات كما هو موضّح أعلاه، وعند استخدامك لهما فقط.</li>
+          <li><code>NFC</code>: لكتابة رابط على ملصق NFC عندما تطلب ذلك.</li>
           <li><code>WRITE_EXTERNAL_STORAGE</code>: على إصدارات أندرويد القديمة فقط، لحفظ نسخة احتياطية أو صورة في المكان الذي تختاره.</li>
           <li><code>INTERNET</code>: فقط لإرسال الإحصاءات وتقارير الأعطال المجهولة الموضّحة أعلاه.</li>
         </ul>
 
         <h2 id="ar-7">٧. النسخ الاحتياطي والمشاركة</h2>
         <p>
-          يمكنك تصدير بياناتك إلى ملف أو بصيغة CSV واستيرادها لاحقًا. الملف يذهب إلى حيث ترسله أنت،
+          يمكنك تصدير بياناتك إلى ملف أو بصيغة CSV واستيرادها لاحقًا. ملف النسخة الاحتياطية يضم صورك وبطاقات الجيم أيضًا، أما فيديوهات مجموعاتك فتبقى على الهاتف ولا تدخل فيه. الملف يذهب إلى حيث ترسله أنت،
           ومن تلك اللحظة تحكمه سياسة خصوصية الخدمة التي اخترتها، لا هذه السياسة. ومشاركة روتين أو
           بطاقة تمرين تعمل بالطريقة نفسها: يسلّم التطبيق الملف لقائمة المشاركة في النظام وأنت تختار الوجهة.
         </p>
@@ -339,7 +344,7 @@
           offline, with no account and no ads, and everything you log stays on your phone.
         </p>
         <p class="meta">
-          Last updated: <b><time datetime="2026-12-06">6 December 2026</time></b> · iPhone and Android
+          Last updated: <b><time datetime="2026-12-23">23 December 2026</time></b> · iPhone and Android
           · Package <code>com.mohamedgado.hadeed</code>
         </p>
         </div>
@@ -355,7 +360,7 @@
               The app sends anonymous usage statistics and crash reports (PostHog, EU servers). They
               <strong>never include your workouts, weights, notes or food</strong>.
             </li>
-            <li>Camera, photos and Face ID are optional and processed on the device.</li>
+            <li>Camera, microphone, photos, NFC and Face ID are optional and processed on the device.</li>
             <li>Deleting the app erases everything it stored on the device.</li>
           </ul>
         </div>
@@ -366,7 +371,7 @@
             <li><a href="#en-1">Who we are and what this covers</a></li>
             <li><a href="#en-2">What stays on your device</a></li>
             <li><a href="#en-3">What Hadeed sends</a></li>
-            <li><a href="#en-4">Camera, photos and Face ID</a></li>
+            <li><a href="#en-4">Camera, microphone, photos, NFC and Face ID</a></li>
             <li><a href="#en-5">Notifications and the rest timer</a></li>
             <li><a href="#en-6">Android permissions</a></li>
             <li><a href="#en-7">Backups and sharing</a></li>
@@ -396,7 +401,8 @@
           <li>Your food diary, calories, body measurements and bodyweight.</li>
           <li>A profile you fill in yourself: a display name, a handle, and optionally sex, age, height and weight, used to compute your stats and targets.</li>
           <li>Your settings: language, units, theme, rest-timer length, goals.</li>
-          <li>Photos you choose: a profile picture and progress pictures, copied into the app's own storage.</li>
+          <li>Photos and videos you take or choose: a profile picture, progress pictures and videos of your sets, kept in the app's own storage.</li>
+          <li>Gym membership cards you add: the number, the name and a photo of the card if you add one.</li>
           <li>If you add the home-screen widget, it shows today's plan from the same on-device data, so anyone who sees your home screen can see it.</li>
         </ul>
         <p>None of it is shared, sold or used for advertising, and the developer has no way to see it.</p>
@@ -411,10 +417,12 @@
         </ul>
         <p>This data is sent encrypted (HTTPS), used only to understand how the app is used and to fix bugs, and is not sold or shared with advertisers. PostHog processes it on the developer's behalf. It is kept for up to 12 months.</p>
 
-        <h2 id="en-4">4. Camera, photos and Face ID</h2>
+        <h2 id="en-4">4. Camera, microphone, photos, NFC and Face ID</h2>
         <ul>
-          <li><strong>Camera</strong>: to name a gym machine from a photo and to set your profile picture. The machine is recognised by a model that runs on your phone; the photo is not uploaded anywhere.</li>
-          <li><strong>Photos</strong>: to pick a profile picture, progress pictures or a machine to identify, and to save the workout cards and stickers you create to your photo library. The system picker hands the app only the photo you chose.</li>
+          <li><strong>Camera</strong>: to name a gym machine from a photo, to take your profile picture, progress pictures and a photo of your gym card, and to film a set. The machine is recognised by a model that runs on your phone; no photo or video is uploaded anywhere.</li>
+          <li><strong>Microphone</strong>: on iPhone only, to record sound with the video while you film a set. The app uses it at no other time, and does not ask for it on Android.</li>
+          <li><strong>Photos</strong>: to pick a profile picture, progress pictures or a machine to identify, and to save the workout cards and stickers you create to your photo library. The system picker hands the app only the photo you chose. When you add older progress pictures, the app reads the date each was taken from the file, to put it on the right day.</li>
+          <li><strong>NFC</strong>: on Android only, to write a link to an NFC tag you hold against the phone, which opens your card or an exercise, or starts a workout. The tag holds only the link, never your card number or your data.</li>
           <li><strong>Face ID or fingerprint</strong>: to unlock the app when you turn on App Lock. The system checks your face or fingerprint; the app only learns whether it passed.</li>
         </ul>
         <p>All of these are optional, and the app works fully without them.</p>
@@ -440,6 +448,8 @@
               <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>To restore your scheduled reminders after the phone restarts.</td></tr>
               <tr><td><code>WAKE_LOCK</code></td><td>To keep the timer accurate during a set.</td></tr>
               <tr><td><code>USE_BIOMETRIC</code></td><td>Only to unlock the app with your fingerprint or face when you turn on App Lock.</td></tr>
+              <tr><td><code>CAMERA</code></td><td>To take photos and film sets as described above, only while you use those screens.</td></tr>
+              <tr><td><code>NFC</code></td><td>To write a link to an NFC tag when you ask for it.</td></tr>
               <tr><td><code>WRITE_EXTERNAL_STORAGE</code></td><td>Old Android versions only: to save a backup or an image where you choose.</td></tr>
               <tr><td><code>INTERNET</code></td><td>Only to send the anonymous usage and crash reports described above.</td></tr>
             </tbody>
@@ -448,7 +458,7 @@
 
         <h2 id="en-7">7. Backups and sharing</h2>
         <p>
-          You can export your data to a file or a CSV and import it again. That file goes wherever you
+          You can export your data to a file or a CSV and import it again. A backup file also holds your photos and gym cards; videos of your sets stay on the phone and are left out of it. That file goes wherever you
           send it, and from that point it is covered by the privacy policy of the service you chose, not
           this one. Sharing a routine or a workout card works the same way: the app hands the file to the
           system share sheet and you pick the destination.
