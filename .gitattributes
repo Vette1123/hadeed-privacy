@@ -1,0 +1,2 @@
+# The page builders compare bytes, so a Windows checkout must keep LF or `pnpm check` calls good pages stale.
+* text=auto eol=lf
