@@ -2,6 +2,7 @@
 
 | Date | Lesson | The one thing |
 |---|---|---|
+| 2026-12-25 | [Phone tables are one card per row](2026-12-25-phone-tables-as-cards.md) | A fix in one privacy repo is owed to the other three; both languages name the same permissions, each once. |
 | 2026-12-24 | [The header's Download opened another page](2026-12-24-download-went-to-a-page.md) | 59 of 132 phone visits that tapped it never reached a store; it now takes the page's own badge link. Read the taps that are not conversions. |
 | 2026-12-24 | [The Play badge becomes a join button](2026-12-24-join-the-test-button.md) | A tag on a badge does not fix the dead link under it. |
 | 2026-12-23 | [Camera, microphone and NFC in the policy](2026-12-23-camera-microphone-nfc.md) | A sentence about what a file holds is checked against the code that writes it. |
