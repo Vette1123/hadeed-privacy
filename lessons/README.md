@@ -2,6 +2,7 @@
 
 | Date | Lesson | The one thing |
 |---|---|---|
+| 2026-12-24 | [The Play badge becomes a join button](2026-12-24-join-the-test-button.md) | A tag on a badge does not fix the dead link under it. |
 | 2026-12-23 | [Camera, microphone and NFC in the policy](2026-12-23-camera-microphone-nfc.md) | A sentence about what a file holds is checked against the code that writes it. |
 | 2026-12-22 | [One-rep max and calorie calculators](2026-12-22-one-rep-max-and-calorie-calculators.md) | A calculator on the site uses the app's own formula, held by known values in a test. |
 | 2026-12-01 | [The Person entity carries no gaming handle](2026-12-01-one-person-entity.md) | Pages that share an @id are one entity: their sameAs lists add up. |

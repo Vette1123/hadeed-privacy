@@ -8,6 +8,7 @@ export const SOCIAL = [
   { key: 'linkedin', who: 'owner', url: 'https://www.linkedin.com/in/mgado' },
 ];
 
-const STORES = ['https://apps.apple.com/app/id6837665349', 'https://play.google.com/store/apps/details?id=com.mohamedgado.hadeed'];
+// The Play listing joins this list when it goes public (scripts/testing.mjs): until then it is a 404.
+const STORES = ['https://apps.apple.com/app/id6837665349'];
 export const APP_SAME_AS = [...STORES, ...SOCIAL.filter((s) => s.who === 'app').map((s) => s.url)];
 export const PERSON_SAME_AS = SOCIAL.filter((s) => s.who === 'owner').map((s) => s.url);

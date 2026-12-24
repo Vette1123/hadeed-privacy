@@ -5,7 +5,7 @@ policy, the install pages and the feature pages. Static files on GitHub Pages, s
 canonical on mohamedgado.com, which proxies this repo (`hadeed.mohamedgado.com` is the
 install host).
 
-**Install:** <https://hadeed.mohamedgado.com/> · [App Store](https://apps.apple.com/app/id6837665349) · [Google Play](https://play.google.com/store/apps/details?id=com.mohamedgado.hadeed)
+**Install:** <https://hadeed.mohamedgado.com/> · [App Store](https://apps.apple.com/app/id6837665349) · Google Play: closed testing, `scripts/testing.mjs`
 **Policy:** <https://www.mohamedgado.com/projects/hadeed/privacy> (also at <https://vette1123.github.io/hadeed-privacy/>)
 **Package:** `com.mohamedgado.hadeed` · **App repo:** `Flutter/hadeed`
 **Contact:** booogado@gmail.com

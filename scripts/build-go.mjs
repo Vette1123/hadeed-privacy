@@ -6,7 +6,7 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 import { applyPartials, css, SITE } from './partials.mjs'
 import { APP_SAME_AS, PERSON_SAME_AS } from './social.mjs'
-import { playTag, testingNote } from './testing.mjs'
+import { joinButton, testingNote } from './testing.mjs'
 // The repo from this file, never the shell's folder: `.` read go.copy.json from wherever it ran
 // (ENOENT from any other cwd, 17 Nov).
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -40,8 +40,8 @@ function ld(l) {
     url: base + (l === 'ar' ? 'go-ar' : 'go'),
     inLanguage: l,
     applicationCategory: c.category,
-    operatingSystem: 'Android, iOS',
-    downloadUrl: [c.apple, c.play],
+    operatingSystem: 'iOS',
+    downloadUrl: c.apple,
     installUrl: base + (l === 'ar' ? 'go-ar' : 'go'),
     sameAs: APP_SAME_AS,
     image: site + 'icon.png',
@@ -107,7 +107,7 @@ function page(l) {
     `<img src="${img}${f}-480.webp" srcset="${img}${f}-480.webp 480w, ${img}${f}-720.webp 720w" sizes="${sizes}" width="480" height="1002" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ''} decoding="async" /></picture>`
   const badges =
     `<a class="apple" href="${c.apple}?ct=card-qr"><img src="${img}app-store-en.svg" width="156" height="52" alt="${esc(t.apple)}" /></a>` +
-    `<a class="play" href="${c.play}&amp;referrer=utm_source%3Dcard%26utm_medium%3Dqr"><img src="${img}google-play-${l}.png" width="197" height="76" alt="${esc(t.play)}" />${playTag(l)}</a>`
+    joinButton(l)
   // The first feature (the week plan) is the hero's story, so it heads "how it works"; the rest
   // get a row each, text beside its screen.
   const [lead, ...rest] = t.features

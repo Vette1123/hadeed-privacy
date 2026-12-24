@@ -2,7 +2,6 @@
   "slug": "hadeed",
   "appleId": "6837665349",
   "apple": "https://apps.apple.com/app/id6837665349",
-  "play": "https://play.google.com/store/apps/details?id=com.mohamedgado.hadeed",
   "category": "HealthApplication",
   "image": "og.jpg?v=2",
   "en": {
@@ -139,7 +138,7 @@
       ],
       [
         "Which phones can run Hadeed?",
-        "Hadeed is on the App Store for iPhone and on Google Play for Android. Home-screen widgets and the Wear OS watch app are Android-only."
+        "Hadeed is on the App Store for iPhone. The Android app is in closed testing for now: tap Join the test to ask for a place. Home-screen widgets and the Wear OS watch app are Android-only."
       ]
     ],
     "ctaH": "Know what to train today.",
@@ -298,7 +297,7 @@
       ],
       [
         "على أي هواتف يعمل حديد؟",
-        "حديد على App Store للآيفون وعلى Google Play لأندرويد. ويدجت الشاشة الرئيسية وتطبيق ساعة Wear OS على أندرويد فقط."
+        "حديد على App Store للآيفون. نسخة أندرويد في الاختبار المغلق حاليًا: اضغط «انضم للاختبار» لطلب مكان. ويدجت الشاشة الرئيسية وتطبيق ساعة Wear OS على أندرويد فقط."
       ]
     ],
     "ctaH": "اعرف ماذا تتدرب اليوم.",

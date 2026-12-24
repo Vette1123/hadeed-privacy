@@ -3,14 +3,13 @@
 // the JSON-LD graph. Pure functions of a language and plain data, no fs, so scripts/build-features.mjs
 // and the tests build every page offline. The shared look (header, footer, theme) is in partials/.
 import { APP_SAME_AS } from './social.mjs';
-import { playTag, testingNote } from './testing.mjs';
+import { joinButton, testingNote } from './testing.mjs';
 
 export const BASE = 'https://www.mohamedgado.com/projects/hadeed';
 export const PAGES = 'https://vette1123.github.io/hadeed-privacy';
 export const IMG = `${BASE}/go-img/`;
 export const OG = `${PAGES}/og.jpg?v=2`;
 export const APPLE_ID = '6837665349';
-export const PKG = 'com.mohamedgado.hadeed';
 export const GO = { en: `${BASE}/go`, ar: `${BASE}/go-ar` };
 export const PERSON = 'https://www.mohamedgado.com/#person';
 
@@ -24,12 +23,10 @@ export const featureUrl = (lang, slug) => `${featuresUrl(lang)}/${slug}`;
 
 // `place`: the data-place PostHog files badge clicks under, 'hero' (top row) or 'cta' (closing).
 export function stores(lang, ui, campaign, place, medium = 'feature_page') {
-  const referrer = encodeURIComponent(`utm_source=site&utm_medium=${medium}&utm_campaign=${campaign}`);
-  const play = `https://play.google.com/store/apps/details?id=${PKG}&referrer=${referrer}`;
   const apple = `https://apps.apple.com/app/id${APPLE_ID}?ct=${encodeURIComponent(`${medium}-${campaign}`.slice(0, 40))}`;
   return `<nav class="badges" data-place="${place}" aria-label="${esc(ui.downloadAria)}">
           <a class="apple" href="${esc(apple)}"><img src="${IMG}app-store-en.svg" width="156" height="52" alt="${esc(ui.appleAlt)}" /></a>
-          <a class="play" href="${esc(play)}"><img src="${IMG}${ui.playImg}" width="197" height="76" alt="${esc(ui.playAlt)}" />${playTag(lang)}</a>
+          ${joinButton(lang)}
         </nav>
         ${testingNote(lang)}`;
 }
@@ -67,8 +64,8 @@ export function graph(lang, ui, { url, title, description, trail, faq = null }) 
     { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: lang, isPartOf: { '@id': 'https://www.mohamedgado.com/#website' }, breadcrumb: { '@id': `${url}#breadcrumb` }, mainEntity: { '@id': app } },
     {
       '@type': 'MobileApplication', '@id': app, name: lang === 'ar' ? 'حديد' : 'Hadeed', alternateName: lang === 'ar' ? 'Hadeed' : 'حديد',
-      description: ui.appDesc, url: GO[lang], inLanguage: lang, applicationCategory: 'HealthApplication', operatingSystem: 'Android, iOS',
-      downloadUrl: [`https://apps.apple.com/app/id${APPLE_ID}`, `https://play.google.com/store/apps/details?id=${PKG}`],
+      description: ui.appDesc, url: GO[lang], inLanguage: lang, applicationCategory: 'HealthApplication', operatingSystem: 'iOS',
+      downloadUrl: `https://apps.apple.com/app/id${APPLE_ID}`,
       sameAs: APP_SAME_AS,
       image: `${PAGES}/icon.png`, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       author: { '@id': PERSON }, publisher: { '@id': PERSON },
