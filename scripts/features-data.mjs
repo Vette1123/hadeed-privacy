@@ -163,7 +163,7 @@ export const FEATURES = [
         'Charts for volume and bodyweight, plus body measurements.',
         'A muscle map showing what you have been skipping.',
         'Streaks, a weekly goal, medals and levels.',
-        'Home-screen widgets for today and this week on Android.',
+        'Home-screen widgets for today and this week.',
       ],
       faq: [
         ['Does Hadeed track personal records?', 'Yes. Records for every lift are caught automatically as you log.'],
@@ -183,7 +183,7 @@ export const FEATURES = [
         'رسوم بيانية للحجم ووزن الجسم، مع قياسات الجسم.',
         'خريطة للعضلات تكشف ما كنت تهمله.',
         'سلاسل أيام وهدف أسبوعي وميداليات ومستويات.',
-        'ويدجت للشاشة الرئيسية لليوم وللأسبوع على أندرويد.',
+        'ويدجت للشاشة الرئيسية لليوم وللأسبوع.',
       ],
       faq: [
         ['هل يتابع حديد الأرقام القياسية؟', 'نعم. تُلتقط الأرقام القياسية لكل تمرين تلقائيًا أثناء التسجيل.'],
@@ -599,12 +599,12 @@ const MORE = {
       sections: [
         ['Records you never have to enter', 'Personal records are caught for every lift as you log, so there is no list to keep. When a session beats an earlier one, the finish screen says so: a new personal record, with how many exercises it covers. Before you have logged anything the records page is empty, and it fills as you log sets. The records come from your own sets, so they are only as complete as your log.'],
         ['Estimated 1RM without testing it', 'A one-rep max is the most you could lift for a single rep, and finding it by testing is hard on the body and the nerves. Hadeed shows an estimated 1RM from the sets you already logged, so you know roughly where your max sits without testing it. It is an estimate, not a measurement, and it gets more useful the more sets you log. It is a number to plan around, not a promise about what you can lift on the day.'],
-        ['Charts, the muscle map and the limits', 'Volume and bodyweight each get a chart, and body measurements are kept beside them. The muscle map shows which muscles you have been training and which you have been skipping. Streaks, a weekly goal, medals and levels count the habit, and on Android, home-screen widgets show today and this week. All of it is worked out on your phone from your own log. It shows what happened, and it does not judge your body or promise a change.'],
+        ['Charts, the muscle map and the limits', 'Volume and bodyweight each get a chart, and body measurements are kept beside them. The muscle map shows which muscles you have been training and which you have been skipping. Streaks, a weekly goal, medals and levels count the habit, and home-screen widgets show today and this week. All of it is worked out on your phone from your own log. It shows what happened, and it does not judge your body or promise a change.'],
       ],
       faq: [
         ['Do I have to enter my records by hand?', 'No. Records are caught automatically from the sets you log.'],
         ['Is the 1RM a real test?', 'No, it is an estimate worked out from your logged sets, so you do not need to test your max.'],
-        ['Does Hadeed have widgets?', 'Yes. Home-screen widgets for today and this week are available on Android.'],
+        ['Does Hadeed have widgets?', 'Yes. Home-screen widgets for today and this week, on iPhone and Android.'],
         ['Does my progress data leave my phone?', 'No. Records, 1RM and charts are worked out on your phone from your own log, which is never sent to a server.'],
       ],
     },
@@ -619,12 +619,12 @@ const MORE = {
       sections: [
         ['أرقام قياسية لا تدخلها بيدك', 'تُلتقط الأرقام القياسية الشخصية لكل تمرين أثناء التسجيل، فلا توجد قائمة تحتفظ بها. وحين تتجاوز جلسة ما سبقها تخبرك شاشة الإنهاء بذلك: رقم قياسي جديد، مع عدد التمارين التي شملها. وقبل أن تسجل أي شيء تكون صفحة الأرقام فارغة، ثم تمتلئ كلما سجلت مجموعات. والأرقام مصدرها مجموعاتك أنت، فهي مكتملة بقدر اكتمال سجلك.'],
         ['تقدير 1RM دون اختباره', 'أقصى تكرار واحد هو أكبر وزن تستطيع رفعه مرة واحدة، والوصول إليه بالاختبار مرهق للجسم والأعصاب. يعرض حديد تقديرًا لـ1RM من المجموعات التي سجلتها فعلًا، فتعرف تقريبًا أين يقع أقصى وزنك دون اختباره. وهو تقدير لا قياس، ويزداد نفعًا كلما سجلت مجموعات أكثر. هو رقم تخطط حوله، لا وعد بما سترفعه في يوم الاختبار.'],
-        ['الرسوم وخريطة العضلات والحدود', 'للحجم ولوزن الجسم رسم بياني لكل منهما، وتُحفظ قياسات الجسم بجانبهما. وتعرض خريطة العضلات ما تدربت عليه وما أهملته. وتعدّ السلاسل والهدف الأسبوعي والميداليات والمستويات عادتك، وعلى أندرويد تعرض ويدجت الشاشة الرئيسية اليوم والأسبوع. وكل ذلك يُحسب على هاتفك من سجلك أنت. هو يعرض ما حدث، ولا يحكم على جسمك ولا يعد بتغيير.'],
+        ['الرسوم وخريطة العضلات والحدود', 'للحجم ولوزن الجسم رسم بياني لكل منهما، وتُحفظ قياسات الجسم بجانبهما. وتعرض خريطة العضلات ما تدربت عليه وما أهملته. وتعدّ السلاسل والهدف الأسبوعي والميداليات والمستويات عادتك، وتعرض ويدجت الشاشة الرئيسية اليوم والأسبوع. وكل ذلك يُحسب على هاتفك من سجلك أنت. هو يعرض ما حدث، ولا يحكم على جسمك ولا يعد بتغيير.'],
       ],
       faq: [
         ['هل أدخل أرقامي القياسية يدويًا؟', 'لا. تُلتقط الأرقام القياسية تلقائيًا من المجموعات التي تسجلها.'],
         ['هل 1RM اختبار حقيقي؟', 'لا، هو تقدير يُحسب من مجموعاتك المسجلة، فلا تحتاج إلى اختبار أقصى وزنك.'],
-        ['هل في حديد ويدجت؟', 'نعم. ويدجت الشاشة الرئيسية لليوم وللأسبوع متاحة على أندرويد.'],
+        ['هل في حديد ويدجت؟', 'نعم. ويدجت الشاشة الرئيسية لليوم وللأسبوع متاحة على الآيفون وأندرويد.'],
         ['هل تغادر بيانات تقدمي هاتفي؟', 'لا. الأرقام القياسية و1RM والرسوم تُحسب على هاتفك من سجلك الذي لا يُرسل إلى أي خادم.'],
       ],
     },
