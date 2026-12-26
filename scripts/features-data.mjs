@@ -767,12 +767,12 @@ const MORE = {
       sections: [
         ['What works with no signal', 'The plan is built on your phone, and so are the logging, the rest timer, your routines, the food diary and your progress charts. The 2,100+ exercises and their drawn figures are inside the app. That is why Hadeed opens instantly in a basement gym, on a plane or anywhere else the signal drops, and never waits on a connection. The only part that needs one is the session videos, which open on YouTube.'],
         ['What stays on your phone', 'Your training history lives on your phone. There is no account, no email, no ads and nothing behind a paywall. Anonymous usage statistics and crash reports, which help fix bugs, are sent when there is a connection, and they never include your workouts, weights, notes or food. One limit follows from having no account: your history does not follow you to a new phone by itself, which is what the backup file is for.'],
-        ['Backups, exports and moving in', 'Back up everything to one file whenever you want, and restore it on another phone. Export a CSV and the sessions open in any spreadsheet. If you are moving from another workout app, Hadeed imports the common export formats, so your history comes with you instead of starting at zero. The app is available in sixteen languages, including full right-to-left Arabic, and has big buttons, a dark or light theme and a screen that can stay on mid-set.'],
+        ['Backups, exports and moving in', 'Back up everything to one file whenever you want, and restore it on another phone. Export a CSV and the sessions open in any spreadsheet. If you are moving from another workout app, Hadeed imports the common export formats, so your history comes with you instead of starting at zero. The app is available in 30 languages, including full right-to-left Arabic, and has big buttons, a dark or light theme and a screen that can stay on mid-set.'],
       ],
       faq: [
         ['Does Hadeed collect my workout data?', 'No. Your history stays on your phone unless you turn on health sync or the AI coach yourself. Anonymous usage statistics and crash reports are sent when there is a connection, and they never include your workouts, weights, notes or food.'],
         ['How do I move to a new phone?', 'Back up to one file in Settings and restore it on the new phone. There is no account, so the file is how your history travels.'],
-        ['Which languages does Hadeed support?', 'Sixteen languages, including full right-to-left Arabic.'],
+        ['Which languages does Hadeed support?', '30 languages, including full right-to-left Arabic.'],
         ['Which phones does it run on?', 'Hadeed is on the App Store and Google Play, with a Wear OS app that runs the session from your watch.'],
       ],
     },
@@ -787,12 +787,12 @@ const MORE = {
       sections: [
         ['ما الذي يعمل دون إشارة', 'تُبنى الخطة على هاتفك، وكذلك التسجيل ومؤقت الراحة وروتيناتك ويوميات الطعام ورسوم تقدمك. وأكثر من 2100 تمرين برسومها المتحركة داخل التطبيق. لهذا يفتح حديد فورًا في جيم تحت الأرض أو في الطائرة أو أي مكان تنقطع فيه الإشارة، ولا ينتظر اتصالًا أبدًا. والجزء الوحيد الذي يحتاج إلى اتصال هو فيديوهات الجلسات التي تُفتح على يوتيوب.'],
         ['ما الذي يبقى على هاتفك', 'تاريخك التدريبي يعيش على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع. وتُرسل إحصاءات الاستخدام المجهولة وتقارير الأعطال، التي تساعد في إصلاح الأخطاء، عند وجود اتصال، ولا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك. وتنتج عن غياب الحساب حدود واحدة: تاريخك لا ينتقل إلى هاتف جديد من تلقاء نفسه، ولهذا وُجد ملف النسخ الاحتياطي.'],
-        ['النسخ الاحتياطي والتصدير والانتقال إلى حديد', 'انسخ كل شيء احتياطيًا في ملف واحد متى شئت، واستعده على هاتف آخر. وصدّر ملف CSV فتُفتح الجلسات في أي جدول بيانات. وإن كنت قادمًا من تطبيق تمارين آخر فيستورد حديد صيغ التصدير الشائعة، فيأتي تاريخك معك بدل أن تبدأ من الصفر. والتطبيق متاح بست عشرة لغة، منها العربية بدعم كامل لاتجاه اليمين إلى اليسار، وفيه أزرار كبيرة ومظهر داكن أو فاتح وشاشة يمكن إبقاؤها مضاءة أثناء المجموعة.'],
+        ['النسخ الاحتياطي والتصدير والانتقال إلى حديد', 'انسخ كل شيء احتياطيًا في ملف واحد متى شئت، واستعده على هاتف آخر. وصدّر ملف CSV فتُفتح الجلسات في أي جدول بيانات. وإن كنت قادمًا من تطبيق تمارين آخر فيستورد حديد صيغ التصدير الشائعة، فيأتي تاريخك معك بدل أن تبدأ من الصفر. والتطبيق متاح بـ30 لغة، منها العربية بدعم كامل لاتجاه اليمين إلى اليسار، وفيه أزرار كبيرة ومظهر داكن أو فاتح وشاشة يمكن إبقاؤها مضاءة أثناء المجموعة.'],
       ],
       faq: [
         ['هل يجمع حديد بيانات تمريني؟', 'لا. تاريخك يبقى على هاتفك ما لم تفعّل بنفسك المزامنة الصحية أو مدرّب الذكاء الاصطناعي. وتُرسل إحصاءات الاستخدام المجهولة وتقارير الأعطال عند وجود اتصال، ولا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك.'],
         ['كيف أنتقل إلى هاتف جديد؟', 'انسخ بياناتك احتياطيًا في ملف واحد من الإعدادات واستعده على الهاتف الجديد. لا يوجد حساب، فالملف هو وسيلة انتقال تاريخك.'],
-        ['ما اللغات التي يدعمها حديد؟', 'ست عشرة لغة، منها العربية بدعم كامل لاتجاه اليمين إلى اليسار.'],
+        ['ما اللغات التي يدعمها حديد؟', '30 لغة، منها العربية بدعم كامل لاتجاه اليمين إلى اليسار.'],
         ['على أي هواتف يعمل؟', 'حديد على App Store وGoogle Play، مع تطبيق Wear OS يشغّل الجلسة من ساعتك.'],
       ],
     },
@@ -818,10 +818,10 @@ UI.ar.hubIntroH = 'ما هو حديد';
 UI.en.hubIntro = [
   'Hadeed is a gym workout tracker and planner that works offline. Open it, pick the days you can train, at the gym or at home, and it lays out the week: what to train each day, how many sets and reps, and how long to rest. Then it tracks each day as you go, so the plan and the log are one thing and not two.',
   'It shows every move as a drawn figure that loops through the rep, logs your sets with a rest timer that starts itself, and counts your calories next to your training. Records, an estimated 1RM, charts and a muscle map come from the sets you log. It is made for beginners who want to be told what to do today, for lifters chasing progressive overload, and for anyone who kept a gym log in a notebook.',
-  'Your training stays on your phone. There is no account, no email, no ads and nothing behind a paywall, and it works without signal. It is available on the App Store and Google Play in sixteen languages, including right-to-left Arabic. Hadeed is Arabic for iron. Each page below goes into one part of the app.',
+  'Your training stays on your phone. There is no account, no email, no ads and nothing behind a paywall, and it works without signal. It is available on the App Store and Google Play in 30 languages, including right-to-left Arabic. Hadeed is Arabic for iron. Each page below goes into one part of the app.',
 ];
 UI.ar.hubIntro = [
   'حديد تطبيق لتسجيل تمارين الجيم وتخطيطها يعمل دون إنترنت. افتحه واختر الأيام التي تستطيع التدريب فيها، في الجيم أو في البيت، فيرتب لك الأسبوع: ماذا تتدرب كل يوم، وكم مجموعة وتكرارًا، وكم تستريح. ثم يتابع كل يوم أثناء التقدم، فتكون الخطة والسجل شيئًا واحدًا لا شيئين.',
   'يعرض كل تمرين كشخصية مرسومة تكرر الحركة، ويسجل مجموعاتك بمؤقت راحة يبدأ تلقائيًا، ويحسب سعراتك بجانب تمرينك. والأرقام القياسية وتقدير 1RM والرسوم البيانية وخريطة العضلات كلها تأتي من المجموعات التي تسجلها. وهو مصنوع للمبتدئين الذين يريدون أن يُقال لهم ماذا يفعلون اليوم، وللمتدربين الذين يطاردون التحميل التدريجي، ولكل من كان يدوّن تمارينه في دفتر.',
-  'تدريبك يبقى على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع، ويعمل بدون إشارة. وهو متاح على App Store وGoogle Play بست عشرة لغة، منها العربية من اليمين إلى اليسار. وحديد معناها الحديد بالعربية. وكل صفحة في الأسفل تتناول جزءًا واحدًا من التطبيق.',
+  'تدريبك يبقى على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع، ويعمل بدون إشارة. وهو متاح على App Store وGoogle Play بـ30 لغة، منها العربية من اليمين إلى اليسار. وحديد معناها الحديد بالعربية. وكل صفحة في الأسفل تتناول جزءًا واحدًا من التطبيق.',
 ];
