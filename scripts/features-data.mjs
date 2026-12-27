@@ -442,8 +442,8 @@ const DEPTH = {
     ar: { p: 'تُبنى الروتينات وتُحفظ على هاتفك، فتستطيع تخطيط تقسيم جديد في الطائرة والتدرب عليه في جيم بلا إشارة.', faq: ['هل أستطيع دمج روتيناتي مع الخطة؟', 'نعم. روتيناتك توضع على أسبوع الخطة نفسه.'] },
   },
   'offline-gym-app': {
-    en: { h: 'What still needs the internet', p: 'Very little. The session and coaching videos open on YouTube. Anonymous usage statistics and crash reports, which help fix bugs, are sent when there is a connection; they never include your workouts, weights, notes or food.', faq: ['Is Hadeed free?', 'Yes. No ads, no subscription and nothing behind a paywall.'] },
-    ar: { h: 'ما الذي يحتاج إلى إنترنت', p: 'القليل فقط. فيديوهات الجلسات والتدريب تُفتح على يوتيوب. وإحصاءات الاستخدام المجهولة وتقارير الأعطال، التي تساعد في إصلاح الأخطاء، تُرسل عند وجود اتصال، ولا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك.', faq: ['هل حديد مجاني؟', 'نعم. بلا إعلانات ولا اشتراك ولا شيء مدفوع.'] },
+    en: { h: 'What still needs the internet', p: 'Very little. The session and coaching videos open on YouTube, and the optional AI coach asks the AI provider you choose. Anonymous usage statistics and crash reports, which help fix bugs, are sent when there is a connection; they never include your workouts, weights, notes or food.', faq: ['Is Hadeed free?', 'Yes. No ads, no subscription and nothing behind a paywall.'] },
+    ar: { h: 'ما الذي يحتاج إلى إنترنت', p: 'القليل فقط. فيديوهات الجلسات والتدريب تُفتح على يوتيوب، ومدرّب الذكاء الاصطناعي الاختياري يسأل المزوّد الذي تختاره. وإحصاءات الاستخدام المجهولة وتقارير الأعطال، التي تساعد في إصلاح الأخطاء، تُرسل عند وجود اتصال، ولا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك.', faq: ['هل حديد مجاني؟', 'نعم. بلا إعلانات ولا اشتراك ولا شيء مدفوع.'] },
   },
 };
 UI.en.offlineH = 'Does it work offline?';
@@ -475,7 +475,7 @@ const MORE = {
       sections: [
         ['Who the weekly planner is for', 'It is for anyone who has stood on a gym floor wondering what comes next, and for anyone whose week keeps changing. If you can train three days, you pick three. If next month you can manage five, you pick five and the plan is rebuilt around them. Nothing asks you to keep a schedule you cannot keep. Your week also starts on the day you choose, so the week view reads the way you actually live it. If you already run your own program, custom routines sit on this same week.'],
         ['One training day, start to finish', 'Open today\'s day and it starts with a warm-up, written step by step. Then come the moves in order, each with its sets, reps and rest, and each shown as a drawn figure that loops through the rep. When the last move is done there is a cool-down, again step by step. Finish only some of it and the week records that honestly: a day with 3 of its 6 moves done shows as part done, not as done and not as missed.'],
-        ['What the planner does not do', 'Hadeed plans and records. It does not coach your body toward a number, and nothing on this page promises a result from following it. It does not need an account, so there is nothing to sign in to. The session videos are the one part that needs a connection, because they open on YouTube. If you have an injury or a health condition, ask a qualified person before you start any program, this one included.'],
+        ['What the planner does not do', 'Hadeed plans and records. It does not coach your body toward a number, and nothing on this page promises a result from following it. It does not need an account, so there is nothing to sign in to. Only the session videos, which open on YouTube, and the optional AI coach need a connection. If you have an injury or a health condition, ask a qualified person before you start any program, this one included.'],
       ],
       faq: [
         ['Is the plan different for gym and home?', 'Yes. You tell Hadeed whether you train at the gym or at home, and the week is written for where you train.'],
@@ -494,7 +494,7 @@ const MORE = {
       sections: [
         ['لمن هذا المخطط الأسبوعي', 'هو لكل من وقف في صالة الجيم وتساءل ماذا يفعل بعد ذلك، ولكل من يتغير أسبوعه باستمرار. إن كنت تستطيع التدريب ثلاثة أيام فاختر ثلاثة، وإن استطعت الشهر القادم خمسة فاختر خمسة وتُعاد الخطة حول أيامك الجديدة. لا شيء يطلب منك جدولًا لا تقدر على الالتزام به. ويبدأ أسبوعك من اليوم الذي تختاره، فتُقرأ شاشة الأسبوع كما تعيشه فعلًا. وإن كنت تتبع برنامجك الخاص فالروتينات الخاصة تُوضع على الأسبوع نفسه.'],
         ['يوم تدريب واحد من أوله إلى آخره', 'عند فتح يوم اليوم تبدأ بإحماء مكتوب خطوة بخطوة. ثم تأتي التمارين بالترتيب، لكل منها مجموعاته وتكراراته وراحته، وكل منها معروض كشخصية مرسومة تكرر الحركة. وبعد آخر تمرين تأتي تهدئة، خطوة بخطوة أيضًا. وإن أنهيت جزءًا فقط سجّل الأسبوع ذلك بصدق: يوم أُنجز منه 3 من 6 تمارين يظهر جزئيًا، لا مكتملًا ولا فائتًا.'],
-        ['ما لا يفعله المخطط', 'حديد يخطط ويسجل. هو لا يقود جسمك نحو رقم معين، ولا يعد هذا الموقع بنتيجة من اتباعه. ولا يحتاج إلى حساب، فليس هناك ما تسجل الدخول إليه. وفيديوهات الجلسات هي الجزء الوحيد الذي يحتاج إلى اتصال، لأنها تُفتح على يوتيوب. وإن كانت لديك إصابة أو حالة صحية فاسأل مختصًا قبل أن تبدأ أي برنامج، ومنه هذا البرنامج.'],
+        ['ما لا يفعله المخطط', 'حديد يخطط ويسجل. هو لا يقود جسمك نحو رقم معين، ولا يعد هذا الموقع بنتيجة من اتباعه. ولا يحتاج إلى حساب، فليس هناك ما تسجل الدخول إليه. ولا يحتاج إلى اتصال سوى فيديوهات الجلسات، لأنها تُفتح على يوتيوب، ومدرّب الذكاء الاصطناعي الاختياري. وإن كانت لديك إصابة أو حالة صحية فاسأل مختصًا قبل أن تبدأ أي برنامج، ومنه هذا البرنامج.'],
       ],
       faq: [
         ['هل تختلف الخطة بين الجيم والبيت؟', 'نعم. تخبر حديد إن كنت تتدرب في الجيم أو في البيت، فيُكتب الأسبوع لمكان تدريبك.'],
@@ -758,14 +758,14 @@ const MORE = {
   'offline-gym-app': {
     en: {
       how: [
-        'Install Hadeed from the App Store or Google Play and open it: no account, no email.',
+        'Install Hadeed from the App Store, or join the Android closed test, and open it: no account to create.',
         'Plan, log, browse exercises and count calories with no signal, or with airplane mode on.',
         'Open More, then Settings, to choose units, theme, rest timer and the day your week starts.',
         'In Settings, back up to one file, or export your workouts as a CSV.',
         'Coming from another workout app? Use Import from another app in Settings.',
       ],
       sections: [
-        ['What works with no signal', 'The plan is built on your phone, and so are the logging, the rest timer, your routines, the food diary and your progress charts. The 2,100+ exercises and their drawn figures are inside the app. That is why Hadeed opens instantly in a basement gym, on a plane or anywhere else the signal drops, and never waits on a connection. The only part that needs one is the session videos, which open on YouTube.'],
+        ['What works with no signal', 'The plan is built on your phone, and so are the logging, the rest timer, your routines, the food diary and your progress charts. The 2,100+ exercises and their drawn figures are inside the app. That is why Hadeed opens instantly in a basement gym, on a plane or anywhere else the signal drops, and never waits on a connection. Only the session videos, which open on YouTube, and the optional AI coach need one.'],
         ['What stays on your phone', 'Your training history lives on your phone. There is no account, no email, no ads and nothing behind a paywall. Anonymous usage statistics and crash reports, which help fix bugs, are sent when there is a connection, and they never include your workouts, weights, notes or food. One limit follows from having no account: your history does not follow you to a new phone by itself, which is what the backup file is for.'],
         ['Backups, exports and moving in', 'Back up everything to one file whenever you want, and restore it on another phone. Export a CSV and the sessions open in any spreadsheet. If you are moving from another workout app, Hadeed imports the common export formats, so your history comes with you instead of starting at zero. The app is available in sixteen languages, including full right-to-left Arabic, and has big buttons, a dark or light theme and a screen that can stay on mid-set.'],
       ],
@@ -773,19 +773,19 @@ const MORE = {
         ['Does Hadeed collect my workout data?', 'No. Your history stays on your phone unless you turn on health sync or the AI coach yourself. Anonymous usage statistics and crash reports are sent when there is a connection, and they never include your workouts, weights, notes or food.'],
         ['How do I move to a new phone?', 'Back up to one file in Settings and restore it on the new phone. There is no account, so the file is how your history travels.'],
         ['Which languages does Hadeed support?', 'Sixteen languages, including full right-to-left Arabic.'],
-        ['Which phones does it run on?', 'Hadeed is on the App Store and Google Play, with a Wear OS app that runs the session from your watch.'],
+        ['Which phones does it run on?', 'iPhone, from the App Store. On Android it is in a closed test you can join by email, with a Wear OS app that runs the session from your watch.'],
       ],
     },
     ar: {
       how: [
-        'ثبّت حديد من App Store أو Google Play وافتحه: بلا حساب ولا بريد إلكتروني.',
+        'ثبّت حديد من App Store، أو انضم إلى الاختبار المغلق على أندرويد، وافتحه: لا حساب تنشئه.',
         'خطط وسجّل وتصفح التمارين واحسب السعرات دون إشارة، أو مع وضع الطيران.',
         'افتح المزيد ثم الإعدادات لتختار الوحدات والمظهر ومؤقت الراحة واليوم الذي يبدأ منه أسبوعك.',
         'من الإعدادات انسخ بياناتك احتياطيًا في ملف واحد، أو صدّر تمارينك بصيغة CSV.',
         'قادم من تطبيق تمارين آخر؟ استخدم الاستيراد من تطبيق آخر في الإعدادات.',
       ],
       sections: [
-        ['ما الذي يعمل دون إشارة', 'تُبنى الخطة على هاتفك، وكذلك التسجيل ومؤقت الراحة وروتيناتك ويوميات الطعام ورسوم تقدمك. وأكثر من 2100 تمرين برسومها المتحركة داخل التطبيق. لهذا يفتح حديد فورًا في جيم تحت الأرض أو في الطائرة أو أي مكان تنقطع فيه الإشارة، ولا ينتظر اتصالًا أبدًا. والجزء الوحيد الذي يحتاج إلى اتصال هو فيديوهات الجلسات التي تُفتح على يوتيوب.'],
+        ['ما الذي يعمل دون إشارة', 'تُبنى الخطة على هاتفك، وكذلك التسجيل ومؤقت الراحة وروتيناتك ويوميات الطعام ورسوم تقدمك. وأكثر من 2100 تمرين برسومها المتحركة داخل التطبيق. لهذا يفتح حديد فورًا في جيم تحت الأرض أو في الطائرة أو أي مكان تنقطع فيه الإشارة، ولا ينتظر اتصالًا أبدًا. ولا يحتاج إلى اتصال سوى فيديوهات الجلسات التي تُفتح على يوتيوب ومدرّب الذكاء الاصطناعي الاختياري.'],
         ['ما الذي يبقى على هاتفك', 'تاريخك التدريبي يعيش على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع. وتُرسل إحصاءات الاستخدام المجهولة وتقارير الأعطال، التي تساعد في إصلاح الأخطاء، عند وجود اتصال، ولا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك. وتنتج عن غياب الحساب حدود واحدة: تاريخك لا ينتقل إلى هاتف جديد من تلقاء نفسه، ولهذا وُجد ملف النسخ الاحتياطي.'],
         ['النسخ الاحتياطي والتصدير والانتقال إلى حديد', 'انسخ كل شيء احتياطيًا في ملف واحد متى شئت، واستعده على هاتف آخر. وصدّر ملف CSV فتُفتح الجلسات في أي جدول بيانات. وإن كنت قادمًا من تطبيق تمارين آخر فيستورد حديد صيغ التصدير الشائعة، فيأتي تاريخك معك بدل أن تبدأ من الصفر. والتطبيق متاح بست عشرة لغة، منها العربية بدعم كامل لاتجاه اليمين إلى اليسار، وفيه أزرار كبيرة ومظهر داكن أو فاتح وشاشة يمكن إبقاؤها مضاءة أثناء المجموعة.'],
       ],
@@ -793,7 +793,7 @@ const MORE = {
         ['هل يجمع حديد بيانات تمريني؟', 'لا. تاريخك يبقى على هاتفك ما لم تفعّل بنفسك المزامنة الصحية أو مدرّب الذكاء الاصطناعي. وتُرسل إحصاءات الاستخدام المجهولة وتقارير الأعطال عند وجود اتصال، ولا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك.'],
         ['كيف أنتقل إلى هاتف جديد؟', 'انسخ بياناتك احتياطيًا في ملف واحد من الإعدادات واستعده على الهاتف الجديد. لا يوجد حساب، فالملف هو وسيلة انتقال تاريخك.'],
         ['ما اللغات التي يدعمها حديد؟', 'ست عشرة لغة، منها العربية بدعم كامل لاتجاه اليمين إلى اليسار.'],
-        ['على أي هواتف يعمل؟', 'حديد على App Store وGoogle Play، مع تطبيق Wear OS يشغّل الجلسة من ساعتك.'],
+        ['على أي هواتف يعمل؟', 'الآيفون من App Store. وعلى أندرويد هو في اختبار مغلق تنضم إليه بالبريد الإلكتروني، مع تطبيق Wear OS يشغّل الجلسة من ساعتك.'],
       ],
     },
   },
@@ -818,10 +818,10 @@ UI.ar.hubIntroH = 'ما هو حديد';
 UI.en.hubIntro = [
   'Hadeed is a gym workout tracker and planner that works offline. Open it, pick the days you can train, at the gym or at home, and it lays out the week: what to train each day, how many sets and reps, and how long to rest. Then it tracks each day as you go, so the plan and the log are one thing and not two.',
   'It shows every move as a drawn figure that loops through the rep, logs your sets with a rest timer that starts itself, and counts your calories next to your training. Records, an estimated 1RM, charts and a muscle map come from the sets you log. It is made for beginners who want to be told what to do today, for lifters chasing progressive overload, and for anyone who kept a gym log in a notebook.',
-  'Your training stays on your phone. There is no account, no email, no ads and nothing behind a paywall, and it works without signal. It is available on the App Store and Google Play in sixteen languages, including right-to-left Arabic. Hadeed is Arabic for iron. Each page below goes into one part of the app.',
+  'Your training stays on your phone. There is no account, no email, no ads and nothing behind a paywall, and it works without signal. It is on the App Store, and in a closed test on Android, in sixteen languages, including right-to-left Arabic. Hadeed is Arabic for iron. Each page below goes into one part of the app.',
 ];
 UI.ar.hubIntro = [
   'حديد تطبيق لتسجيل تمارين الجيم وتخطيطها يعمل دون إنترنت. افتحه واختر الأيام التي تستطيع التدريب فيها، في الجيم أو في البيت، فيرتب لك الأسبوع: ماذا تتدرب كل يوم، وكم مجموعة وتكرارًا، وكم تستريح. ثم يتابع كل يوم أثناء التقدم، فتكون الخطة والسجل شيئًا واحدًا لا شيئين.',
   'يعرض كل تمرين كشخصية مرسومة تكرر الحركة، ويسجل مجموعاتك بمؤقت راحة يبدأ تلقائيًا، ويحسب سعراتك بجانب تمرينك. والأرقام القياسية وتقدير 1RM والرسوم البيانية وخريطة العضلات كلها تأتي من المجموعات التي تسجلها. وهو مصنوع للمبتدئين الذين يريدون أن يُقال لهم ماذا يفعلون اليوم، وللمتدربين الذين يطاردون التحميل التدريجي، ولكل من كان يدوّن تمارينه في دفتر.',
-  'تدريبك يبقى على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع، ويعمل بدون إشارة. وهو متاح على App Store وGoogle Play بست عشرة لغة، منها العربية من اليمين إلى اليسار. وحديد معناها الحديد بالعربية. وكل صفحة في الأسفل تتناول جزءًا واحدًا من التطبيق.',
+  'تدريبك يبقى على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع، ويعمل بدون إشارة. وهو متاح على App Store، وفي اختبار مغلق على أندرويد، بست عشرة لغة، منها العربية من اليمين إلى اليسار. وحديد معناها الحديد بالعربية. وكل صفحة في الأسفل تتناول جزءًا واحدًا من التطبيق.',
 ];
