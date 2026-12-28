@@ -109,6 +109,14 @@ test('audit: touch targets reach 44px (language pills, nav, footer, brand)', () 
   for (const sel of ['.topnav a', '.sitefoot li a', '.foot a']) {
     assert.match(touch, new RegExp(`${sel.replace('.', '\.')} \{[^}]*min-height: 44px`), `${sel} stays under 44px on touch`);
   }
+  // 28 Dec: with no padding, links that wrap to two lines ran together: three legal links read as one paragraph.
+  assert.match(touch, /\.sitefoot li a \{[^}]*padding-block: 11px/);
+});
+
+// 28 Dec: the English links ran 2px past their bar on a 320px screen.
+test('the header links get smaller on the narrowest phones, after the rule that sets their size', () => {
+  const small = theme.indexOf('@media (max-width: 360px) { .topnav a { padding-inline: 8px; font-size: 13px; } }');
+  assert.ok(small > theme.indexOf('.topnav a { display: inline-flex'), 'no rule for 360px and under, or it comes too early to win');
 });
 
 test('audit: language pills, brand and prose links answer hover and press', () => {
