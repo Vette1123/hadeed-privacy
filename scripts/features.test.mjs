@@ -83,3 +83,17 @@ test('every feature page has enough real text in <main> to be worth indexing', a
     }
   }
 });
+
+// 27 Dec: two pages said the app is on Google Play while its listing answers 404 to a stranger. When
+// the listing goes public, scripts/testing.mjs is deleted and this test goes with it.
+test('no feature page says the app can be had from Google Play during the closed test', () => {
+  const text = JSON.stringify([FEATURES, UI]);
+  assert.doesNotMatch(text, /App Store (or|and) Google Play|App Store (أو |و)Google Play/);
+});
+
+// 27 Dec: three places called the videos the only thing that needs a connection. The AI coach asks an
+// online provider.
+test('the AI coach is named wherever a page says what needs a connection', () => {
+  const text = JSON.stringify(FEATURES);
+  assert.doesNotMatch(text, /only part that needs one|the one part that needs a connection|الجزء الوحيد الذي يحتاج إلى اتصال/);
+});

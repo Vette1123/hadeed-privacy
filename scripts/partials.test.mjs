@@ -109,6 +109,14 @@ test('audit: touch targets reach 44px (language pills, nav, footer, brand)', () 
   for (const sel of ['.topnav a', '.sitefoot li a', '.foot a']) {
     assert.match(touch, new RegExp(`${sel.replace('.', '\.')} \{[^}]*min-height: 44px`), `${sel} stays under 44px on touch`);
   }
+  // 28 Dec: with no padding, links that wrap to two lines ran together: three legal links read as one paragraph.
+  assert.match(touch, /\.sitefoot li a \{[^}]*padding-block: 11px/);
+});
+
+// 28 Dec: the English links ran 2px past their bar on a 320px screen.
+test('the header links get smaller on the narrowest phones, after the rule that sets their size', () => {
+  const small = theme.indexOf('@media (max-width: 360px) { .topnav a { padding-inline: 8px; font-size: 13px; } }');
+  assert.ok(small > theme.indexOf('.topnav a { display: inline-flex'), 'no rule for 360px and under, or it comes too early to win');
 });
 
 test('audit: language pills, brand and prose links answer hover and press', () => {
@@ -238,6 +246,7 @@ test('header.js: hides going down, returns going up, ignores jitter and keeps fo
     addEventListener: (t, f) => (handlers[t] = f),
     requestAnimationFrame: (f) => f(),
     performance: { now: () => now },
+    navigator: { userAgent: '' },
     window: {},
   };
   vm.runInNewContext(readFileSync(new URL('../partials/header.js', import.meta.url), 'utf8'), ctx);
@@ -373,4 +382,42 @@ test('no page ties Mohamed Gado to a gaming handle in JSON-LD', async () => {
     if (!fs.existsSync(url)) continue;
     for (const m of fs.readFileSync(url, 'utf8').matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) assert.ok(!m[1].includes('tiktok.com/@vetteop'), f);
   }
+});
+
+// 25 Dec: a data table was 560px wide in a 348px phone frame, so its last column sat behind a
+// sideways scroll that a keyboard could not reach (axe scrollable-region-focusable). A phone gets
+// each row as a labelled card, as masareef-privacy does; the labels come from the header cells.
+test('labelCells copies each header cell onto the cells under it', async () => {
+  const { labelCells } = await import('./partials.mjs');
+  const out = labelCells('<table><thead><tr><th scope="col">Data</th><th scope="col">Where</th></tr></thead><tbody><tr><td>A</td><td class="x">B</td></tr></tbody></table>');
+  assert.match(out, /<td data-label="Data">A<\/td>/);
+  assert.match(out, /<td class="x" data-label="Where">B<\/td>/);
+  assert.equal(labelCells(out), out, 'idempotent');
+});
+
+test('doc: tables stack into labelled cards on a phone, and every built table carries its labels', async () => {
+  const { readFileSync } = await import('node:fs');
+  const doc = readFileSync(new URL('../partials/doc.css', import.meta.url), 'utf8');
+  assert.match(doc, /@media \(max-width: 620px\)\s*\{[^@]*td::before\s*\{[^}]*attr\(data-label\)/);
+  // A stacked table is display:block, so a caption left as table-caption shrinks to one word a line.
+  assert.match(doc, /@media \(max-width: 620px\)\s*\{[^@]*\.table-scroll caption\s*\{[^}]*display:\s*block/);
+  for (const f of ['index.html']) {
+    const html = readFileSync(new URL('../' + f, import.meta.url), 'utf8');
+    const tds = [...html.matchAll(/<td(?![^>]*data-label)[^>]*>/g)];
+    assert.equal(tds.length, 0, `${f}: ${tds.length} cells without data-label`);
+  }
+});
+
+// 25 Dec: the Arabic list named CAMERA and NFC twice, the second time with uses the app does not
+// have (reading a code, reading a tag). Both languages name the same permissions, each once.
+test('policy: each language names the same Android permissions, each once', async () => {
+  const { readFileSync } = await import('node:fs');
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  const named = (lang) => {
+    const part = html.split(`<h2 id="${lang}-7">`)[1].split('<h2 ')[0];
+    return [...part.matchAll(/<code>([A-Z_]+)<\/code>/g)].map((m) => m[1]).sort();
+  };
+  assert.ok(named('en').length > 10);
+  assert.deepEqual(named('en'), [...new Set(named('en'))]);
+  assert.deepEqual(named('ar'), named('en'));
 });

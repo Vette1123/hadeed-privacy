@@ -2,8 +2,13 @@
 
 | Date | Lesson | The one thing |
 |---|---|---|
+| 2026-12-27 | [Not on Google Play yet](2026-12-27-not-on-google-play-yet.md) | When a store state changes, search the copy for the store name, not only for its badge. |
+| 2026-12-26 | [One Pages build per push](2026-12-26-one-pages-build-per-push.md) | CI for the four app sites lives in masareef-privacy's shared workflows. |
+| 2026-12-25 | [Phone tables are one card per row](2026-12-25-phone-tables-as-cards.md) | A fix in one privacy repo is owed to the other three; both languages name the same permissions, each once. |
+| 2026-12-24 | [The header's Download opened another page](2026-12-24-download-went-to-a-page.md) | 59 of 132 phone visits that tapped it never reached a store; it now takes the page's own badge link. Read the taps that are not conversions. |
 | 2026-12-24 | [The Play badge becomes a join button](2026-12-24-join-the-test-button.md) | A tag on a badge does not fix the dead link under it. |
 | 2026-12-23 | [Camera, microphone and NFC in the policy](2026-12-23-camera-microphone-nfc.md) | A sentence about what a file holds is checked against the code that writes it. |
 | 2026-12-22 | [One-rep max and calorie calculators](2026-12-22-one-rep-max-and-calorie-calculators.md) | A calculator on the site uses the app's own formula, held by known values in a test. |
 | 2026-12-01 | [The Person entity carries no gaming handle](2026-12-01-one-person-entity.md) | Pages that share an @id are one entity: their sameAs lists add up. |
 | 2026-12-06 | [Feature pages: depth for "Crawled, not indexed"](2026-12-06-feature-pages-depth.md) | Count words inside `<main>`; a clean, thin page needs content, and a test now holds the floor. |
+| 2026-12-28 | [Links on the narrowest phones](2026-12-28-links-on-the-narrowest-phones.md) | A tap target gets its height from padding, not only `min-height`. Measure both languages: the longer one is not the same in every app. |
