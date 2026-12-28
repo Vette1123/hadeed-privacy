@@ -3,7 +3,7 @@
 export const CALCULATOR_PAGES = [
   {
     slug: 'one-rep-max-calculator',
-    related: ['progress-tracker', 'gym-workout-log', 'workout-planner', 'calorie-calculator'],
+    related: ['progress-tracker', 'gym-workout-log', 'workout-planner', 'calorie-calculator', 'protein-calculator'],
     en: {
       name: 'One-rep max calculator', h1: 'One-rep max calculator', title: 'One Rep Max Calculator: 1RM in kg or lb | Hadeed',
       description: 'Enter the weight and reps of one hard set to get your estimated one-rep max in kg or lb, plus the weight to aim for at 2 to 12 reps. Free, no sign-up.',
@@ -45,7 +45,7 @@ export const CALCULATOR_PAGES = [
   },
   {
     slug: 'calorie-calculator',
-    related: ['calorie-counter', 'progress-tracker', 'one-rep-max-calculator', 'beginner-workout-plan'],
+    related: ['protein-calculator', 'calorie-counter', 'progress-tracker', 'one-rep-max-calculator', 'beginner-workout-plan'],
     en: {
       name: 'Calorie calculator', h1: 'Calorie and macro calculator', title: 'Calorie Calculator: TDEE and Macros | Hadeed',
       description: 'Work out the calories you need each day to lose, keep or gain weight, with protein, carbs and fat in grams. Uses the Mifflin-St Jeor formula. Free.',
@@ -84,6 +84,56 @@ export const CALCULATOR_PAGES = [
         ['ما معنى TDEE؟', 'مجموع ما تحرقه في اليوم، من الراحة إلى التمرين. ومن يأكل هذا المقدار يفترض أن يثبت وزنه.'],
         ['هل إنقاص 500 سعرة مناسب؟', 'هو نقطة بداية شائعة، نحو نصف كيلو في الأسبوع عند كثير من الناس. والإنقاص الأقل أسهل في الالتزام وأرفق بأدائك في الجيم.'],
         ['هل تصلح لمن هم دون 18 سنة؟', 'لا، هي للبالغين. فالجسم في مرحلة النمو يحتاج إلى حساب آخر، فاسأل طبيبًا أو أخصائي تغذية.'],
+      ],
+    },
+  },
+  {
+    slug: 'protein-calculator',
+    related: ['calorie-calculator', 'calorie-counter', 'one-rep-max-calculator', 'beginner-workout-plan'],
+    en: {
+      name: 'Protein calculator', h1: 'Protein calculator', title: 'Protein Calculator: How Much Protein a Day | Hadeed',
+      description: 'How much protein do you need to build muscle, lose fat or stay healthy? Enter your weight for a daily range in grams and per meal. Sources linked.',
+      lede: 'Enter your body weight and pick your goal to see how much protein to eat in a day, and in each meal.',
+      points: ['A daily protein range in grams for your weight and goal.', 'The share for each meal, over 3 or 4 meals.', 'A table from 50 to 110 kg that needs no typing.', 'Every factor comes from a named source you can open.', 'What you type stays in your browser.'],
+      how: ['Enter your body weight in kilograms. If you know it in pounds, divide by 2.2.', 'Pick the line that matches you: not training, regular exercise, building muscle or losing fat.', 'Read the daily range. Anywhere inside it is a reasonable target.', 'Split it over three or four meals and compare it with what you eat on a normal day.'],
+      sections: [
+        ['How the number is worked out', 'The calculator multiplies your weight in kilograms by a low and a high factor. Not training: 0.8 to 0.83 grams per kilo, which are the reference intakes for healthy adults in the United States and the European Union. Regular exercise or endurance: 1.4 to 2.0 grams per kilo, the range the International Society of Sports Nutrition gives for most people who exercise. Building muscle: 1.6 to 2.2 grams per kilo. Losing fat while keeping muscle: 1.6 to 2.4 grams per kilo. A person of 75 kg who is building muscle gets 120 to 165 grams a day, which is 40 to 55 grams in each of 3 meals, or 30 to 41 grams in each of 4.'],
+        ['How much protein to build muscle', 'A 2018 review by Morton and others pooled 49 studies of weight training. On average, muscle gain stopped improving above about 1.6 grams per kilo a day, with an upper estimate of 2.2. So 1.6 is a good target and 2.2 leaves a margin for people who respond to more. Eating far beyond that did not add measurable muscle in those studies. Protein does not build muscle on its own: the training gives the signal, so lift two or more times a week and add weight or reps over time.'],
+        ['While losing fat', 'When you eat less than you burn, your body can give up some muscle along with the fat. More protein and weight training both help you keep it. In a four week trial on young men who trained hard on a large calorie cut, those eating 2.4 grams per kilo kept more lean mass than those eating 1.2. That was one short study of one group, so read the top of the range as a ceiling, not a duty. The sports nutrition position stand says lean, trained people on a cut may need 2.3 to 3.1 grams per kilo, which is a specialist case that this calculator does not cover.'],
+        ['Per meal, and if your weight is high', 'Spreading protein across the day is easier than eating most of it at night. The same position stand suggests about 0.25 grams per kilo in a serving, or 20 to 40 grams, every three to four hours. The daily total matters most. The factors are applied to your whole body weight, so if you carry a lot of extra fat the result is higher than you need. In that case work it out from a healthy goal weight, or ask a dietitian.'],
+        ['Protein, carbs and fat together', 'This page covers protein only. For calories with carbs and fat in grams, use the calorie and macro calculator on this site. It uses the app formula, which sets one protein figure per goal, so its number sits inside or near the range here rather than matching both ends.'],
+        ['Who should ask a doctor first', 'These figures are general information for healthy adults. If you have kidney disease or reduced kidney function, a high protein diet may harm you. If you are pregnant or breastfeeding your needs are different, and under 18s are still growing. In all of these cases ask a doctor or dietitian before you change what you eat.'],
+      ],
+      offline: { h: 'Track it in the Hadeed app', p: 'Hadeed has a food diary that shows calories left today with protein, carbs and fat, with 122 common foods built in and room for your own. It sets its protein target from your goal: 1.6 grams per kilo to keep your weight, 1.8 to gain and 2 to lose. The diary sits next to your training log, works offline and stays on your phone, with no account and no ads.' },
+      faq: [
+        ['How much protein do I need to build muscle?', 'About 1.6 to 2.2 grams per kilo of body weight a day, together with regular weight training. For 75 kg that is 120 to 165 grams.'],
+        ['How much protein do I need if I do not exercise?', 'About 0.8 to 0.83 grams per kilo a day for a healthy adult. For 80 kg that is 64 to 66 grams.'],
+        ['Is more protein always better?', 'No. For muscle gain the average benefit levels off at about 1.6 grams per kilo. Protein you do not need is used for energy or stored.'],
+        ['Do I need protein powder?', 'No. Powder is a convenient food, not a requirement. You can reach the range with eggs, dairy, meat, fish, beans and lentils.'],
+        ['Is a high protein diet safe for the kidneys?', 'If you have kidney disease or are at risk of it, do not raise your protein without medical advice. Healthy people should still ask a doctor if unsure.'],
+      ],
+    },
+    ar: {
+      name: 'حاسبة البروتين', h1: 'حاسبة البروتين اليومي', title: 'حاسبة البروتين اليومي لبناء العضلات | حديد',
+      description: 'احسب البروتين الذي يحتاجه جسمك يوميًا لبناء العضلات أو خسارة الدهون أو الصحة العامة: اكتب وزنك لترى المدى بالجرام ونصيب كل وجبة، مع المصادر.',
+      lede: 'اكتب وزنك واختر هدفك لتعرف كم بروتينًا تأكل في اليوم، وكم في كل وجبة.',
+      points: ['مدى البروتين اليومي بالجرام حسب وزنك وهدفك.', 'نصيب كل وجبة عند 3 وجبات أو 4.', 'جدول من 50 إلى 110 كجم دون أن تكتب شيئًا.', 'كل معامل من مصدر مذكور يمكنك فتحه.', 'ما تكتبه يبقى في متصفحك.'],
+      how: ['اكتب وزنك بالكيلوجرام. وإن كنت تعرفه بالرطل فاقسمه على 2.2.', 'اختر ما يناسبك: لا تتمرن، أو تمرين منتظم، أو بناء العضلات، أو خسارة الدهون.', 'اقرأ المدى اليومي، وأي رقم داخله هدف معقول.', 'وزّعه على ثلاث وجبات أو أربع، وقارنه بما تأكله في يوم عادي.'],
+      sections: [
+        ['كيف تُحسب كمية البروتين؟', 'تضرب الحاسبة وزنك بالكيلو في معامل أدنى ومعامل أعلى. لمن لا يتمرن: من 0.8 إلى 0.83 جرام لكل كيلو، وهي الكمية المرجعية للبالغين الأصحاء في الولايات المتحدة والاتحاد الأوروبي. للتمرين المنتظم أو رياضات التحمل: من 1.4 إلى 2.0 جرام لكل كيلو، وهو المدى الذي تذكره الجمعية الدولية للتغذية الرياضية لأغلب من يتمرنون. لبناء العضلات: من 1.6 إلى 2.2 جرام لكل كيلو. لخسارة الدهون مع الحفاظ على العضل: من 1.6 إلى 2.4 جرام لكل كيلو. فمن وزنه 75 كجم ويبني العضلات يحتاج من 120 إلى 165 جرامًا في اليوم، أي من 40 إلى 55 جرامًا في كل وجبة من 3 وجبات، أو من 30 إلى 41 جرامًا في كل وجبة من 4.'],
+        ['كم بروتينًا لبناء العضلات؟', 'جمعت مراجعة نشرها مورتون وزملاؤه عام 2018 نتائج 49 دراسة على تمارين المقاومة. وفي المتوسط توقفت الزيادة في المكسب العضلي فوق نحو 1.6 جرام لكل كيلو في اليوم، وكان الحد الأعلى للتقدير 2.2. فالرقم 1.6 هدف جيد، و2.2 هامش لمن يستفيد من أكثر. ولم تُظهر تلك الدراسات عضلًا إضافيًا يُقاس بأكل أكثر من ذلك بكثير. والبروتين وحده لا يبني العضل، فالتمرين هو الذي يعطي الإشارة: تمرّن بالأوزان مرتين أو أكثر في الأسبوع، وزد الوزن أو التكرارات مع الوقت.'],
+        ['البروتين أثناء خسارة الدهون', 'حين تأكل أقل مما تحرق قد يفقد جسمك بعض العضل مع الدهون. وزيادة البروتين وتمارين الأوزان تساعدان على الحفاظ عليه. في تجربة مدتها أربعة أسابيع على شباب يتمرنون بشدة مع نقص كبير في السعرات، حافظ من أكلوا 2.4 جرام لكل كيلو على كتلة خالية من الدهون أكثر ممن أكلوا 1.2. وهي دراسة قصيرة على فئة واحدة، فاعتبر أعلى المدى سقفًا لا واجبًا. وتذكر جمعية التغذية الرياضية أن المتمرنين أثناء التنشيف قد يحتاجون من 2.3 إلى 3.1 جرام لكل كيلو، وهي حالة خاصة لا تغطيها هذه الحاسبة.'],
+        ['في كل وجبة، وإن كان وزنك مرتفعًا', 'توزيع البروتين على اليوم أسهل من أكل أغلبه ليلًا. وتقترح الجمعية نفسها نحو 0.25 جرام لكل كيلو في الحصة، أو من 20 إلى 40 جرامًا، كل ثلاث إلى أربع ساعات. والمجموع اليومي هو الأهم. وتُطبق المعاملات على وزنك كله، فإن كان عندك دهون زائدة كثيرة خرج الرقم أعلى مما تحتاج. في هذه الحالة احسب على وزن صحي تستهدفه، أو اسأل أخصائي تغذية.'],
+        ['البروتين والكارب والدهون', 'هذه الصفحة للبروتين وحده. ولمعرفة السعرات مع الكارب والدهون بالجرام استخدم حاسبة السعرات والماكروز في هذا الموقع. وهي تستخدم معادلة التطبيق التي تعطي رقمًا واحدًا للبروتين لكل هدف، فيأتي رقمها داخل المدى المذكور هنا أو قريبًا منه، لا مطابقًا لطرفيه.'],
+        ['من يسأل الطبيب أولًا؟', 'هذه الأرقام معلومات عامة للبالغين الأصحاء. إن كان عندك مرض في الكلى أو ضعف في وظائفها فقد يضرك الإكثار من البروتين. والحامل والمرضع لهما احتياج مختلف، ومن هم دون 18 سنة ما زالوا في مرحلة النمو. في كل هذه الحالات اسأل طبيبًا أو أخصائي تغذية قبل تغيير أكلك.'],
+      ],
+      offline: { h: 'تابعه في تطبيق حديد', p: 'في حديد يوميات للأكل تعرض السعرات المتبقية لك اليوم مع البروتين والكربوهيدرات والدهون، ومعها 122 طعامًا شائعًا وأطعمتك الخاصة. ويحدد هدف البروتين من هدفك: 1.6 جرام لكل كيلو للثبات، و1.8 للزيادة، و2 للخسارة. واليوميات بجانب سجل تمرينك، تعمل بدون إنترنت وتبقى على هاتفك، بدون حساب وبدون إعلانات.' },
+      faq: [
+        ['كم بروتينًا أحتاج لبناء العضلات؟', 'نحو 1.6 إلى 2.2 جرام لكل كيلو من وزنك في اليوم، مع تمارين أوزان منتظمة. ولوزن 75 كجم يعني من 120 إلى 165 جرامًا.'],
+        ['كم بروتينًا يحتاج الجسم دون تمرين؟', 'نحو 0.8 إلى 0.83 جرام لكل كيلو في اليوم للبالغ السليم. ولوزن 80 كجم يعني من 64 إلى 66 جرامًا.'],
+        ['هل الأكثر من البروتين أفضل دائمًا؟', 'لا. ففي بناء العضلات تتوقف الفائدة في المتوسط عند نحو 1.6 جرام لكل كيلو. وما لا تحتاجه يُستخدم للطاقة أو يُخزن.'],
+        ['هل أحتاج إلى مسحوق البروتين؟', 'لا. المسحوق طعام مريح وليس ضرورة. يمكنك بلوغ المدى بالبيض والألبان واللحم والسمك والفول والعدس.'],
+        ['هل البروتين العالي آمن للكلى؟', 'إن كان عندك مرض في الكلى أو كنت معرضًا له فلا تزد البروتين دون رأي طبيب. وإن كنت سليمًا ولديك شك فاسأل طبيبك أيضًا.'],
       ],
     },
   },

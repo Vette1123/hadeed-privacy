@@ -27,6 +27,20 @@ export function dailyCalories(p) {
   return { kcal: kcal, keep: keep, rest: Math.round(rest), protein: protein, fat: fat, carbs: Math.max(0, Math.round((kcal - protein * 4 - fat * 9) / 4)) };
 }
 
+/**
+ * Grams of protein per kilo of body weight a day, [low, high]. Sources, linked on the page:
+ * none: US DRI 0.8 to EFSA 0.83. active: ISSN 2017. muscle: Morton 2018 (break point 1.62, upper
+ * limit 2.2). cut: Morton's 1.6 up to the 2.4 tested in a deficit by Longland 2016.
+ */
+export const PROTEIN_FACTORS = { none: [0.8, 0.83], active: [1.4, 2], muscle: [1.6, 2.2], cut: [1.6, 2.4] };
+
+/** Browser. Daily protein in grams and the share per meal, each [low, high]; null outside 30 to 300 kg. */
+export function dailyProtein(kg, f) {
+  if (!(kg >= 30 && kg <= 300)) return null;
+  function per(n) { return [Math.round((kg * f[0]) / n), Math.round((kg * f[1]) / n)]; }
+  return { day: per(1), three: per(3), four: per(4) };
+}
+
 /** Browser. A typed number, Arabic or English digits: "1,234.5" and "12,5" both work. 0 when empty, NaN when it is not a number. */
 export function readNumber(s) {
   s = s.replace(/[٠-٩]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.indexOf(d); }).replace(/٫/g, '.').replace(/[٬\s]/g, '').replace(/،/g, ',');
@@ -87,6 +101,10 @@ const T = {
     day: 'سعراتك في اليوم', kcal: 'سعرة', calStart: 'اكتب العمر والطول والوزن.', calRange: 'هذه الأرقام خارج ما تغطيه الحاسبة: من ١٨ سنة، وطول من ١٢٠ إلى ٢٣٠ سم، ووزن من ٣٠ إلى ٣٠٠ كجم.',
     keepAt: 'للثبات على وزنك', rest: 'يحرقه جسمك في الراحة', protein: 'بروتين', carbs: 'كربوهيدرات', fat: 'دهون', g: 'جم',
     calNote: 'تقدير عام للبالغين وليس نصيحة طبية. اسأل طبيبك أولًا في الحمل أو الرضاعة أو المرض.',
+    prH: 'احسب البروتين الذي تحتاجه في اليوم', prGoal: 'نشاطك أو هدفك', prGoals: ['لا أتمرن', 'تمرين منتظم أو تحمّل', 'بناء العضلات', 'خسارة الدهون مع الحفاظ على العضل'],
+    prDay: 'البروتين في اليوم', prStart: 'اكتب وزنك بالكيلوجرام.', prRange: 'هذا الوزن خارج ما تغطيه الحاسبة: من 30 إلى 300 كجم.', to: ' إلى ', three: 'لكل وجبة من 3 وجبات', four: 'لكل وجبة من 4 وجبات',
+    prNote: 'معلومات عامة للبالغين وليست نصيحة طبية. مرضى الكلى، والحامل والمرضع، ومن هم دون 18 سنة: اسألوا طبيبًا أو أخصائي تغذية أولًا.',
+    prTable: 'جدول البروتين اليومي بالجرام حسب الوزن', prShort: ['بلا تمرين', 'تمرين', 'بناء عضل', 'خسارة دهون'], prW: 'الوزن', sources: 'المصادر',
   },
   en: {
     digits: 'Use digits only, like 82.5.', rmH: 'Work out your one-rep max', weight: 'Weight you lifted', unit: 'Unit', kg: 'kg', lb: 'lb', reps: 'Reps', max: 'Estimated one-rep max',
@@ -97,6 +115,10 @@ const T = {
     day: 'Your calories a day', kcal: 'kcal', calStart: 'Enter your age, height and weight.', calRange: 'Those numbers are outside what this covers: 18 and over, 120 to 230 cm, 30 to 300 kg.',
     keepAt: 'To keep your weight', rest: 'Burned at rest', protein: 'Protein', carbs: 'Carbs', fat: 'Fat', g: 'g',
     calNote: 'A general estimate for adults, not medical advice. Ask your doctor first if you are pregnant, nursing or unwell.',
+    prH: 'Work out your daily protein', prGoal: 'Activity or goal', prGoals: ['Not training', 'Regular exercise or endurance', 'Building muscle', 'Losing fat, keeping muscle'],
+    prDay: 'Protein a day', prStart: 'Enter your weight in kilograms.', prRange: 'That weight is outside what this covers: 30 to 300 kg.', to: '–', three: 'Each of 3 meals', four: 'Each of 4 meals',
+    prNote: 'General information for adults, not medical advice. If you have kidney disease, are pregnant or breastfeeding, or are under 18, ask a doctor or dietitian first.',
+    prTable: 'Daily protein in grams by body weight', prShort: ['No training', 'Exercise', 'Muscle', 'Fat loss'], prW: 'Weight', sources: 'Sources',
   },
 };
 // These pages write Arabic with Western digits.
@@ -162,4 +184,50 @@ export function caloriesWidget(lang) {
             }`);
 }
 
-export const WIDGETS = { 'one-rep-max-calculator': oneRepMaxWidget, 'calorie-calculator': caloriesWidget };
+export const PROTEIN_SOURCES = [
+  ['EFSA 2012: 0.83 g/kg', 'https://www.efsa.europa.eu/en/press/news/120209', 'الهيئة الأوروبية لسلامة الأغذية 2012: 0.83 جرام لكل كيلو'],
+  ['US Dietary Reference Intakes: 0.8 g/kg', 'https://www.nationalacademies.org/index.php/cdn/materials/9fb9fae6-337c-4b7c-9821-2c81d1f65ad0', 'المراجع الغذائية الأمريكية: 0.8 جرام لكل كيلو'],
+  ['ISSN position stand (Jäger 2017): 1.4 to 2.0 g/kg', 'https://pubmed.ncbi.nlm.nih.gov/28642676/', 'موقف الجمعية الدولية للتغذية الرياضية 2017: من 1.4 إلى 2.0'],
+  ['Morton 2018 meta-analysis: 1.6 g/kg, up to 2.2', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/', 'مراجعة مورتون 2018: نحو 1.6 جرام لكل كيلو، وحتى 2.2'],
+  ['Longland 2016 trial: 2.4 g/kg in a calorie deficit', 'https://pubmed.ncbi.nlm.nih.gov/26817506/', 'تجربة لونغلاند 2016: 2.4 جرام لكل كيلو مع نقص السعرات'],
+];
+
+/** The weights in the table a reader gets without JavaScript. */
+export const PROTEIN_WEIGHTS = [50, 60, 70, 80, 90, 100, 110];
+
+const PTABLE_CSS = `
+.ptable{width:100%;border-collapse:collapse;font-size:.85rem;font-variant-numeric:tabular-nums}
+.ptable th,.ptable td{padding:10px 2px;border-bottom:1px solid var(--line);text-align:center;font-weight:400}
+.ptable thead th{color:var(--soft);vertical-align:bottom}.ptable tbody th{font-weight:700;white-space:nowrap}
+.ptable td{white-space:nowrap}
+.psrc{margin:0;padding-inline-start:20px}.psrc a{display:block;padding:11px 0;overflow-wrap:anywhere}`;
+
+export function proteinWidget(lang) {
+  const t = T[lang];
+  const goals = Object.keys(PROTEIN_FACTORS);
+  const dash = (r) => `<bdi dir="ltr">${r[0]}–${r[1]}</bdi>`;
+  return section(t.prH, `
+          <div class="in"><div class="grid">${field('kg', t.body)}</div>
+            <label class="f">${t.prGoal}<select name="goal">${goals.map((g, i) => `<option value="${g}"${g === 'muscle' ? ' selected' : ''}>${t.prGoals[i]}</option>`).join('')}</select></label></div>
+          <div class="out"><p>${t.prDay}</p><p class="big" data-empty>—</p><p class="say">${t.prStart}</p>${rows([t.three, t.four])}
+            <p class="note">${t.prNote}</p><p class="sr" role="status"></p></div>`, `
+            var calc=${dailyProtein},F=${JSON.stringify(PROTEIN_FACTORS)},T=${JSON.stringify({ digits: t.digits, day: t.prDay, g: t.g, to: t.to, start: t.prStart, range: t.prRange })};
+            function draw(){
+              var bad=mark(form,read),kg=bad?0:read(el("kg").value),r=bad?null:calc(kg,F[el("goal").value]),g=function(v){return v[0]+T.to+v[1]+" "+T.g};
+              big(r&&g(r.day));put(".say",bad?T.digits:r?"":kg?T.range:T.start);
+              var v=r?[g(r.three),g(r.four)]:[];
+              form.querySelectorAll("dd").forEach(function(d,i){d.textContent=v[i]||"—"});
+              say(bad?T.digits:r?T.day+": "+g(r.day):kg?T.range:"");
+            }`) + `
+      <section class="sec">
+        <style>${PTABLE_CSS}</style>
+        <h2>${t.prTable}</h2>
+        <table class="ptable"><thead><tr><th scope="col">${t.prW} (${t.kg})</th>${t.prShort.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${PROTEIN_WEIGHTS.map((kg) => `<tr><th scope="row">${kg}</th>${goals.map((g) => `<td>${dash(dailyProtein(kg, PROTEIN_FACTORS[g]).day)}</td>`).join('')}</tr>`).join('')}</tbody></table>
+      </section>
+      <section class="sec">
+        <h2>${t.sources}</h2>
+        <ul class="psrc">${PROTEIN_SOURCES.map(([en, url, ar]) => `<li><a href="${url}" rel="noopener">${lang === 'ar' ? ar : en}</a></li>`).join('')}</ul>
+      </section>`;
+}
+
+export const WIDGETS = { 'one-rep-max-calculator': oneRepMaxWidget, 'calorie-calculator': caloriesWidget, 'protein-calculator': proteinWidget };

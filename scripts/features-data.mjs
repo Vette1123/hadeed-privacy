@@ -195,7 +195,7 @@ export const FEATURES = [
   {
     slug: 'calorie-counter',
     shot: 'food',
-    related: ['calorie-calculator', 'progress-tracker', 'workout-planner', 'offline-gym-app'],
+    related: ['calorie-calculator', 'protein-calculator', 'progress-tracker', 'workout-planner', 'offline-gym-app'],
     en: {
       name: 'Calorie counter',
       h1: 'A food diary and calorie counter next to your training',
