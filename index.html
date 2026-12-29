@@ -248,9 +248,9 @@
         <p>يستخدم التطبيق خدمة <a href="https://posthog.com/privacy">PostHog</a> المستضافة في الاتحاد الأوروبي (فرانكفورت) لاستقبال:</p>
         <ul>
           <li><strong>أحداث الاستخدام</strong>: أي شاشة فُتحت، وبدء تمرين أو إنهاؤه أو إلغاؤه، وإنشاء روتين أو تسجيل طعام، وأي إعداد تغيّر وإلى أي خيار. تحمل الأحداث أعدادًا واختيارات فقط (مثل «5 تمارين، 18 مجموعة، 52 دقيقة»)، ولا تحمل أبدًا ما رفعته أو كتبته.</li>
-          <li><strong>تقارير الأعطال والأخطاء</strong>: نوع الخطأ، ورسالته بعد إخفاء البريد والأرقام العشرية والأرقام الطويلة منها، وموضعه في الكود، لإصلاحه.</li>
+          <li><strong>تقارير الأعطال والأخطاء</strong>: نوع الخطأ ورسالته وموضعه في الكود، لإصلاحه. الإصدارات بعد 1.16.0 تخفي البريد والنص العربي والأرقام العشرية والأرقام الطويلة من الرسائل التي يرسلها كود حديد نفسه، أما العطل في كود النظام فتُرسل رسالته كما هي.</li>
           <li><strong>بيانات الجهاز والتطبيق</strong>: إصدار التطبيق وإصدار iOS أو أندرويد وطراز الهاتف واللغة، ودولة تقريبية مستنتجة من الاتصال (دون حفظ عنوان IP نفسه).</li>
-          <li><strong>الرابط الذي جاء منه التثبيت</strong>، على أندرويد فقط: الوسم القصير الذي يمرره Google Play من رابط المتجر (مثل «site»). لا يقول شيئًا عنك، ولا يُقرأ شيء مثله على iPhone.</li>
+          <li><strong>الرابط الذي جاء منه التثبيت</strong>، على أندرويد فقط وفي الإصدارات بعد 1.16.0: الوسم القصير الذي يمرره Google Play من رابط المتجر (مثل «site»). لا يقول شيئًا عنك، ولا يُقرأ شيء مثله على iPhone.</li>
           <li><strong>معرّف تثبيت عشوائي</strong> ينشئه التطبيق، غير مرتبط باسمك أو بريدك أو حساب Apple أو Google أو أي هوية أخرى، ويتغير إذا أعدت التثبيت.</li>
         </ul>
         <p>تُرسل هذه البيانات مشفّرة (HTTPS)، وتُستخدم فقط لفهم استخدام التطبيق وإصلاح الأعطال، ولا تُباع ولا تُشارك مع معلنين. تعالجها PostHog نيابةً عن المطوّر، وتُحفظ مدة أقصاها 12 شهرًا.</p>
@@ -455,9 +455,9 @@
         <p>The app uses <a href="https://posthog.com/privacy">PostHog</a>, hosted in the European Union (Frankfurt), to receive:</p>
         <ul>
           <li><strong>Usage events</strong>: which screen was opened, that a workout was started, finished or discarded, that a routine was created or food was logged, which setting changed to which option. Events carry counts and choices (for example "5 exercises, 18 sets, 52 minutes"), never what you lifted or wrote.</li>
-          <li><strong>Crash and error reports</strong>: the error type, its message with emails, decimal figures and long numbers masked, and where in the code it happened, so it can be fixed.</li>
+          <li><strong>Crash and error reports</strong>: the error type, its message and where in the code it happened, so it can be fixed. Versions after 1.16.0 hide emails, Arabic text, decimal figures and long numbers in the messages Hadeed's own code sends; a crash in the system's code sends its message as it is.</li>
           <li><strong>Device and app details</strong>: app version, iOS or Android version, phone model, language, and an approximate country derived from the connection (the IP address itself is not stored).</li>
-          <li><strong>Which link the install came from</strong>, on Android only: the short tag Google Play passes on from a store link (for example "site"). It says nothing about you, and on iPhone nothing like it is read.</li>
+          <li><strong>Which link the install came from</strong>, on Android only and in versions after 1.16.0: the short tag Google Play passes on from a store link (for example "site"). It says nothing about you, and on iPhone nothing like it is read.</li>
           <li><strong>A random install ID</strong> created by the app. It is not linked to your name, email, Apple or Google account or any other identity, and it changes if you reinstall.</li>
         </ul>
         <p>This data is sent encrypted (HTTPS), used only to understand how the app is used and to fix bugs, and is not sold or shared with advertisers. PostHog processes it on the developer's behalf. It is kept for up to 12 months.</p>
