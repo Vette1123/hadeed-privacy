@@ -9,6 +9,7 @@
 //
 // The data (content/exercises.json) and the 3D figures (go-img/exercises/) come from the app:
 // `pnpm site:exercises` in the hadeed repo. The words around them are in exercise-words.mjs.
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -200,10 +201,13 @@ export function showcase(lang) {
       </section>`;
 }
 
+/** `tips` names the kind of movement, and after a dash which tips it gets when some of that kind's do not fit it. */
+const movement = (e) => e.tips.split('-')[0];
+
 /** Six other ways to the same muscle: known moves and the same kind of movement first, no tool twice in a row. */
 export function instead(e) {
   const score = (o) =>
-    (staple.has(o.id) ? 3 : 0) + (o.tips === e.tips && e.tips !== 'general' ? 3 : 0) + (o.equipment !== e.equipment ? 2 : 0) + (o.level === e.level ? 1 : 0);
+    (staple.has(o.id) ? 3 : 0) + (movement(o) === movement(e) && movement(e) !== 'general' ? 3 : 0) + (o.equipment !== e.equipment ? 2 : 0) + (o.level === e.level ? 1 : 0);
   // The slug pair breaks ties, so neighbours do not all send the reader to the same six.
   const tie = (o) => [...`${e.slug}${o.slug}`].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   const pool = ALL.filter((o) => o.primary === e.primary && o.id !== e.id).sort((a, b) => score(b) - score(a) || tie(a) - tie(b));
@@ -334,16 +338,31 @@ function groupPage(lang, g) {
 }
 
 /** What else a search finds a move by: its name in the other language, and what people call it. */
-const findWords = (lang, e) => [...new Set([lang === 'ar' ? e.name.en : e.name.ar, ...e.aka, ...gymAr(e.name.en, e.name.ar), DATA.muscles[e.primary].en, DATA.muscles[e.primary].ar, mid('en', e.primary), mid('ar', e.primary), DATA.equipment[e.equipment].en, DATA.equipment[e.equipment].ar])].join(', ');
+const findWords = (lang, e) => [...new Set([lang === 'ar' ? e.name.en : e.name.ar, ...e.aka, ...gymAr(e.name.en, e.name.ar)])].join(', ');
+
+/** What the search box reads (partials/find.js), one file for each language. Two thousand moves on the page itself made it 1.2 MB. */
+const findFile = (lang) => `go-img/exercises/find.${lang}.json`;
+const findIndex = Object.fromEntries(LANGS.map((lang) => [lang, JSON.stringify({
+  muscles: Object.fromEntries(Object.keys(MUSCLES).map((m) => [m, [groupLabel(lang, groupBySlug.get(m)), [DATA.muscles[m].en, DATA.muscles[m].ar, mid('en', m), mid('ar', m), ...(m === 'back' ? ['lats', 'لاتس'] : [])].join(', ')]])),
+  gear: Object.fromEntries(Object.entries(DATA.equipment).map(([g, words]) => [g, `${words.en}, ${words.ar}`])),
+  moves: ranked(ALL, lang).map((e) => [e.slug, e.name[lang], findWords(lang, e), moveOf(e), e.equipment, ...(staple.has(e.id) ? [1] : [])]),
+})]));
 
 // Hidden until find.js runs: with no script the lists below are the way in.
 const find = (lang) => {
-  const t = EX[lang];
-  return `      <form class="find" role="search" hidden data-img="${IMG}exercises/s/">
+  const t = EX[lang], version = createHash('sha256').update(findIndex[lang]).digest('hex').slice(0, 8);
+  return `      <form class="find" role="search" hidden data-img="${IMG}exercises/s/" data-list="${IMG}exercises/find.${lang}.json?v=${version}" data-root="${root(lang)}/">
         <label for="q">${esc(t.findL)}</label>
         <input id="q" name="q" type="search" placeholder="${esc(t.findP)}" autocomplete="off" enterkeyhint="search" />
-        <p class="find-n" role="status" data-some="${esc(t.findSome)}" data-none="${esc(t.findNone)}"></p>
+        <p class="find-n" role="status" data-some="${esc(t.findSome)}" data-many="${esc(t.findMany)}" data-none="${esc(t.findNone)}" data-lost="${esc(t.findLost)}"></p>
       </form>`;
+};
+
+/** The moves of a muscle most people look for: the ones programmes are built from, then the ones that have a name in the gym. */
+const KNOWN_MAX = 18;
+const bestKnown = (lang, list) => {
+  const near = ranked(list, lang), known = near.filter((e) => staple.has(e.id) || e.aka.length);
+  return [...new Set([...known, ...near])].slice(0, KNOWN_MAX);
 };
 
 function hubPage(lang) {
@@ -360,11 +379,12 @@ function hubPage(lang) {
     '      <div class="browse">',
     section(t.byMuscle, groupCards(lang, muscles)),
     section(t.byGear, groupCards(lang, GROUPS.filter((g) => g.kind === 'gear'))),
-    ...muscles.map((g) => section(groupLabel(lang, g), `<ul class="az">${ranked(g.list, lang).map((e) => `<li><a href="${pageUrl(lang, e.slug)}" data-k="${esc(findWords(lang, e))}" data-m="${moveOf(e)}"${staple.has(e.id) ? ' data-s' : ''}>${esc(e.name[lang])}</a></li>`).join('')}</ul>`)),
+    ...muscles.map((g) => section(groupLabel(lang, g), `<ul class="az">${bestKnown(lang, g.list).map((e) => `<li><a href="${pageUrl(lang, e.slug)}">${esc(e.name[lang])}</a></li>`).join('')}</ul>
+        <p class="az-all"><a href="${pageUrl(lang, g.slug)}">${esc(t.seeAll(g.list.length, groupLabel(lang, g)))}</a></p>`)),
     '      </div>',
     section(ui.moreH, `<p><a href="${featureUrl(lang, 'exercise-library')}">${esc(ui.allFeatures)}</a></p>`),
   ].join('\n\n');
-  return page(lang, { slug: '', title, description, trail, body, campaign: 'library', nodes: itemList(lang, ALL) });
+  return page(lang, { slug: '', title, description, trail, body, campaign: 'library', nodes: itemList(lang, muscles.map((g) => ({ slug: g.slug, name: { [lang]: groupLabel(lang, g) } }))) });
 }
 
 /** Every slug below /exercises, groups first: the portfolio's content/hadeed-exercise-pages.json. */
@@ -377,8 +397,9 @@ export function buildAll() {
     for (const g of GROUPS) out.set(rel(lang, g.slug), groupPage(lang, g));
     for (const e of ALL) out.set(rel(lang, e.slug), exercisePage(lang, e));
   }
+  for (const lang of LANGS) out.set(findFile(lang), findIndex[lang]);
   const finish = (html) => applyPartials(html, { require: SITE }).replace(/<style>([\s\S]*?)<\/style>/g, (_, s) => `<style>${css(s)}</style>`);
-  return new Map([...out].map(([k, v]) => [k, localImages(finish(v), k)]));
+  return new Map([...out].map(([k, v]) => [k, k.endsWith('.json') ? `${v}\n` : localImages(finish(v), k)]));
 }
 
 /** Pages on disk whose exercise or group is gone: they would stay served for ever, so a build names and drops them. */
