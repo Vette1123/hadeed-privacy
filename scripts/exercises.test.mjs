@@ -2,6 +2,7 @@
 // The library is a thousand pages from one data file, so a mistake is never on one page only.
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { buildAll, DATA, exerciseKeys, GROUPS, instead, orphans, shownInstead } from './build-exercises.mjs';
@@ -11,11 +12,11 @@ import { repo } from './site-pages.mjs';
 const files = buildAll();
 const home = GROUPS.find((g) => g.slug === 'home').list;
 
-test('every exercise has its words in both languages, its drawing and its still', () => {
+test('every exercise has its words in both languages, its picture, its small one and its movement', () => {
   for (const e of DATA.exercises) {
     assert.equal(e.steps.ar.length, e.steps.en.length, `${e.slug}: steps`);
     assert.ok(/[؀-ۿ]/.test(e.name.ar), `${e.slug}: Arabic name is not Arabic`);
-    for (const f of [`${e.art}.svg`, `t/${e.art}.webp`]) assert.ok(fs.existsSync(path.join(repo, 'go-img/exercises', f)), `${e.slug}: ${f}`);
+    for (const f of [`${e.slug}.webp`, `s/${e.slug}.webp`, `3d/m/${e.move.replace('@', '--')}.json`]) assert.ok(fs.existsSync(path.join(repo, 'go-img/exercises', f)), `${e.slug}: ${f}`);
     assert.ok(MUSCLES[e.primary] && e.secondary.every((m) => MUSCLES[m]), `${e.slug}: muscle with no words`);
     assert.equal(DATA.tips[e.tips].ar.length, DATA.tips[e.tips].en.length);
   }
@@ -58,16 +59,30 @@ test('"no equipment" pages list nothing that asks for some', () => {
   for (const s of ['pull-up', 'chest-dip', 'box-jump', 'dead-hang', 'outdoor-run', 'doorway-row', 'l-sit-hold']) assert.ok(!home.some((e) => e.slug === s), s);
 });
 
-// A review on 29 Dec 2026 found a power clean drawn as a deadlift. Moves like that get no page (the
-// app's exporter holds them back); the ones that share a drawing with a close variant say so.
+// A review on 29 Dec 2026 found a power clean drawn as a deadlift. Every move has its own figure since;
+// the ones that share it with a close variant say so.
 test('a page whose figure shows another move names that move', () => {
-  const shared = Map.groupBy(DATA.exercises, (e) => e.art);
-  for (const [art, list] of shared) assert.ok(list.filter((e) => !shownInstead(e)).length <= 1, `${art}: two owners`);
-  for (const s of ['power-clean', 'dumbbell-pullover', 'box-jump']) assert.ok(!DATA.exercises.some((e) => e.slug === s), s);
-  const html = files.get('exercises/en/cable-shrug.html');
-  assert.match(html, /<figcaption>The figure shows the <a href="[^"]*\/barbell-shrug">Barbell Shrug<\/a>/);
-  assert.match(html, /alt="Barbell Shrug: a drawn figure/);
-  assert.ok(!files.get('exercises/en/barbell-shrug.html').includes('<figcaption>'));
+  const shared = Map.groupBy(DATA.exercises, (e) => e.move);
+  for (const [move, list] of shared) assert.ok(list.filter((e) => !shownInstead(e)).length <= 1, `${move}: two owners`);
+  const of = (slug) => DATA.exercises.find((e) => e.slug === slug).move;
+  assert.equal(of('power-clean'), 'clean@barbell');
+  assert.equal(of('squat-jerk'), 'jerk@barbell');
+  const html = files.get('exercises/en/barbell-wide-bench-press.html');
+  assert.match(html, /<figcaption>The figure shows the <a href="[^"]*\/barbell-bench-press">Barbell Bench Press<\/a>/);
+  assert.match(html, /alt="Barbell Bench Press: a 3D figure/);
+  assert.ok(!files.get('exercises/en/barbell-bench-press.html').includes('<figcaption>'));
+});
+
+// The viewer needs all of it: without the words its button has no name, without the movement nothing moves.
+test('every exercise page has a figure that can move, be stopped and be turned', () => {
+  for (const e of DATA.exercises)
+    for (const f of [`exercises/${e.slug}.html`, `exercises/en/${e.slug}.html`]) {
+      const stage = files.get(f).match(/<div class="stage" data-figure data-pause="[^"]+" data-play="[^"]+" data-hint="[^"]+"><img src="([^"]+)"[^>]* data-move="([^"]+)"/);
+      assert.ok(stage, f);
+      assert.ok(stage[1].endsWith(`exercises/${e.slug}.webp`), f);
+      assert.equal(stage[2], `${e.move}|${e.primary}|${e.secondary.join(',')}`, f);
+    }
+  assert.ok(fs.statSync(path.join(repo, 'go-img/exercises/3d/figure.js')).size < 200_000);
 });
 
 test('no move says bodyweight and then asks for a weight', () => {
@@ -75,10 +90,30 @@ test('no move says bodyweight and then asks for a weight', () => {
     assert.doesNotMatch(e.steps.en.join(' '), /\b(dumbbell|barbell|kettlebell)s?\b/i, e.slug);
 });
 
-test('every page credits the drawings and links both sources: CC BY-SA asks for it', () => {
-  for (const [f, html] of files)
-    for (const link of ['creativecommons.org/licenses/by-sa/4.0/', 'github.com/everkinetic/data', 'github.com/bryllim/workout-guide'])
-      assert.ok(html.includes(link), `${f}: ${link}`);
+// The site keeps these files a day: a page with an old version would run an old viewer on new data.
+test('every page that loads the figure asks for the version that is there', () => {
+  const dir = path.join(repo, 'go-img/exercises/3d'), hash = createHash('sha256');
+  for (const f of ['figure.js', 'body.json', ...fs.readdirSync(path.join(dir, 'm')).sort().map((m) => `m/${m}`)]) hash.update(fs.readFileSync(path.join(dir, f)));
+  const version = hash.digest('hex').slice(0, 8);
+  let pages = 0;
+  for (const folder of ['.', 'features', 'features/en', 'exercises', 'exercises/en'])
+    for (const f of fs.readdirSync(path.join(repo, folder)).filter((n) => n.endsWith('.html'))) {
+      for (const [, v] of fs.readFileSync(path.join(repo, folder, f), 'utf8').matchAll(/3d\/figure\.js(?:\?v=(\w*))?'/g)) {
+        assert.equal(v, version, `${folder}/${f}: build it again`);
+        pages++;
+      }
+    }
+  assert.ok(pages > 1000);
+});
+
+test('a group page shows a figure of its own, and search results can move', () => {
+  for (const [f, html] of files) {
+    if (!/<ul class="cards pics">/.test(html) || /data-how|<ol/.test(html)) continue;
+    assert.doesNotMatch(html, /<figcaption>/, f);
+  }
+  const hub = files.get('exercises/en/index.html');
+  assert.match(hub, /data-m="squat\|glutes\|hamstrings,calves"/);
+  assert.match(fs.readFileSync(path.join(repo, 'partials/find.js'), 'utf8'), /dataset\.move = e\.a\.dataset\.m/);
 });
 
 test('Arabic counts agree with their noun', () => {
@@ -112,7 +147,7 @@ test('search: the move people mean comes first, in both languages and however it
   const un = (s) => s.replaceAll('&quot;', '"').replaceAll('&amp;', '&');
   const first = (lang, q) => {
     const html = buildAll().get(lang === 'ar' ? 'exercises/index.html' : 'exercises/en/index.html');
-    const list = [...html.matchAll(/<a href="[^"]*\/([\w-]+)" data-a="[^"]*" data-k="([^"]*)"( data-s)?>([^<]*)<\/a>/g)].map(([, slug, more, known, name]) => Object.assign(ctx.libraryFind.entry(un(name), un(more), !!known), { slug }));
+    const list = [...html.matchAll(/<a href="[^"]*\/([\w-]+)" data-k="([^"]*)" data-m="[^"]*"( data-s)?>([^<]*)<\/a>/g)].map(([, slug, more, known, name]) => Object.assign(ctx.libraryFind.entry(un(name), un(more), !!known), { slug }));
     assert.equal(list.length, DATA.exercises.length);
     return (Array.isArray(q) ? q : [q]).map((x) => [...ctx.libraryFind.search(list, x)].map((e) => e.slug));
   };

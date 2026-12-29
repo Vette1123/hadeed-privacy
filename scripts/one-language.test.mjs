@@ -25,7 +25,7 @@ test('it is not fooled by entities, single quotes, one Arabic word in an English
   assert.equal(strays(page('ar', '<p>Pick the days you can train and حديد lays out the week for you.</p>')).length, 1);
   assert.equal(strays(page('ar', '<div aria-label="Language · اللغة"></div>')).length, 0);
   assert.equal(strays(page('en', '<div aria-label="Language · اللغة"></div>')).length, 1);
-  assert.deepEqual(strays(page('ar', '<a>(Everkinetic)</a><b>Google Play</b><span>TRX</span><p>حمّل Hadeed: Gym Workout Tracker</p>')), []);
+  assert.deepEqual(strays(page('ar', '<a>(Mohamed Gado)</a><b>Google Play</b><span>TRX</span><p>حمّل Hadeed: Gym Workout Tracker</p>')), []);
 });
 
 test('a page that holds both languages is read by block', () => {

@@ -21,5 +21,5 @@ The app already had the drawings, the steps and the mistakes in both languages, 
 ## Rules
 
 - A move whose drawing shows a different movement gets no page. One that shares a drawing with a close variant says which move the figure shows (`shownInstead`).
-- The drawings are CC BY-SA 4.0. Every page keeps its credit line; `exercises.test.mjs` holds it.
+- The drawings were CC BY-SA 4.0 and every page carried their credit. Both went the same day, when our own [3D figure](2026-12-29-figures-in-3d.md) replaced them.
 - A new exercise in the app reaches the site with `pnpm site:exercises` there, then `node scripts/build-exercises.mjs` here.
