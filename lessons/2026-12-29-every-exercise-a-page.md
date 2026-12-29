@@ -10,6 +10,10 @@ share a page, and their names are on it under "also called".
 - I first tested the search on a plain local server. Pages name the live address, so the index came from the live site,
   where it did not exist yet. Serve the folder with that address rewritten to the local one.
 - 2038 without a separator reads like a year. English counts go through `many()`.
+- A review of 40 pages found machine kickbacks with advice about the elbows and hangs with advice about rows: the app
+  guessed the mistakes from the muscle. Reading all 2,113 assignments at once took ten minutes and found 250 more.
+- 'آلة' (machine) lost its first two letters as if they were the article, and found 297 unrelated moves. Test a search
+  with the words of every filter, in both languages.
 
 ## Rules
 

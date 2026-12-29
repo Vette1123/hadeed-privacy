@@ -201,10 +201,13 @@ export function showcase(lang) {
       </section>`;
 }
 
+/** `tips` names the kind of movement, and after a dash which tips it gets when some of that kind's do not fit it. */
+const movement = (e) => e.tips.split('-')[0];
+
 /** Six other ways to the same muscle: known moves and the same kind of movement first, no tool twice in a row. */
 export function instead(e) {
   const score = (o) =>
-    (staple.has(o.id) ? 3 : 0) + (o.tips === e.tips && e.tips !== 'general' ? 3 : 0) + (o.equipment !== e.equipment ? 2 : 0) + (o.level === e.level ? 1 : 0);
+    (staple.has(o.id) ? 3 : 0) + (movement(o) === movement(e) && movement(e) !== 'general' ? 3 : 0) + (o.equipment !== e.equipment ? 2 : 0) + (o.level === e.level ? 1 : 0);
   // The slug pair breaks ties, so neighbours do not all send the reader to the same six.
   const tie = (o) => [...`${e.slug}${o.slug}`].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   const pool = ALL.filter((o) => o.primary === e.primary && o.id !== e.id).sort((a, b) => score(b) - score(a) || tie(a) - tie(b));
@@ -340,7 +343,7 @@ const findWords = (lang, e) => [...new Set([lang === 'ar' ? e.name.en : e.name.a
 /** What the search box reads (partials/find.js), one file for each language. Two thousand moves on the page itself made it 1.2 MB. */
 const findFile = (lang) => `go-img/exercises/find.${lang}.json`;
 const findIndex = Object.fromEntries(LANGS.map((lang) => [lang, JSON.stringify({
-  muscles: Object.fromEntries(Object.keys(MUSCLES).map((m) => [m, [groupLabel(lang, groupBySlug.get(m)), [DATA.muscles[m].en, DATA.muscles[m].ar, mid('en', m), mid('ar', m)].join(', ')]])),
+  muscles: Object.fromEntries(Object.keys(MUSCLES).map((m) => [m, [groupLabel(lang, groupBySlug.get(m)), [DATA.muscles[m].en, DATA.muscles[m].ar, mid('en', m), mid('ar', m), ...(m === 'back' ? ['lats', 'لاتس'] : [])].join(', ')]])),
   gear: Object.fromEntries(Object.entries(DATA.equipment).map(([g, words]) => [g, `${words.en}, ${words.ar}`])),
   moves: ranked(ALL, lang).map((e) => [e.slug, e.name[lang], findWords(lang, e), moveOf(e), e.equipment, ...(staple.has(e.id) ? [1] : [])]),
 })]));

@@ -209,19 +209,19 @@
     ]
    ]
   },
-  "triceps": {
+  "triceps-triceps0-triceps2-general1": {
    "ar": [
     [
      "المرفقان يفتحان للخارج",
      "أبقِ مرفقيك قريبين ومتجهين في الاتجاه نفسه."
     ],
     [
-     "تحريك الكتفين لا المرفقين فقط",
-     "الساعدان فقط يتحركان؛ العضدان ثابتان."
-    ],
-    [
      "التوقف قبل الفرد الكامل",
      "افرد ذراعيك تمامًا واعصر في النهاية."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
     ]
    ],
    "en": [
@@ -230,12 +230,12 @@
      "Keep your elbows close and pointing the same way."
     ],
     [
-     "Moving the shoulders, not just the elbows",
-     "Only the forearms move; the upper arms stay still."
-    ],
-    [
      "Stopping short of straight",
      "Straighten your arms fully and squeeze at the end."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
     ]
    ]
   },
@@ -299,11 +299,11 @@
     ]
    ]
   },
-  "general": {
+  "general-raise0-general1-general2": {
    "ar": [
     [
-     "الوزن الثقيل جدًا مبكرًا",
-     "اختر وزنًا تستطيع رفعه مرتين أو ثلاثًا إضافية بأداء سليم."
+     "تأرجح الجسم لرفع الوزن",
+     "استخدم وزنًا أخف وأبقِ جسمك ثابتًا."
     ],
     [
      "الاستعجال في التكرارات",
@@ -316,8 +316,8 @@
    ],
    "en": [
     [
-     "Going too heavy too soon",
-     "Pick a weight you could lift two or three more times with good form."
+     "Swinging the body to lift the weight",
+     "Use a lighter weight and keep your body still."
     ],
     [
      "Rushing the reps",
@@ -416,6 +416,36 @@
     [
      "Letting the bar fly up",
      "Let it rise slowly until your arms are straight."
+    ]
+   ]
+  },
+  "pulldown-row0-general1-general2": {
+   "ar": [
+    [
+     "السحب بالذراعين فقط",
+     "ابدأ بضم لوحي كتفيك معًا ثم اثنِ ذراعيك."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Pulling with the arms only",
+     "Start by squeezing your shoulder blades together, then bend the arms."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
     ]
    ]
   },
@@ -569,19 +599,49 @@
     ]
    ]
   },
-  "legMachine": {
+  "calf-calf0-calf1-general2": {
+   "ar": [
+    [
+     "الارتداد السريع في الأسفل",
+     "اثبت ثانية في وضع الإطالة في الأسفل."
+    ],
+    [
+     "الصعود نصف الطريق فقط",
+     "اصعد كاملًا على مشط قدميك."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Bouncing quickly at the bottom",
+     "Pause one second in the stretch at the bottom."
+    ],
+    [
+     "Only going halfway up",
+     "Rise all the way onto the balls of your feet."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "legMachine-legMachine0-legMachine2-general2": {
    "ar": [
     [
      "تأرجح الوزن بالزخم",
      "ارفع في ثانيتين وانزل في ثلاث."
     ],
     [
-     "الركبة ليست في محاذاة محور الجهاز",
-     "حرّك المقعد حتى تصبح ركبتك بجانب نقطة المحور."
-    ],
-    [
      "الوركان يرتفعان عن المقعد",
      "أمسك المقبضين وأبقِ وركيك للأسفل."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
     ]
    ],
    "en": [
@@ -590,12 +650,12 @@
      "Lift in two seconds and lower in three."
     ],
     [
-     "Knee not lined up with the machine's pivot",
-     "Move the seat until your knee sits next to the pivot dot."
-    ],
-    [
      "Hips lifting off the seat",
      "Hold the handles and keep your hips down."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
     ]
    ]
   },
@@ -626,6 +686,66 @@
     [
      "Dropping the weight on the way down",
      "Lower slowly, for about three seconds."
+    ]
+   ]
+  },
+  "curl-curl0-curl2-general2": {
+   "ar": [
+    [
+     "تأرجح الوزن بالظهر",
+     "قف ثابتًا واستخدم وزنًا ترفعه دون تأرجح."
+    ],
+    [
+     "إسقاط الوزن أثناء النزول",
+     "انزل ببطء، نحو ثلاث ثوانٍ."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Swinging the weight with the back",
+     "Stand still and use a weight you can lift without swinging."
+    ],
+    [
+     "Dropping the weight on the way down",
+     "Lower slowly, for about three seconds."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "triceps": {
+   "ar": [
+    [
+     "المرفقان يفتحان للخارج",
+     "أبقِ مرفقيك قريبين ومتجهين في الاتجاه نفسه."
+    ],
+    [
+     "تحريك الكتفين لا المرفقين فقط",
+     "الساعدان فقط يتحركان؛ العضدان ثابتان."
+    ],
+    [
+     "التوقف قبل الفرد الكامل",
+     "افرد ذراعيك تمامًا واعصر في النهاية."
+    ]
+   ],
+   "en": [
+    [
+     "Elbows flaring out",
+     "Keep your elbows close and pointing the same way."
+    ],
+    [
+     "Moving the shoulders, not just the elbows",
+     "Only the forearms move; the upper arms stay still."
+    ],
+    [
+     "Stopping short of straight",
+     "Straighten your arms fully and squeeze at the end."
     ]
    ]
   },
@@ -689,6 +809,148 @@
     ]
    ]
   },
+  "core-core2-general2": {
+   "ar": [
+    [
+     "السرعة بالاعتماد على الزخم",
+     "تكرارات بطيئة، وازفر وأنت ترفع جذعك."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Going fast with momentum",
+     "Slow reps, exhale as you curl up."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "core-core1-core2-general2": {
+   "ar": [
+    [
+     "أسفل الظهر يرتفع عن الأرض",
+     "اضغط أسفل ظهرك على الأرض وتحرك ببطء."
+    ],
+    [
+     "السرعة بالاعتماد على الزخم",
+     "تكرارات بطيئة، وازفر وأنت ترفع جذعك."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Lower back lifting off the floor",
+     "Press your lower back into the floor and move slowly."
+    ],
+    [
+     "Going fast with momentum",
+     "Slow reps, exhale as you curl up."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "raise-raise0-raise2-general2": {
+   "ar": [
+    [
+     "تأرجح الجسم لرفع الوزن",
+     "استخدم وزنًا أخف وأبقِ جسمك ثابتًا."
+    ],
+    [
+     "رفع الكتفين نحو الأذنين",
+     "ابدأ بمرفقيك وأبقِ الكتفين للأسفل."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Swinging the body to lift the weight",
+     "Use a lighter weight and keep your body still."
+    ],
+    [
+     "Shrugging the shoulders up",
+     "Lead with your elbows and keep the shoulders down."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "general": {
+   "ar": [
+    [
+     "الوزن الثقيل جدًا مبكرًا",
+     "اختر وزنًا تستطيع رفعه مرتين أو ثلاثًا إضافية بأداء سليم."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Going too heavy too soon",
+     "Pick a weight you could lift two or three more times with good form."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "general-bridge0-general1-general2": {
+   "ar": [
+    [
+     "تقويس أسفل الظهر في الأعلى",
+     "اخفض أضلاعك وارفع بالأرداف لا بالظهر."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Arching the lower back at the top",
+     "Tuck your ribs down and lift with your glutes, not your back."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
   "stretch": {
    "ar": [
     [
@@ -716,6 +978,230 @@
     [
      "Rushing through it",
      "Hold each side for 20 to 40 seconds."
+    ]
+   ]
+  },
+  "cardio-cardio0-cardio2-general2": {
+   "ar": [
+    [
+     "البدء بسرعة كبيرة",
+     "ابدأ بهدوء في الدقائق الأولى ثم ارفع الإيقاع."
+    ],
+    [
+     "الجهد الشديد بحيث لا تستطيع الكلام",
+     "بإيقاع الإحماء تستطيع أن تتكلم بجمل كاملة."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Starting too fast",
+     "Begin easy for the first few minutes, then build up."
+    ],
+    [
+     "Going too hard to talk",
+     "At a warm-up pace you can still speak in sentences."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "cardio-cardio0-general2": {
+   "ar": [
+    [
+     "البدء بسرعة كبيرة",
+     "ابدأ بهدوء في الدقائق الأولى ثم ارفع الإيقاع."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Starting too fast",
+     "Begin easy for the first few minutes, then build up."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "press-press1-press2-general2": {
+   "ar": [
+    [
+     "ارتداد الوزن عن الصدر",
+     "انزل بتحكم والمس الصدر برفق."
+    ],
+    [
+     "الكتفان يرتفعان نحو الأذنين",
+     "اضغط لوحي كتفيك للخلف وللأسفل قبل أن تبدأ."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Bouncing the weight off the chest",
+     "Lower under control and touch lightly."
+    ],
+    [
+     "Shoulders shrug up toward the ears",
+     "Squeeze your shoulder blades back and down before you start."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "general-hinge0-hinge1-general0": {
+   "ar": [
+    [
+     "استدارة أسفل الظهر",
+     "ادفع الورك للخلف وحافظ على ظهرك مستقيماً من الرأس حتى الورك."
+    ],
+    [
+     "الوزن يبتعد عن الساقين",
+     "أبقِ الوزن قريبًا وهو ينزلق على فخذيك."
+    ],
+    [
+     "الوزن الثقيل جدًا مبكرًا",
+     "اختر وزنًا تستطيع رفعه مرتين أو ثلاثًا إضافية بأداء سليم."
+    ]
+   ],
+   "en": [
+    [
+     "Rounding the lower back",
+     "Push your hips back and keep your back flat from head to hips."
+    ],
+    [
+     "Weight drifts away from the legs",
+     "Keep the weight close, sliding down your thighs."
+    ],
+    [
+     "Going too heavy too soon",
+     "Pick a weight you could lift two or three more times with good form."
+    ]
+   ]
+  },
+  "overhead-overhead0-overhead1-general2": {
+   "ar": [
+    [
+     "الميل للخلف لدفع الوزن",
+     "شدّ أردافك وبطنك ليبقى ظهرك مستقيمًا."
+    ],
+    [
+     "الدفع أمامك",
+     "ادفع للأعلى في خط مستقيم لينتهي فوق رأسك."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Leaning back to push the weight up",
+     "Squeeze your glutes and stomach so your back stays straight."
+    ],
+    [
+     "Pressing out in front of you",
+     "Press up in a straight line, finishing over your head."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "overhead-overhead0-general2-general1": {
+   "ar": [
+    [
+     "الميل للخلف لدفع الوزن",
+     "شدّ أردافك وبطنك ليبقى ظهرك مستقيمًا."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
+    ]
+   ],
+   "en": [
+    [
+     "Leaning back to push the weight up",
+     "Squeeze your glutes and stomach so your back stays straight."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
+    ]
+   ]
+  },
+  "pushup-overhead0-general1-general2": {
+   "ar": [
+    [
+     "الميل للخلف لدفع الوزن",
+     "شدّ أردافك وبطنك ليبقى ظهرك مستقيمًا."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Leaning back to push the weight up",
+     "Squeeze your glutes and stomach so your back stays straight."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "general-raise0-general2": {
+   "ar": [
+    [
+     "تأرجح الجسم لرفع الوزن",
+     "استخدم وزنًا أخف وأبقِ جسمك ثابتًا."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Swinging the body to lift the weight",
+     "Use a lighter weight and keep your body still."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
     ]
    ]
   },
@@ -749,6 +1235,36 @@
     ]
    ]
   },
+  "squat-squat0-squat2-general2": {
+   "ar": [
+    [
+     "الركبتان تنحنيان للداخل أثناء الصعود",
+     "ادفع ركبتيك للخارج فوق أصابع قدميك طوال الحركة."
+    ],
+    [
+     "الظهر يستدير في الأسفل",
+     "الصدر للأعلى، شدّ بطنك، ولا تنزل إلا بقدر ما يبقى ظهرك مستقيمًا."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Knees cave inward on the way up",
+     "Push your knees out over your toes the whole time."
+    ],
+    [
+     "Back rounds at the bottom",
+     "Chest up, brace your stomach, and only go as low as you stay straight."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
   "cardio": {
    "ar": [
     [
@@ -776,6 +1292,156 @@
     [
      "Going too hard to talk",
      "At a warm-up pace you can still speak in sentences."
+    ]
+   ]
+  },
+  "triceps-triceps0-press1-press2": {
+   "ar": [
+    [
+     "المرفقان يفتحان للخارج",
+     "أبقِ مرفقيك قريبين ومتجهين في الاتجاه نفسه."
+    ],
+    [
+     "ارتداد الوزن عن الصدر",
+     "انزل بتحكم والمس الصدر برفق."
+    ],
+    [
+     "الكتفان يرتفعان نحو الأذنين",
+     "اضغط لوحي كتفيك للخلف وللأسفل قبل أن تبدأ."
+    ]
+   ],
+   "en": [
+    [
+     "Elbows flaring out",
+     "Keep your elbows close and pointing the same way."
+    ],
+    [
+     "Bouncing the weight off the chest",
+     "Lower under control and touch lightly."
+    ],
+    [
+     "Shoulders shrug up toward the ears",
+     "Squeeze your shoulder blades back and down before you start."
+    ]
+   ]
+  },
+  "curl-curl2-general0-general2": {
+   "ar": [
+    [
+     "إسقاط الوزن أثناء النزول",
+     "انزل ببطء، نحو ثلاث ثوانٍ."
+    ],
+    [
+     "الوزن الثقيل جدًا مبكرًا",
+     "اختر وزنًا تستطيع رفعه مرتين أو ثلاثًا إضافية بأداء سليم."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Dropping the weight on the way down",
+     "Lower slowly, for about three seconds."
+    ],
+    [
+     "Going too heavy too soon",
+     "Pick a weight you could lift two or three more times with good form."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "legMachine": {
+   "ar": [
+    [
+     "تأرجح الوزن بالزخم",
+     "ارفع في ثانيتين وانزل في ثلاث."
+    ],
+    [
+     "الركبة ليست في محاذاة محور الجهاز",
+     "حرّك المقعد حتى تصبح ركبتك بجانب نقطة المحور."
+    ],
+    [
+     "الوركان يرتفعان عن المقعد",
+     "أمسك المقبضين وأبقِ وركيك للأسفل."
+    ]
+   ],
+   "en": [
+    [
+     "Swinging the weight with momentum",
+     "Lift in two seconds and lower in three."
+    ],
+    [
+     "Knee not lined up with the machine's pivot",
+     "Move the seat until your knee sits next to the pivot dot."
+    ],
+    [
+     "Hips lifting off the seat",
+     "Hold the handles and keep your hips down."
+    ]
+   ]
+  },
+  "pulldown-raise0-general1-general2": {
+   "ar": [
+    [
+     "تأرجح الجسم لرفع الوزن",
+     "استخدم وزنًا أخف وأبقِ جسمك ثابتًا."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Swinging the body to lift the weight",
+     "Use a lighter weight and keep your body still."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "pulldown-row0-pulldown2-general2": {
+   "ar": [
+    [
+     "السحب بالذراعين فقط",
+     "ابدأ بضم لوحي كتفيك معًا ثم اثنِ ذراعيك."
+    ],
+    [
+     "ترك البار يرتفع بسرعة",
+     "دعه يصعد ببطء حتى تستقيم ذراعاك."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Pulling with the arms only",
+     "Start by squeezing your shoulder blades together, then bend the arms."
+    ],
+    [
+     "Letting the bar fly up",
+     "Let it rise slowly until your arms are straight."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
     ]
    ]
   }
@@ -1183,7 +1849,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس للصدر",
@@ -1213,7 +1879,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "press",
+   "tips": "fly",
    "aka": [
     "Pullover (Dumbbell)"
    ],
@@ -1483,7 +2149,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [
     "Shrug (Dumbbell)"
    ],
@@ -1514,7 +2180,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [
     "Shrug (Barbell)"
    ],
@@ -1856,7 +2522,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [
     "Pull Up"
    ],
@@ -1890,7 +2556,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [
     "Chin Up"
    ],
@@ -2264,7 +2930,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "hinge",
    "aka": [
     "Cable Pull Through",
     "Pull Through"
@@ -2331,7 +2997,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [
     "Seated Calf Raise (Barbell)"
    ],
@@ -2366,7 +3032,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الأرجل بشريط المقاومة",
@@ -2400,7 +3066,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق عكسي بمساعدة الكابل",
@@ -2547,7 +3213,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [
     "Preacher Curl (Barbell)"
    ],
@@ -2582,7 +3248,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [
     "Concentration Curl (Dumbbell)"
    ],
@@ -2759,7 +3425,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [
     "Triceps Dip (Bodyweight)",
     "Tricep Dip"
@@ -2894,7 +3560,7 @@
    "secondary": [],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [
     "Hanging Leg Raise (Weighted)",
     "Weighted Hanging Leg Raise"
@@ -2928,7 +3594,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [
     "Russian Twist (Bodyweight)"
    ],
@@ -2968,7 +3634,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر بذراعين مثنيتين بالبار",
@@ -3069,7 +3735,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة متوازية بقبضة ضيقة بمساعدة",
@@ -3105,7 +3771,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة الرامي",
@@ -3141,7 +3807,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة معكوسة مرجّحة بقبضة ضيقة على قفص المتوازي",
@@ -3175,7 +3841,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر منحدر بذراعين مثنيتين بالبار",
@@ -3207,7 +3873,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "raise",
+   "tips": "raise-raise0-raise2-general2",
    "aka": [],
    "name": {
     "ar": "رفع حرف واي مائل بالدمبل",
@@ -3274,7 +3940,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [
     "Pull Up (Assisted)",
     "Assisted Pull Up (Machine)"
@@ -3313,7 +3979,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "الرافعة الخلفية",
@@ -3347,7 +4013,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "فرط التمديد المرجّح (على كرة التوازن)",
@@ -3379,7 +4045,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر منحدر بقبضة واسعة بالبار",
@@ -3479,7 +4145,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بقبضة معكوسة واقفًا بمساعدة",
@@ -3515,7 +4181,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [
     "Inverted Row",
     "Bodyweight Row",
@@ -3555,7 +4221,7 @@
    ],
    "equipment": "Weighted",
    "level": "Advanced",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ماسل أب مرجّح",
@@ -3659,7 +4325,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة واقفًا بمساعدة",
@@ -3694,7 +4360,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "squat",
+   "tips": "row",
    "aka": [],
    "name": {
     "ar": "تجديف في وضع السكوات بوزن الجسم",
@@ -3726,7 +4392,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة مرجّحة بيد واحدة",
@@ -3909,7 +4575,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [
     "Pull Up (Weighted)"
    ],
@@ -3945,7 +4611,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر بالبار",
@@ -4126,7 +4792,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر مع ضغط بالبار",
@@ -4477,7 +5143,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بقبضة محايدة",
@@ -4511,7 +5177,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "تعلق نشط",
@@ -4545,7 +5211,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة سلبية",
@@ -4579,7 +5245,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة الكوماندوز",
@@ -4613,7 +5279,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بجلسة إل",
@@ -4647,7 +5313,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بالمنشفة",
@@ -4715,7 +5381,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pushup",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ضغط لوحي الكتفين",
@@ -4783,7 +5449,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "سوبرمان",
@@ -4817,7 +5483,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ثبات سوبرمان",
@@ -4851,7 +5517,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ملاك الثلج العكسي",
@@ -5089,7 +5755,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "أرجحة الساقين",
@@ -5194,7 +5860,7 @@
    ],
    "equipment": "Machine",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [
     "Ski Machine"
    ],
@@ -5230,7 +5896,7 @@
    ],
    "equipment": "Machine",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "cardio-cardio0-general2",
    "aka": [],
    "name": {
     "ar": "مقعد السباحة",
@@ -5264,7 +5930,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر منحدر بالبار",
@@ -5364,7 +6030,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [
     "Chest Dip (Assisted)"
    ],
@@ -5501,7 +6167,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر دائري بالدمبل",
@@ -5532,7 +6198,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس للصدر (على قفص المتوازي والعقلة)",
@@ -5569,7 +6235,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس على بار مستقيم مرجّح",
@@ -5601,7 +6267,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "raise",
+   "tips": "raise-raise0-raise2-general2",
    "aka": [],
    "name": {
     "ar": "رفع أمامي وبول أوفر بالبار",
@@ -5735,7 +6401,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس للصدر على بار مستقيم",
@@ -5767,7 +6433,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "press",
+   "tips": "press-press1-press2-general2",
    "aka": [],
    "name": {
     "ar": "ضغط البنش المقصلة بالبار",
@@ -6003,7 +6669,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "jump",
+   "tips": "pushup",
    "aka": [],
    "name": {
     "ar": "ضغط أرضي مع التصفيق",
@@ -6553,7 +7219,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "قفز الفقمة",
@@ -6791,7 +7457,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش بذراع واحدة بالبار",
@@ -6899,7 +7565,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "خطوة على الركبتين مع أرجحة مرجّحة",
@@ -7026,7 +7692,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "overhead",
+   "tips": "overhead-overhead0-overhead1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط خلف الرقبة على جهاز سميث",
@@ -7237,7 +7903,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "overhead",
+   "tips": "overhead-overhead0-overhead1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط عسكري خلف الرأس جالسًا بالبار",
@@ -7512,7 +8178,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "overhead",
+   "tips": "overhead-overhead0-overhead1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط عسكري خلف الرأس واقفًا على جهاز سميث",
@@ -7623,7 +8289,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "raise",
    "aka": [
     "Upright Row (Barbell)",
     "Upright Row (Cable)"
@@ -7695,7 +8361,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "overhead",
+   "tips": "overhead-overhead0-general2-general1",
    "aka": [
     "Landmine Press (Barbell)"
    ],
@@ -7731,7 +8397,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pushup",
+   "tips": "pushup-overhead0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط أرضي مقلوب",
@@ -7765,7 +8431,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "pushup",
+   "tips": "pushup-overhead0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط أرضي مقلوب والقدمان مرتفعتان",
@@ -7799,7 +8465,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "pushup",
+   "tips": "pushup-overhead0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط الوقوف على اليدين",
@@ -7833,7 +8499,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "pushup",
+   "tips": "pushup-overhead0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط الوقوف على اليدين على الحائط",
@@ -7965,7 +8631,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رفع الكتف المائل بالبار",
@@ -7998,7 +8664,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رفع الكتف المائل بالدمبل",
@@ -8031,7 +8697,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رمية الجودو بالكابل",
@@ -8071,7 +8737,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الورك على جهاز سميث",
@@ -8165,7 +8831,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ثني جانبي بالدمبل",
@@ -8228,7 +8894,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رفع الكتف المائل على جهاز سميث",
@@ -8263,7 +8929,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ثني جانبي 45°",
@@ -8325,7 +8991,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "plank",
    "aka": [
     "Ab Wheel",
     "Ab Wheel Rollout"
@@ -8452,7 +9118,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "دحرجة بالبار من المقعد",
@@ -8485,7 +9151,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف روسي بالكابل (على كرة التوازن)",
@@ -8518,7 +9184,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين مثنيتين معلقًا بأحزمة الذراعين",
@@ -8578,7 +9244,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لف جالسًا بالبار",
@@ -8642,7 +9308,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين مستقيمتين معلقًا بأحزمة الذراعين",
@@ -8671,7 +9337,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [
     "Russian Twist (Weighted)"
    ],
@@ -8708,7 +9374,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لف جالسًا بالكابل",
@@ -8772,7 +9438,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لف جالسًا مرجّح (على كرة التوازن)",
@@ -8805,7 +9471,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين بالتناوب جالسًا بالبار",
@@ -8836,7 +9502,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ثني جانبي بالكابل",
@@ -8904,7 +9570,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ثني جانبي مرجّح (على كرة التوازن)",
@@ -8935,7 +9601,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "دحرجة البطن واقفًا بالبار",
@@ -8966,7 +9632,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الركبتين على كرسي القبطان",
@@ -9036,7 +9702,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "plank",
    "aka": [
     "Mountain Climbers"
    ],
@@ -9071,7 +9737,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "الحشرة الميتة",
@@ -9105,7 +9771,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "الكلب الطائر",
@@ -9139,7 +9805,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "ضغط بالوف",
@@ -9174,7 +9840,7 @@
    ],
    "equipment": "Cable",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "ضغط بالوف على ركبة واحدة",
@@ -9209,7 +9875,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "ثبات بالوف بالكابل",
@@ -9242,7 +9908,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "ثبات الجسم المجوف",
@@ -9275,7 +9941,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "تأرجح الجسم المجوف",
@@ -9341,7 +10007,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفرفة الساقين",
@@ -9374,7 +10040,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [
     "Leg Raise (Bodyweight)"
    ],
@@ -9511,7 +10177,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "زحف الدب",
@@ -9579,7 +10245,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ثبات جلسة إل",
@@ -9650,7 +10316,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "علم التنين",
@@ -9684,7 +10350,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "نصف بيربي",
@@ -9718,7 +10384,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "squat",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "سكوات ثرست",
@@ -9753,7 +10419,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "ضغط بالوف بشريط المقاومة",
@@ -9788,7 +10454,7 @@
    ],
    "equipment": "Band",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "تقطيع الخشب بشريط المقاومة",
@@ -9822,7 +10488,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "الحشرة الميتة بشريط المقاومة",
@@ -10176,7 +10842,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [
     "Clean and Press (Barbell)"
    ],
@@ -10574,7 +11240,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "squat",
+   "tips": "squat-squat0-squat2-general2",
    "aka": [],
    "name": {
     "ar": "سكوات على الركبتين بالبار",
@@ -10787,7 +11453,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سحب السناتش",
@@ -11808,7 +12474,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [
     "Cycling (Indoor)",
     "Indoor Cycling"
@@ -11845,7 +12511,7 @@
    ],
    "equipment": "Machine",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "دراجة الهواء",
@@ -11989,7 +12655,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز للبايسبس على الساق",
@@ -12086,7 +12752,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "هامر كيرل بريتشر بالدمبل بالتناوب",
@@ -12119,7 +12785,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز بالكابل",
@@ -12153,7 +12819,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة ضيقة للبايسبس",
@@ -12213,7 +12879,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [
     "Preacher Curl (Dumbbell)"
    ],
@@ -12290,7 +12956,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة للبايسبس",
@@ -12319,7 +12985,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر مستلقيًا بالبار",
@@ -12422,7 +13088,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بايسبس مستلقيًا على الجنب بوزن الجسم",
@@ -12451,7 +13117,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [
     "Spider Curl",
     "Spider Curl (Barbell)"
@@ -12493,7 +13159,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "curl",
    "aka": [],
    "name": {
     "ar": "كيرل بايسبس بالدمبل بالتبادل والساق مرفوعة على كرة التمرين",
@@ -12633,7 +13299,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بايسبس مستلقيًا بالكابل",
@@ -12670,7 +13336,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر عكسي بالبار",
@@ -12740,7 +13406,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل مستلقيًا بقبضة ضيقة بالكابل",
@@ -12777,7 +13443,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز بقبضة ضيقة جالسًا بالبار",
@@ -12808,7 +13474,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "curl",
    "aka": [],
    "name": {
     "ar": "كيرل بايسبس بالدمبل على كرة التمرين والساق مرفوعة",
@@ -12912,7 +13578,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [
     "Close Grip Bench Press (Barbell)",
     "Close Grip Bench Press"
@@ -12946,7 +13612,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط بقبضة ضيقة بالدمبل",
@@ -13012,7 +13678,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس للترايسبس بمساعدة (على الركبتين)",
@@ -13041,7 +13707,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [
     "Bench Dip"
    ],
@@ -13072,7 +13738,7 @@
    "secondary": [],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس مرجّحة على المقعد",
@@ -13192,7 +13858,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس على المقعد والقدمان على الأرض",
@@ -13221,7 +13887,7 @@
    "secondary": [],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس بثلاثة مقاعد مرجّح",
@@ -13253,7 +13919,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط البنش المائل بقبضة ضيقة بالبار",
@@ -13354,7 +14020,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط البنش بقبضة ضيقة على جهاز سميث",
@@ -13383,7 +14049,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "رفع الجسم",
@@ -13412,7 +14078,7 @@
    "secondary": [],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس الترايسبس المرجّح",
@@ -13541,7 +14207,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط البنش المنحدر بقبضة ضيقة على جهاز سميث",
@@ -13605,7 +14271,7 @@
    "secondary": [],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس الترايسبس المرجّح على المتوازي العالي",
@@ -13945,7 +14611,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [
     "Chair Tricep Dip"
    ],
@@ -13981,7 +14647,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "مشية السرطان",
@@ -14151,7 +14817,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "لمس أصابع القدم دائريًا والذراعان متباعدتان",
@@ -14261,7 +14927,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين بالدمبل",
@@ -14296,7 +14962,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الورك واقفًا بالكابل",
@@ -14368,7 +15034,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "لمس أصابع القدم الأساسي",
@@ -14511,7 +15177,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الورك على المقعد",
@@ -14690,7 +15356,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف مستلقيًا والركبتان مثنيتان",
@@ -14759,7 +15425,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش بذراع واحدة بالدمبل",
@@ -15233,7 +15899,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "general-bridge0-general1-general2",
    "aka": [
     "Glute Kickback (Machine)"
    ],
@@ -15302,7 +15968,7 @@
    ],
    "equipment": "Machine",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [
     "Reverse Hyper"
    ],
@@ -15508,7 +16174,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ضخ الضفدع",
@@ -15542,7 +16208,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [
     "Glute Kickback",
     "Glute Kickback (Bodyweight)"
@@ -15678,7 +16344,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساق مستلقيًا على الجنب",
@@ -15779,7 +16445,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ضخ الضفدع بشريط المقاومة",
@@ -15914,7 +16580,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ركلة الحمار بشريط المقاومة",
@@ -15981,7 +16647,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ركلة خلفية بشريط المقاومة",
@@ -16091,7 +16757,7 @@
     "ar": [
      "اركع على ركبة واحدة والقدم الأخرى مسطّحة أمامك.",
      "اسحب وركيك للداخل حتى يستوي أسفل ظهرك.",
-     "ادفع وركيك للأمام حتى تشعر بتمدد مقدمة الفخذ الخلفي.",
+     "ادفع وركيك للأمام حتى تشعر بتمدد مقدمة فخذ الرجل الخلفية.",
      "أبقِ صدرك مرفوعاً وكتفيك مرتخيين.",
      "اثبت، ثم بدّل الجانبين."
     ],
@@ -16218,7 +16884,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [
     "Seated Calf Raise (Dumbbell)"
    ],
@@ -16445,7 +17111,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "رفع ربلة الساق جالسًا على رجل واحدة بالدمبل - قبضة هامر",
@@ -16553,7 +17219,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "رفع ربلة الساق جالسًا على رجل واحدة بالدمبل - الكف لأعلى",
@@ -16686,7 +17352,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "رفع ربلة الساق جالسًا على رجل واحدة على جهاز سميث",
@@ -16885,7 +17551,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم والكفان لأسفل على المقعد بالبار",
@@ -16914,7 +17580,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل الأصابع بالدمبل",
@@ -16943,7 +17609,7 @@
    "secondary": [],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم عكسي بالكابل",
@@ -16976,7 +17642,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم جالسًا على جهاز سميث",
@@ -17072,7 +17738,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم والكفان لأعلى على المقعد بالبار",
@@ -17134,7 +17800,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم خلف الظهر واقفًا بالكابل",
@@ -17168,7 +17834,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم خلف الظهر واقفًا على جهاز سميث",
@@ -17269,7 +17935,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بالكابل",
@@ -17304,7 +17970,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [
     "Reverse Wrist Curl (Barbell)"
    ],
@@ -17368,7 +18034,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم خلف الظهر واقفًا بالبار",
@@ -17430,7 +18096,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [
     "Wrist Curl (Barbell)"
    ],
@@ -17461,7 +18127,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين المنحدر بالدمبل",
@@ -17492,7 +18158,7 @@
    "secondary": [],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [
     "Shrug (Cable)"
    ],
@@ -17523,7 +18189,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [
     "Shrug (Machine)"
    ],
@@ -17554,7 +18220,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ديبس لوح الكتف",
@@ -17583,7 +18249,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين المائل بالدمبل",
@@ -17612,7 +18278,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين خلف الظهر على جهاز سميث",
@@ -17645,7 +18311,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "عقلة لوح الكتف",
@@ -17674,7 +18340,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين على جهاز سميث",
@@ -17744,7 +18410,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة مستلقيًا بالدمبل",
@@ -17774,7 +18440,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق عكسي بمساعدة ذاتية",
@@ -17807,7 +18473,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [
     "Power Clean (Barbell)"
    ],
@@ -17879,7 +18545,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق واحدة واقفًا",
@@ -18088,7 +18754,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة على كرة التوازن",
@@ -18156,7 +18822,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "الانحناء للأمام جالسًا",
@@ -18500,7 +19166,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سحب عالٍ بالكيتل بيل",
@@ -18531,7 +19197,7 @@
    "secondary": [],
    "equipment": "Kettlebell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين بالكيتل بيل",
@@ -18565,7 +19231,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general2",
    "aka": [
     "Farmer's Carry",
     "Farmers Walk",
@@ -18633,7 +19299,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف روسي بالكيتل بيل",
@@ -18664,7 +19330,7 @@
    "secondary": [],
    "equipment": "Kettlebell",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ثني جانبي بالكيتل بيل",
@@ -18698,7 +19364,7 @@
    ],
    "equipment": "Rings",
    "level": "Advanced",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس على الحلقات",
@@ -18835,7 +19501,7 @@
    ],
    "equipment": "Rings",
    "level": "Advanced",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة على الحلقات",
@@ -18869,7 +19535,7 @@
    ],
    "equipment": "Rings",
    "level": "Advanced",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة معكوسة على الحلقات",
@@ -19005,7 +19671,7 @@
    ],
    "equipment": "Rings",
    "level": "Intermediate",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة على الحلقات",
@@ -19039,7 +19705,7 @@
    ],
    "equipment": "Rings",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "دحرجة البطن على الحلقات",
@@ -19073,7 +19739,7 @@
    ],
    "equipment": "Rings",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "جلسة إل على الحلقات",
@@ -19142,7 +19808,7 @@
    ],
    "equipment": "Rings",
    "level": "Advanced",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ماسل أب على الحلقات",
@@ -19283,7 +19949,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [
     "Running",
     "Run",
@@ -19323,7 +19989,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [
     "Cycling",
     "Biking",
@@ -19360,7 +20026,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [
     "Walking",
     "Outdoor Walk"
@@ -19394,7 +20060,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [
     "Hike"
    ],
@@ -19429,7 +20095,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "cardio-cardio0-general2",
    "aka": [
     "Swim",
     "Pool Swim"
@@ -19536,7 +20202,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [
     "Hanging Straight Leg Raise",
     "Leg Raise (Hanging)"
@@ -19573,7 +20239,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [
     "Knee Raise (Hanging)",
     "Hanging Knee Tuck"
@@ -19683,7 +20349,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general-raise0-general2",
    "aka": [
     "Suitcase Walk",
     "Single Arm Farmer Carry"
@@ -19720,7 +20386,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [
     "Nordic Curl",
     "Nordic Ham Curl"
@@ -19907,7 +20573,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [
     "Rack Pull (Barbell)",
     "Block Pull"
@@ -20095,7 +20761,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-raise0-general1-general2",
    "aka": [
     "Straight Arm Pulldown",
     "Straight-Arm Pulldown (Cable)",
@@ -21104,7 +21770,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الركبتين معلقًا بمساعدة",
@@ -21136,7 +21802,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الركبتين معلقًا بمساعدة مع الدفع لأسفل",
@@ -21236,7 +21902,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين مستلقيًا بمساعدة مع الدفع الجانبي",
@@ -21273,7 +21939,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين مستلقيًا بمساعدة مع الدفع لأسفل",
@@ -21311,7 +21977,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف روسي بحركة مساعدة",
@@ -21576,7 +22242,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس للصدر بقبضة واسعة بمساعدة (على الركبتين)",
@@ -21608,7 +22274,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "قفز بفتح الساقين",
@@ -21644,7 +22310,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "خطوة للأمام والخلف",
@@ -21678,7 +22344,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على كرة التمرين",
@@ -21847,7 +22513,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بمساعدة شريط المقاومة",
@@ -21880,7 +22546,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "دحرجة العجلة بمساعدة شريط المقاومة",
@@ -21944,7 +22610,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الورك منحنيًا بشريط المقاومة",
@@ -22079,7 +22745,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز بشريط المقاومة",
@@ -22254,7 +22920,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "رفع الورك بشريط المقاومة",
@@ -22288,7 +22954,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "ضغط بالوف أفقي بشريط المقاومة",
@@ -22391,7 +23057,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "كرانش مع اللف على الركبتين بشريط المقاومة",
@@ -22458,7 +23124,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساق مستقيمة مستلقيًا بشريط المقاومة",
@@ -22490,7 +23156,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بايسبس فوق الرأس بذراع واحدة بشريط المقاومة",
@@ -22674,7 +23340,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "سحب بين الساقين بشريط المقاومة",
@@ -22775,7 +23441,7 @@
    "secondary": [],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم عكسي بشريط المقاومة",
@@ -22840,7 +23506,7 @@
    "secondary": [],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لف جالسًا بشريط المقاومة",
@@ -22907,7 +23573,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين بشريط المقاومة",
@@ -23103,7 +23769,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "squat",
+   "tips": "row",
    "aka": [],
    "name": {
     "ar": "سكوات مع تجديف بشريط المقاومة",
@@ -23206,7 +23872,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "كرانش مع اللف واقفًا بشريط المقاومة",
@@ -23490,7 +24156,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "ضغط بالوف عمودي بشريط المقاومة",
@@ -23528,7 +24194,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بشريط المقاومة",
@@ -23560,7 +24226,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "raise",
+   "tips": "raise-raise0-raise2-general2",
    "aka": [],
    "name": {
     "ar": "رفع حرف واي بشريط المقاومة",
@@ -23803,7 +24469,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط مستلقيًا بقبضة ضيقة بالبار",
@@ -24002,7 +24668,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط على الأرض بذراع واحدة بالبار",
@@ -24073,7 +24739,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط من المسامير بالبار",
@@ -24111,7 +24777,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "سحب من الرف بالبار",
@@ -24180,7 +24846,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط البنش العكسي بقبضة ضيقة بالبار",
@@ -24647,7 +25313,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز واقفًا بالبار",
@@ -24684,7 +25350,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "raise",
+   "tips": "raise-raise0-raise2-general2",
    "aka": [],
    "name": {
     "ar": "رفع أمامي فوق الرأس واقفًا بالبار",
@@ -24781,7 +25447,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لف واقفًا بالبار",
@@ -24991,7 +25657,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي بالبار",
@@ -25057,7 +25723,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي بقبضة واسعة بالبار",
@@ -25193,7 +25859,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "squat",
+   "tips": "row",
    "aka": [],
    "name": {
     "ar": "تجديف في وضع السكوات بوزن الجسم (بالمنشفة)",
@@ -25362,7 +26028,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "bridge",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "جسر متسلق الجبال (عبر الجسم)",
@@ -25398,7 +26064,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع المؤخرة لأعلى",
@@ -25582,7 +26248,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع لأسفل مائل بالكابل",
@@ -25830,7 +26496,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "تمديد بول أوفر مستلقيًا بالكابل (بالحبل)",
@@ -26177,7 +26843,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "رفرفة جانبية منحنيًا بذراع واحدة بالكابل",
@@ -26246,7 +26912,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر بذراع واحدة بالكابل",
@@ -26365,7 +27031,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر عكسي بذراع واحدة بالكابل",
@@ -26486,7 +27152,7 @@
    ],
    "equipment": "Cable",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل فوق الرأس بالكابل",
@@ -26524,7 +27190,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل فوق الرأس على كرة التمرين بالكابل",
@@ -26593,7 +27259,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر بالكابل",
@@ -26692,7 +27358,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بايسبس بالسحب العلوي على الكابل",
@@ -26834,7 +27500,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-pulldown2-general2",
    "aka": [],
    "name": {
     "ar": "سحب علوي خلفي بالكابل",
@@ -26972,7 +27638,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر عكسي بالكابل",
@@ -27077,7 +27743,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "fly",
+   "tips": "row",
    "aka": [],
    "name": {
     "ar": "تجديف جالسًا متقاطع بالحبل على الكابل",
@@ -27182,7 +27848,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "هامر كيرل بريتشر بالحبل على الكابل",
@@ -27322,7 +27988,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "هامر كيرل بريتشر بذراع واحدة بالحبل على الكابل",
@@ -27534,7 +28200,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز جالسًا بذراع واحدة بالكابل",
@@ -27570,7 +28236,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل فوق الرأس جالسًا بالكابل",
@@ -27740,7 +28406,7 @@
    "secondary": [],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "كرانش بثني جانبي بالكابل (كرة BOSU)",
@@ -27809,7 +28475,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "squat",
+   "tips": "row",
    "aka": [],
    "name": {
     "ar": "سكوات مع تجديف بالكابل (بالحبل)",
@@ -27846,7 +28512,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "squat",
+   "tips": "curl",
    "aka": [],
    "name": {
     "ar": "كيرل في وضع السكوات بالكابل",
@@ -28028,7 +28694,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "الرفع واقفًا بالكابل",
@@ -28379,7 +29045,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "سحب بذراعين مستقيمتين بالكابل (بالحبل)",
@@ -28622,7 +29288,7 @@
    "secondary": [],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لف بالكابل",
@@ -28659,7 +29325,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لف بالكابل (لأعلى ولأسفل)",
@@ -28695,7 +29361,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "سحب مع اللف بالكابل",
@@ -28909,7 +29575,7 @@
    ],
    "equipment": "Cable",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي بالكابل",
@@ -28943,7 +29609,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-pulldown2-general2",
    "aka": [],
    "name": {
     "ar": "سحب خلف الرقبة بقبضة واسعة بالكابل",
@@ -29115,7 +29781,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين مستقيمتين على كرسي القبطان",
@@ -29250,7 +29916,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بقبضة معكوسة (قبضة متوازية ضيقة)",
@@ -29314,7 +29980,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة ذقن بقبضة ضيقة",
@@ -29411,7 +30077,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف السرطان مع لمس أصابع القدم",
@@ -30055,7 +30721,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "بيربي بالدمبل",
@@ -30270,7 +30936,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل عالٍ بالدمبل",
@@ -30369,7 +31035,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "تفتيح وضغط مائل بالدمبل",
@@ -31022,7 +31688,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "الصليب الحديدي بالدمبل",
@@ -31414,7 +32080,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "رفع للدالية الخلفية مستلقيًا بذراع واحدة بالدمبل",
@@ -31581,7 +32247,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر مستلقيًا على كرة التمرين بالدمبل",
@@ -31675,7 +32341,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بايسبس مستلقيًا على الظهر بالدمبل",
@@ -31710,7 +32376,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل مستلقيًا على الظهر بالدمبل",
@@ -31774,7 +32440,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل واسع مستلقيًا بالدمبل",
@@ -31950,7 +32616,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز بذراع واحدة بالدمبل (على كرة التوازن)",
@@ -32088,7 +32754,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "هامر كيرل بريتشر بذراع واحدة بالدمبل",
@@ -32338,7 +33004,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل منبطحًا بذراع واحدة بالدمبل",
@@ -32371,7 +33037,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "هامر كيرل منبطحًا بذراع واحدة بالدمبل",
@@ -32403,7 +33069,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر بذراع واحدة على كرة التمرين بالدمبل",
@@ -32434,7 +33100,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم عكسي بذراع واحدة بالدمبل",
@@ -32541,7 +33207,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر عكسي بذراع واحدة بالدمبل",
@@ -32574,7 +33240,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "سبايدر كيرل عكسي بذراع واحدة بالدمبل",
@@ -32675,7 +33341,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم محايد جالسًا بذراع واحدة بالدمبل",
@@ -32846,7 +33512,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي بذراع واحدة بالدمبل",
@@ -32879,7 +33545,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بذراع واحدة بالدمبل",
@@ -32912,7 +33578,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل زوتمان بريتشر بذراع واحدة بالدمبل",
@@ -32983,7 +33649,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم محايد على المقعد بالدمبل",
@@ -33014,7 +33680,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم محايد بذراع واحدة على المقعد بالدمبل",
@@ -33045,7 +33711,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم عكسي بذراع واحدة على المقعد بالدمبل",
@@ -33079,7 +33745,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بذراع واحدة على المقعد بالدمبل",
@@ -33112,7 +33778,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم عكسي على المقعد بالدمبل",
@@ -33143,7 +33809,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم على المقعد بالدمبل",
@@ -33210,7 +33876,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "هامر كيرل بريتشر بالدمبل",
@@ -33241,7 +33907,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر بالدمبل",
@@ -33276,7 +33942,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر على كرة التمرين بالدمبل",
@@ -33374,7 +34040,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل مائل منبطحًا بالدمبل",
@@ -33411,7 +34077,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "هامر كيرل مائل منبطحًا بالدمبل",
@@ -33451,7 +34117,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر مع تمديد الورك على كرة التمرين بالدمبل",
@@ -33489,7 +34155,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر على كرة التمرين بالدمبل",
@@ -33553,7 +34219,7 @@
    "aka": [],
    "name": {
     "ar": "تجديف للدالية الخلفية والكتف بالدمبل",
-    "en": "Dumbbell Rear Delt Row_shoulder"
+    "en": "Dumbbell Rear Delt Row (Shoulder)"
    },
    "steps": {
     "ar": [
@@ -33755,7 +34421,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر عكسي بالدمبل",
@@ -33790,7 +34456,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "سبايدر كيرل عكسي بالدمبل",
@@ -33821,7 +34487,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم عكسي بالدمبل",
@@ -34462,7 +35128,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم محايد جالسًا بالدمبل",
@@ -34494,7 +35160,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "curl",
    "aka": [],
    "name": {
     "ar": "كيرل بايسبس جالسًا بذراع واحدة على كرة التمرين والساق مرفوعة بالدمبل",
@@ -34601,7 +35267,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "رفع ربلة الساق جالسًا على رجل واحدة بالدمبل",
@@ -34637,7 +35303,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم جالسًا والكفان لأعلى بالدمبل",
@@ -34668,7 +35334,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر جالسًا بالدمبل",
@@ -34701,7 +35367,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز جالسًا بقبضة معكوسة بالدمبل",
@@ -34937,7 +35603,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "حمل فوق الرأس بذراع واحدة بالدمبل",
@@ -35363,7 +36029,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز واقفًا بالدمبل",
@@ -35402,7 +36068,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "raise",
+   "tips": "raise-raise0-raise2-general2",
    "aka": [],
    "name": {
     "ar": "رفع أمامي فوق الرأس واقفًا بالدمبل",
@@ -35462,7 +36128,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز واقفًا بذراع واحدة بالدمبل",
@@ -35662,7 +36328,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر واقفًا بالدمبل",
@@ -35728,7 +36394,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل زوتمان بريتشر واقفًا بالدمبل",
@@ -35901,7 +36567,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "سحب بين الساقين بوقفة سومو بالدمبل",
@@ -36041,7 +36707,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي بالدمبل",
@@ -36200,7 +36866,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل زوتمان بريتشر بالدمبل",
@@ -36299,7 +36965,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس المرفقين",
@@ -36401,7 +37067,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "المصعد",
@@ -36433,7 +37099,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رفع الذراعين بالتبادل على كرة التمرين",
@@ -36469,7 +37135,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على كرة التمرين مع مد الذراعين",
@@ -36501,7 +37167,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على كرة التمرين واليدان خلف الرأس",
@@ -36535,7 +37201,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على كرة التمرين مع الدوران",
@@ -36571,7 +37237,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس على كرة التمرين",
@@ -36637,7 +37303,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "عناق كرة التمرين",
@@ -36884,7 +37550,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة بركلة قطرية على رجل واحدة على كرة التمرين",
@@ -36923,7 +37589,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "pushup",
+   "tips": "pushup-overhead0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط أرضي مقلوب على كرة التمرين",
@@ -36957,7 +37623,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين منبطحًا على كرة التمرين",
@@ -37120,7 +37786,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر مستلقيًا بذراعين مثنيتين ببار EZ",
@@ -37218,7 +37884,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل تركيز جالسًا بقبضة ضيقة ببار EZ",
@@ -37312,7 +37978,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر بقبضة ضيقة ببار EZ",
@@ -37542,7 +38208,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر بقبضة معكوسة ببار EZ",
@@ -37643,7 +38309,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "سبايدر كيرل ببار EZ",
@@ -37710,7 +38376,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط البنش بقبضة ضيقة ببار EZ",
@@ -37774,7 +38440,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل الأصابع",
@@ -37806,7 +38472,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "تمرين العَلَم",
@@ -38073,7 +38739,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "بلانش الضفدع",
@@ -38106,7 +38772,7 @@
    ],
    "equipment": "Machine",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "الرافعة الأمامية",
@@ -38142,7 +38808,7 @@
    ],
    "equipment": "Machine",
    "level": "Advanced",
-   "tips": "row",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "تكرارات الرافعة الأمامية",
@@ -38214,7 +38880,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "مالطي كامل",
@@ -38249,7 +38915,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "بلانش كامل",
@@ -38320,7 +38986,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة جيروندا إلى القص",
@@ -38423,7 +39089,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "عقلة الغوريلا",
@@ -38560,7 +39226,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "نصف ثني الركبتين",
@@ -38585,14 +39251,15 @@
    "id": "2139",
    "slug": "hands-bike",
    "move": "arm-bike",
-   "primary": "chest",
+   "primary": "shoulders",
    "secondary": [
     "triceps",
-    "shoulders"
+    "biceps",
+    "back"
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "دراجة اليدين",
@@ -38627,7 +39294,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "لمس أصابع القدم دائريًا واليدان متشابكتان",
@@ -38660,7 +39327,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "لمس أصابع القدم دائريًا واليدان متشابكتان بالعكس",
@@ -38732,7 +39399,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين والورك معلقًا",
@@ -38761,7 +39428,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الركبتين المائل معلقًا",
@@ -38795,7 +39462,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "وضعية الرمح معلقًا",
@@ -38826,7 +39493,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الورك بساقين مستقيمتين معلقًا",
@@ -38855,7 +39522,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين مستقيمتين معلقًا",
@@ -38887,7 +39554,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الورك مع اللف بساقين مستقيمتين معلقًا",
@@ -38924,7 +39591,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الركبة عاليًا على الحائط",
@@ -38960,7 +39627,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الورك (الركبة مثنية)",
@@ -38992,7 +39659,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "ضم الركبتين إلى الصدر",
@@ -39024,7 +39691,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [
     "Hyperextension (On Bench)"
    ],
@@ -39058,7 +39725,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "الديبس المستحيل",
@@ -39121,7 +39788,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الورك على سطح مائل (الساق مستقيمة)",
@@ -39154,7 +39821,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "pushup",
    "aka": [],
    "name": {
     "ar": "قفز عميق مع ضغط أرضي مائل",
@@ -39252,7 +39919,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pushup",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ضغط لوح الكتف المائل",
@@ -39363,7 +40030,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق عكسي (بإسناد المقعد)",
@@ -39609,7 +40276,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "عصر الصدر الثابت",
@@ -39636,15 +40303,13 @@
    "id": "0500",
    "slug": "isometric-wipers",
    "move": "windshield-wipers",
-   "primary": "chest",
+   "primary": "obliques",
    "secondary": [
-    "shoulders",
-    "triceps",
     "abdomen"
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "المسّاحات الثابتة",
@@ -39685,7 +40350,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "بيربي جاك",
@@ -39812,7 +40477,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "طاحونة متقدمة بالكيتل بيل",
@@ -39857,7 +40522,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين من التعلق بالتبادل بالكيتل بيل",
@@ -40062,7 +40727,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ضغط الانحناء بالكيتل بيل",
@@ -40105,7 +40770,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين مقلوب من وضع التعلق بالكيتل بيل",
@@ -40148,7 +40813,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين من التعلق بالتبادل بكرتين من الكيتل بيل",
@@ -40261,7 +40926,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش مزدوج بالكيتل بيل",
@@ -40295,7 +40960,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "طاحونة مزدوجة بالكيتل بيل",
@@ -40367,7 +41032,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "شكل 8 بالكيتل بيل",
@@ -40405,7 +41070,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين من التعلق بالكيتل بيل",
@@ -40481,7 +41146,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين وجيرك بذراع واحدة بالكيتل بيل",
@@ -40694,7 +41359,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش بذراع واحدة بالكيتل بيل",
@@ -40800,7 +41465,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Advanced",
-   "tips": "jump",
+   "tips": "pushup",
    "aka": [],
    "name": {
     "ar": "ضغط أرضي بليومتري بالكيتل بيل",
@@ -40929,7 +41594,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سحب عالٍ بوقفة سومو بالكيتل بيل",
@@ -41001,7 +41666,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "squat",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "النهوض التركي بالكيتل بيل (بأسلوب السكوات)",
@@ -41045,7 +41710,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين بذراعين بالكيتل بيل",
@@ -41140,7 +41805,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "طاحونة الكيتل بيل",
@@ -41210,7 +41875,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ماسل أب بالأرجحة",
@@ -41416,7 +42081,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "الديبس الكوري",
@@ -41446,7 +42111,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بوضعية إل",
@@ -41479,7 +42144,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "جلسة إل على الأرض",
@@ -41515,7 +42180,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لاندماين 180",
@@ -41580,7 +42245,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "بلانش مائل",
@@ -41647,7 +42312,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "سحب الساقين على مقعد مستوٍ",
@@ -41790,7 +42455,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بقبضة معكوسة بمساعدة آلة الرافعة",
@@ -41826,7 +42491,7 @@
    ],
    "equipment": "Machine",
    "level": "Advanced",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على آلة الرافعة",
@@ -41960,7 +42625,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط ربلة الساق على آلة الرافعة",
@@ -42171,7 +42836,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين دون قبضة على آلة الرافعة",
@@ -42234,7 +42899,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر بقبضة هامر على آلة الرافعة",
@@ -42411,7 +43076,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لف على الركبتين على آلة الرافعة",
@@ -42691,7 +43356,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس الترايسبس بقبضة علوية على آلة الرافعة",
@@ -42724,7 +43389,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر على آلة الرافعة",
@@ -42761,7 +43426,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "بول أوفر على آلة الرافعة",
@@ -42830,7 +43495,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر بقبضة معكوسة على آلة الرافعة",
@@ -42902,7 +43567,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "فرط التمديد العكسي على آلة الرافعة",
@@ -43002,7 +43667,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط ربلة الساق جالسًا على آلة الرافعة",
@@ -43033,7 +43698,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "رفع ربلة الساق جالسًا على آلة الرافعة",
@@ -43135,7 +43800,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس جالسًا على آلة الرافعة",
@@ -43465,7 +44130,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "bridge",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "جسر لندن",
@@ -43535,7 +44200,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل أسفل الظهر",
@@ -43707,7 +44372,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين مستلقيًا على مقعد مستوٍ",
@@ -43738,7 +44403,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين والورك مستلقيًا",
@@ -43805,7 +44470,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "التقاط ورمي الكرة الطبية فوق الرأس",
@@ -43841,7 +44506,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "تمرير الكرة الطبية من الصدر",
@@ -43875,7 +44540,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع الكرة الطبية من الصدر بوقفة ثلاثية النقاط",
@@ -43909,7 +44574,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع الكرة الطبية من الصدر باستجابة متعددة",
@@ -43939,7 +44604,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع الكرة الطبية من الصدر باستجابة واحدة",
@@ -43970,7 +44635,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع الكرة الطبية من الصدر مع انطلاقة جري",
@@ -44036,7 +44701,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ضرب الكرة الطبية من فوق الرأس",
@@ -44070,7 +44735,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رمي الكرة الطبية من الصدر مستلقيًا",
@@ -44104,7 +44769,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة معكوسة بقبضة مختلطة",
@@ -44207,7 +44872,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ماسل أب",
@@ -44242,7 +44907,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ماسل أب (على بار عمودي)",
@@ -44469,7 +45134,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ذراع واحدة على الحائط",
@@ -44503,7 +45168,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة معكوسة بذراع واحدة",
@@ -44539,7 +45204,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس بذراع واحدة",
@@ -44575,7 +45240,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ضرب بذراع واحدة (بالكرة الطبية)",
@@ -44820,7 +45485,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "إمالة الحوض",
@@ -44922,7 +45587,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pushup",
+   "tips": "pushup-overhead0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط من وضع الرمح إلى الكوبرا",
@@ -44961,7 +45626,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "pushup",
    "aka": [],
    "name": {
     "ar": "ضغط أرضي بليومتري",
@@ -44995,7 +45660,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "خطوة خلفية مع مد فوق الرأس",
@@ -45173,7 +45838,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف منبطحًا على كرة التوازن",
@@ -45210,7 +45875,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "سحب الركبتين (على كرة التوازن)",
@@ -45242,7 +45907,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع وسحب بوزن الجسم",
@@ -45277,7 +45942,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "الدفع ثم الجري",
@@ -45550,7 +46215,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "plank",
+   "tips": "pushup",
    "aka": [],
    "name": {
     "ar": "ضغط أرضي إلى بلانك جانبي",
@@ -45689,7 +46354,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة خلف الرقبة",
@@ -45959,7 +46624,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس عكسي",
@@ -45989,7 +46654,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بقبضة معكوسة علوية",
@@ -46023,7 +46688,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "فرط التمديد العكسي (على كرة التوازن)",
@@ -46055,7 +46720,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "فرط التمديد العكسي على مقعد مستوٍ",
@@ -46162,7 +46827,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة وسحب روكي",
@@ -46230,7 +46895,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "منشار الجسم بالأسطوانة",
@@ -46359,7 +47024,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "خفض وسحب الكتف جالسًا بالأسطوانة",
@@ -46391,7 +47056,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "خفض وسحب الكتف جالسًا بساق واحدة بالأسطوانة",
@@ -46458,7 +47123,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "تسلق الحبل",
@@ -46497,7 +47162,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [
     "Run (Equipment)"
    ],
@@ -46533,7 +47198,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pushup",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ضغط لوح الكتف",
@@ -46565,7 +47230,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "قفزات المقص",
@@ -46664,7 +47329,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساق جالسًا",
@@ -46836,7 +47501,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق عكسي بمساعدة ذاتية (على الأرض)",
@@ -46906,7 +47571,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "الجري بخطوات قصيرة",
@@ -46940,7 +47605,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بقبضة بعرض الكتفين",
@@ -46972,7 +47637,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "لمس الكتف",
@@ -47040,7 +47705,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "bridge",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "إبعاد الورك في الجسر الجانبي",
@@ -47076,7 +47741,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "الورك الجانبي (على المتوازي)",
@@ -47278,7 +47943,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة من جانب إلى جانب",
@@ -47312,7 +47977,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لمس أصابع القدم من جانب إلى جانب",
@@ -47515,7 +48180,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "قفزات المتزلج",
@@ -47552,7 +48217,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "مقياس جهد التزلج",
@@ -47589,7 +48254,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "خطوة التزلج",
@@ -47623,7 +48288,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "سلخ القط",
@@ -47693,7 +48358,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط ربلة الساق بالزلاجة 45°",
@@ -47763,7 +48428,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "legPress",
    "aka": [],
    "name": {
     "ar": "ضغط أرجل واسع بالزلاجة 45°",
@@ -47935,7 +48600,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط ربلة الساق مستلقيًا بالزلاجة",
@@ -48045,7 +48710,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "المطرقة الثقيلة",
@@ -48554,7 +49219,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "calf",
    "aka": [],
    "name": {
     "ar": "رفع أصابع القدم على جهاز سميث",
@@ -48592,7 +49257,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي على جهاز سميث",
@@ -48698,7 +49363,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "تمرين التعويذة",
@@ -48732,7 +49397,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "وضعية أبي الهول",
@@ -48832,7 +49497,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف العمود الفقري",
@@ -48938,7 +49603,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ضغط ستالدر",
@@ -48973,7 +49638,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "الرامي واقفًا",
@@ -49011,7 +49676,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "overhead",
+   "tips": "overhead-overhead0-overhead1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط خلف الرقبة واقفًا",
@@ -49208,7 +49873,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "إمالة الحوض واقفًا",
@@ -49240,7 +49905,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "دحرجة العجلة واقفًا",
@@ -49304,7 +49969,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "المشي على الدراجة الثابتة",
@@ -49342,7 +50007,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "مالطي بساقين منفرجتين",
@@ -49375,7 +50040,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "بلانش بساقين منفرجتين",
@@ -49477,7 +50142,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "انزلاق البطن المعلق",
@@ -49610,7 +50275,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "أرجحة 360",
@@ -49644,7 +50309,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس بثلاثة مقاعد",
@@ -49677,7 +50342,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "قلب الإطار",
@@ -49713,7 +50378,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس الترايسبس (الساقان على مقعد)",
@@ -49745,7 +50410,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس الترايسبس (بين مقعدين)",
@@ -49777,7 +50442,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس الترايسبس على الأرض",
@@ -49944,7 +50609,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "رفع الورك مع اللف",
@@ -49980,7 +50645,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساق الملتوية",
@@ -50018,7 +50683,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "لمس القدمين",
@@ -50085,7 +50750,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "stretch",
    "aka": [],
    "name": {
     "ar": "وضعية الكلب المتجه لأعلى",
@@ -50118,7 +50783,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "جلسة في على الأرض",
@@ -50149,7 +50814,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الساقين عموديًا (على المتوازي)",
@@ -50221,7 +50886,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "لانج المشي مع رفع الركبتين عاليًا",
@@ -50335,7 +51000,7 @@
    ],
    "equipment": "Weighted",
    "level": "Advanced",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ماسل أب مرجّح (على البار)",
@@ -50369,7 +51034,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف روسي مرجّح (الساقان مرفوعتان)",
@@ -50506,7 +51171,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "دحرجة العجلة",
@@ -50541,7 +51206,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "الجري بالعجلة",
@@ -50573,7 +51238,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بقبضة واسعة",
@@ -50605,7 +51270,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة خلفية بقبضة واسعة",
@@ -50671,7 +51336,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس للصدر بقبضة واسعة على المتوازي العالي",
@@ -50702,7 +51367,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "عدو الريح",
@@ -50859,7 +51524,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "عجلة البطن",
@@ -51256,7 +51921,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "الجري في الماء",
@@ -51314,7 +51979,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "حول العالم",
@@ -51345,7 +52010,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "جهاز الجري أسولت",
@@ -51378,7 +52043,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "جهاز تدريب حجر أطلس",
@@ -51416,7 +52081,7 @@
    ],
    "equipment": "Other",
    "level": "Advanced",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "أحجار أطلس",
@@ -51483,7 +52148,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "fly",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تفتيح خلفي بشريط المقاومة",
@@ -51545,7 +52210,7 @@
    "secondary": [],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رمي الكرة الطبية للخلف",
@@ -51577,7 +52242,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل الساقين على الكرة",
@@ -51731,7 +52396,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "دحرجة البطن بالبار",
@@ -51761,7 +52426,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "دحرجة البطن بالبار على الركبتين",
@@ -51824,7 +52489,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بالبار مستلقيًا على مقعد مائل",
@@ -51920,7 +52585,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "دحرجة بالبار انطلاقًا من المقعد",
@@ -51982,7 +52647,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين خلف الظهر بالبار",
@@ -52012,7 +52677,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ثني جانبي بالبار",
@@ -52211,7 +52876,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس على المقعد",
@@ -52413,7 +53078,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "بول أوفر بذراعين مثنيتين بالدمبل",
@@ -52481,7 +53146,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "رفرفة جانبية منحنيًا على البكرة السفلية",
@@ -52644,7 +53309,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "ركوب الدراجة",
@@ -52679,7 +53344,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "الدراجة الثابتة",
@@ -52709,7 +53374,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط اللوح",
@@ -52868,7 +53533,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "كرانش بالكابل على كرة BOSU مع ثني جانبي",
@@ -53142,7 +53807,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "ركل المؤخرة",
@@ -53198,7 +53863,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "الفراشة",
@@ -53385,7 +54050,7 @@
    "secondary": [],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "الصليب الحديدي بالكابل",
@@ -53543,7 +54208,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف روسي بالكابل",
@@ -53616,7 +54281,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "calf",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين على آلة ربلة الساق",
@@ -53911,7 +54576,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "التقاط ورمي فوق الرأس",
@@ -54089,7 +54754,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع الصدر من وقفة ثلاثية النقاط",
@@ -54120,7 +54785,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع الصدر (استجابة متعددة)",
@@ -54153,7 +54818,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع الصدر (استجابة واحدة)",
@@ -54184,7 +54849,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع الصدر مع انطلاقة جري",
@@ -54307,7 +54972,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين",
@@ -54377,7 +55042,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سحب الكلين",
@@ -54409,7 +55074,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "هز الكتفين بأسلوب الكلين",
@@ -54444,7 +55109,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين وجيرك",
@@ -54487,7 +55152,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين من المكعبات",
@@ -54550,7 +55215,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط بقبضة ضيقة ببار EZ",
@@ -54713,7 +55378,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "press",
+   "tips": "fly",
    "aka": [],
    "name": {
     "ar": "تقاطع مع شريط المقاومة",
@@ -54780,7 +55445,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تمرين الصليب",
@@ -55200,7 +55865,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "آلة الديبس",
@@ -55232,7 +55897,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس - للصدر",
@@ -55262,7 +55927,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس - للترايسبس",
@@ -55353,7 +56018,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "الدفع بالسقوط",
@@ -55415,7 +56080,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "رفع في مستوى لوح الكتف بالدمبل",
@@ -55841,7 +56506,7 @@
    "secondary": [],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "سحب الركبتين على كرة التمرين",
@@ -55996,7 +56661,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "دراجة المروحة",
@@ -56030,7 +56695,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "مشية المزارع",
@@ -56187,7 +56852,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط على الأرض",
@@ -56217,7 +56882,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط على الأرض بالسلاسل",
@@ -56278,7 +56943,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "press",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "سحب للأمام مع ضغط",
@@ -56609,7 +57274,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلات جيروندا",
@@ -56642,7 +57307,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ركلة خلفية للألوية",
@@ -56703,7 +57368,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "عقلة الغوريلا مع كرانش",
@@ -56852,7 +57517,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "pushup",
+   "tips": "pushup-overhead0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ضغطات الوقوف على اليدين",
@@ -56889,7 +57554,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين من التعلق",
@@ -56924,7 +57589,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين من التعلق أسفل الركبتين",
@@ -56962,7 +57627,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش من التعلق",
@@ -57000,7 +57665,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش من التعلق أسفل الركبتين",
@@ -57101,7 +57766,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع كيس الملاكمة",
@@ -57128,7 +57793,7 @@
    "secondary": [],
    "equipment": "Cable",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بالكابل العالي",
@@ -57159,7 +57824,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "عدو التلال",
@@ -57217,7 +57882,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الورك بشريط المقاومة",
@@ -57372,7 +58037,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "فرط التمديد (تمديد الظهر)",
@@ -57406,7 +58071,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "فرط التمديد دون مقعد مخصص",
@@ -57852,7 +58517,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "عصرات الصدر الثابتة",
@@ -58080,7 +58745,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "تحميل البرميل",
@@ -58115,7 +58780,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين من الأرض بالكيتل بيل",
@@ -58249,7 +58914,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "تمرير الكيتل بيل بين الساقين",
@@ -58308,7 +58973,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "lunge",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "النهوض التركي بالكيتل بيل (بأسلوب اللانج)",
@@ -58338,7 +59003,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-general2",
    "aka": [],
    "name": {
     "ar": "السباحة بلوح الركل",
@@ -58420,7 +59085,7 @@
    "secondary": [],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الركبة والورك على المتوازي",
@@ -58482,7 +59147,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "تمرين الذراع على الركبتين",
@@ -58667,7 +59332,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "squat",
+   "tips": "squat-squat0-squat2-general2",
    "aka": [],
    "name": {
     "ar": "سكوات على الركبتين",
@@ -58699,7 +59364,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لفات لاندماين 180",
@@ -58986,7 +59651,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "سحب الساقين",
@@ -59379,7 +60044,7 @@
    "secondary": [],
    "equipment": "Cable",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بالكابل مستلقيًا",
@@ -59442,7 +60107,7 @@
    "secondary": [],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل مستلقيًا بقبضة ضيقة من البكرة العلوية",
@@ -59677,7 +60342,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بالبار مستلقيًا على مقعد عالٍ",
@@ -59963,7 +60628,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "لف كامل بالكرة الطبية",
@@ -59996,7 +60661,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رمي الكرة الطبية بالغرف",
@@ -60023,7 +60688,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين لمنتصف الظهر",
@@ -60079,7 +60744,7 @@
    ],
    "equipment": "Other",
    "level": "Advanced",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة ذقن بقبضة مختلطة",
@@ -60147,7 +60812,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش العضلات",
@@ -60307,7 +60972,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "press",
+   "tips": "press-press1-press2-general2",
    "aka": [],
    "name": {
     "ar": "ضغط الرقبة",
@@ -60528,7 +61193,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ثني جانبي بذراع واحدة من البكرة العلوية بالكابل",
@@ -60570,7 +61235,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين بذراع واحدة بالكيتل بيل",
@@ -60667,7 +61332,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش منفصل بذراع واحدة بالكيتل بيل",
@@ -60768,7 +61433,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين بذراع واحدة والكف مفتوحة بالكيتل بيل",
@@ -60829,7 +61494,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "رفرفة جانبية بذراع مفردة",
@@ -60864,7 +61529,7 @@
    ],
    "equipment": "Cable",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "general-bridge0-general1-general2",
    "aka": [],
    "name": {
     "ar": "ركلة خلفية بالكابل على رجل واحدة",
@@ -60935,7 +61600,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر بالدمبل بذراع مفردة",
@@ -61163,7 +61828,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين والكف مفتوحة بالكيتل بيل",
@@ -61219,7 +61884,7 @@
    "secondary": [],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "الضرب من فوق الرأس",
@@ -61312,7 +61977,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "ضغط بالوف مع الدوران",
@@ -61351,7 +62016,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بالدمبل والكفان لأسفل على المقعد",
@@ -61384,7 +62049,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بالدمبل والكفان لأعلى على المقعد",
@@ -61420,7 +62085,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-triceps2-general1",
    "aka": [],
    "name": {
     "ar": "ديبس على المتوازي",
@@ -61559,7 +62224,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "لف بالقرص",
@@ -61657,7 +62322,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "باور كلين من المكعبات",
@@ -61726,7 +62391,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تكرارات القوة الجزئية",
@@ -61763,7 +62428,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "باور سناتش",
@@ -61803,7 +62468,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "باور سناتش من المكعبات",
@@ -61870,7 +62535,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "هامر كيرل بريتشر بدمبل",
@@ -61932,7 +62597,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "عدو دفع الزلاجة",
@@ -61962,7 +62627,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "سحب بين الساقين",
@@ -62091,7 +62756,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "overhead",
+   "tips": "overhead-overhead0-overhead1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط دافع خلف الرقبة",
@@ -62295,7 +62960,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "سحب من الرف مع شريط المقاومة",
@@ -62327,7 +62992,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "سحبات من الرف",
@@ -62385,7 +63050,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "الدراجة المستلقية",
@@ -62415,7 +63080,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "دفع ارتدادي من وقفة الاستعداد",
@@ -62688,7 +63353,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "fly",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تفتيح عكسي على الآلة",
@@ -62751,7 +63416,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط البنش العكسي للترايسبس",
@@ -62817,7 +63482,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-raise0-general2",
    "aka": [],
    "name": {
     "ar": "حمل الريكشو",
@@ -62943,7 +63608,7 @@
    ],
    "equipment": "Cable",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلات وسحبات روكي",
@@ -63042,7 +63707,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "القفز بالحبل",
@@ -63101,7 +63766,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "row",
    "aka": [],
    "name": {
     "ar": "التجديف على الماء",
@@ -63134,7 +63799,7 @@
    ],
    "equipment": "Machine",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "row",
    "aka": [],
    "name": {
     "ar": "التجديف الثابت",
@@ -63166,7 +63831,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "المشي بحقيبة ثقيلة",
@@ -63226,7 +63891,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "الجري في الهواء الطلق",
@@ -63292,7 +63957,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "تحميل كيس الرمل",
@@ -63382,7 +64047,7 @@
    "secondary": [],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-legMachine0-legMachine2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة جالسًا بشريط المقاومة",
@@ -63603,7 +64268,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بالدمبل جالسًا والكفان لأسفل",
@@ -63875,7 +64540,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [
     "Seated Flat Bench Leg Pull-in"
    ],
@@ -63904,7 +64569,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بالدمبل جالسًا بذراع واحدة والكف لأسفل",
@@ -63937,7 +64602,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بالدمبل جالسًا بذراع واحدة والكف لأعلى",
@@ -64033,7 +64698,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بالبار جالسًا والكف لأعلى",
@@ -64064,7 +64729,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم بالبار جالسًا والكفان لأسفل",
@@ -64149,7 +64814,7 @@
    "secondary": [],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم جالسًا بذراعين والكفان لأعلى من البكرة السفلية",
@@ -64224,7 +64889,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-general2",
    "aka": [],
    "name": {
     "ar": "الملاكمة الوهمية",
@@ -64398,7 +65063,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "الجري المكوكي",
@@ -64428,7 +65093,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "bridge",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "الجسر الجانبي",
@@ -64644,7 +65309,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلات من جانب إلى جانب",
@@ -65141,7 +65806,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "التزلج",
@@ -65360,7 +66025,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "أرجحة المطرقة الثقيلة",
@@ -65391,7 +66056,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-raise0-general1-general2",
    "aka": [],
    "name": {
     "ar": "هز الكتفين خلف الظهر بآلة سميث",
@@ -65520,7 +66185,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "triceps",
+   "tips": "triceps-triceps0-press1-press2",
    "aka": [],
    "name": {
     "ar": "ضغط البنش بقبضة ضيقة بآلة سميث",
@@ -65591,7 +66256,7 @@
    ],
    "equipment": "Machine",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "باور كلين من التعلق على جهاز سميث",
@@ -65624,7 +66289,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core1-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الورك بآلة سميث",
@@ -65719,7 +66384,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي بذراع واحدة على جهاز سميث",
@@ -65917,7 +66582,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي بآلة سميث",
@@ -65954,7 +66619,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش",
@@ -66063,7 +66728,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "هز الكتفين بأسلوب السناتش",
@@ -66099,7 +66764,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش من المكعبات",
@@ -66198,7 +66863,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "زحف العنكبوت",
@@ -66225,7 +66890,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "سبايدر كيرل",
@@ -66297,7 +66962,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "كلين منفصل",
@@ -66408,7 +67073,7 @@
    ],
    "equipment": "Barbell",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-hinge0-hinge1-general0",
    "aka": [],
    "name": {
     "ar": "سناتش منفصل",
@@ -66506,7 +67171,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "العدو السريع",
@@ -66706,7 +67371,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "overhead",
+   "tips": "overhead-overhead0-overhead1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط خلف الرقبة بالبار واقفًا",
@@ -66827,7 +67492,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "تقطيع الخشب بالكابل واقفًا",
@@ -66896,7 +67561,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "raise",
+   "tips": "raise-raise0-raise2-general2",
    "aka": [],
    "name": {
     "ar": "رفع أمامي فوق الرأس بالدمبل بذراعين مستقيمتين واقفًا",
@@ -66928,7 +67593,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي بالدمبل واقفًا",
@@ -67391,7 +68056,7 @@
    "secondary": [],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl2-general0-general2",
    "aka": [],
    "name": {
     "ar": "كيرل معصم خلف الظهر بالبار والكفان لأعلى واقفًا",
@@ -67535,7 +68200,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رمي فوق الرأس بذراعين واقفًا",
@@ -67885,7 +68550,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رمي من الصدر مستلقيًا على الظهر",
@@ -67918,7 +68583,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رمي فوق الرأس بذراع واحدة مستلقيًا",
@@ -67949,7 +68614,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "jump",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "رمي فوق الرأس بذراعين مستلقيًا",
@@ -67982,7 +68647,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "plank",
    "aka": [],
    "name": {
     "ar": "الانزلاق المعلق",
@@ -68050,7 +68715,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-general2",
    "aka": [],
    "name": {
     "ar": "سباحة الظهر",
@@ -68081,7 +68746,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-general2",
    "aka": [],
    "name": {
     "ar": "سباحة الصدر",
@@ -68112,7 +68777,7 @@
    ],
    "equipment": "Other",
    "level": "Advanced",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-general2",
    "aka": [],
    "name": {
     "ar": "سباحة الفراشة",
@@ -68143,7 +68808,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-general2",
    "aka": [],
    "name": {
     "ar": "السباحة الحرة",
@@ -68348,7 +69013,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "الجري أو المشي على المسارات",
@@ -68516,7 +69181,7 @@
    "secondary": [],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "curl",
+   "tips": "curl-curl0-curl2-general2",
    "aka": [],
    "name": {
     "ar": "كيرل بريتشر بالدمبل بذراعين",
@@ -68609,7 +69274,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "row",
+   "tips": "raise",
    "aka": [],
    "name": {
     "ar": "تجديف عمودي مع شريط المقاومة",
@@ -68701,7 +69366,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلة بمقبض في",
@@ -68767,7 +69432,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "cardio",
+   "tips": "cardio-cardio0-cardio2-general2",
    "aka": [],
    "name": {
     "ar": "المشي في الهواء الطلق",
@@ -68826,7 +69491,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "row",
+   "tips": "hinge",
    "aka": [],
    "name": {
     "ar": "فرط التمديد بكرة الأثقال",
@@ -68855,7 +69520,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "core",
+   "tips": "general",
    "aka": [],
    "name": {
     "ar": "ثني جانبي بكرة الأثقال",
@@ -68926,7 +69591,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-general1-general2",
    "aka": [],
    "name": {
     "ar": "عقلات مرجّحة",
@@ -69045,7 +69710,7 @@
    ],
    "equipment": "Cable",
    "level": "Intermediate",
-   "tips": "pulldown",
+   "tips": "pulldown-row0-pulldown2-general2",
    "aka": [],
    "name": {
     "ar": "سحب خلف الرقبة بقبضة واسعة",
@@ -69141,7 +69806,7 @@
    "secondary": [],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "core",
+   "tips": "core-core2-general2",
    "aka": [],
    "name": {
     "ar": "رفع الركبتين معلقًا بالتبادل",
