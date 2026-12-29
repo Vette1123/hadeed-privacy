@@ -86,7 +86,7 @@ export function labelCells(html) {
 // src/srcset change; meta and JSON-LD stay absolute.
 const WWW_IMG = 'https://www.mohamedgado.com/projects/hadeed/go-img/';
 export function localImages(html, file) {
-  if (!file.startsWith('features/') || file.endsWith('/index.html')) return html;
+  if (!/^(features|exercises)\//.test(file) || file.endsWith('/index.html')) return html;
   const local = `${'../'.repeat(file.split('/').length - 1)}go-img/`;
   return html.replace(/\b(src|srcset)="([^"]*)"/g, (_, attr, v) => `${attr}="${v.replaceAll(WWW_IMG, local)}"`);
 }

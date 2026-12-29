@@ -3,7 +3,7 @@
   "private": true,
   "description": "Static public site for Hadeed. No dependencies: scripts only.",
   "scripts": {
-    "build": "node scripts/build-go.mjs && node scripts/build-pages.mjs && node scripts/build-features.mjs && node scripts/build-sitemap.mjs",
-    "check": "node scripts/build-go.mjs --check && node scripts/build-pages.mjs --check && node scripts/build-features.mjs --check && node scripts/build-sitemap.mjs --check && node scripts/check-site.mjs && node --test scripts/"
+    "build": "node scripts/build-go.mjs && node scripts/build-pages.mjs && node scripts/build-features.mjs && node scripts/build-exercises.mjs && node scripts/build-sitemap.mjs",
+    "check": "node scripts/build-go.mjs --check && node scripts/build-pages.mjs --check && node scripts/build-features.mjs --check && node scripts/build-exercises.mjs --check && node scripts/build-sitemap.mjs --check && node scripts/check-site.mjs && node --test scripts/"
   }
 }
