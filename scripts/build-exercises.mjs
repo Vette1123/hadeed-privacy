@@ -32,7 +32,7 @@ const other = (lang) => (lang === 'ar' ? 'en' : 'ar');
 const capital = (s) => s[0].toUpperCase() + s.slice(1);
 
 // "Needs nothing" is read from the English name and steps: any of these words means it does.
-const NEEDS = /\b(bars?|bench|box|rings?|rope|hang(ing)?|pull-?ups?|chin-?ups?|dips?|chair|step|machine|weights?|dumbbells?|barbell|plate|band|towel|table|platform|parallel|pole|ball|roller|backpack|bag|partner|anchor|handles?|desk|sofa|couch|trx|suspen\w*|stairs?|elevated|treadmill|bike|equipment|apparatus|pad|vest|strap|station|sled|ladder|cone|block|stick|captain\S*|roman|outdoors?|hiking)\b/i;
+const NEEDS = /\b(bars?|bench|box|rings?|rope|hang(ing)?|pull-?ups?|chin-?ups?|dips?|chair|step|machine|weights?|dumbbells?|barbell|plate|band|towel|table|platform|parallel|pole|ball|roller|backpack|bag|partner|anchor|handles?|desk|sofa|couch|trx|suspen\w*|stairs?|elevated|treadmill|bike|door|doorway|parallettes?|equipment|apparatus|pad|vest|strap|station|sled|ladder|cone|block|stick|captain\S*|roman|outdoors?|hiking)\b/i;
 const atHome = (e) => e.equipment === 'Bodyweight' && !NEEDS.test(`${e.name.en} ${e.steps.en.join(' ')}`);
 const inGear = (key) => (key === 'Home' ? atHome : (e) => e.equipment === key);
 
@@ -115,8 +115,40 @@ function meta(lang, e) {
   };
 }
 
-const figure = (lang, e) =>
-  `<figure class="fig"><img src="${IMG}exercises/${e.art}.svg" width="512" height="512" alt="${esc(EX[lang].figureAlt(e.name[lang]))}" fetchpriority="high" decoding="async" /></figure>`;
+// Several moves share one drawing when they are the same movement with another grip or tool. Which
+// one the figure really shows, where its file name alone does not say.
+const SHOWS = {
+  squat: 'barbell-full-squat', 'skull-crusher': 'barbell-lying-triceps-extension', 'ez-bar-curl': 'barbell-curl',
+  'wrist-extension': 'barbell-reverse-wrist-curl', 'wrist-curl': 'barbell-wrist-curl', 'push-press': 'barbell-push-press',
+  'standing-calf-raise': 'lever-standing-calf-raise', 'cable-crunch': 'cable-kneeling-crunch', cycling: 'stationary-bike',
+  'walking-lunge': 'dumbbell-lunge', 'split-squat': 'dumbbell-single-leg-split-squat', 'smith-machine-squat': 'smith-full-squat',
+  'lat-pulldown': 'cable-pulldown', 'overhead-tricep-extension': 'cable-overhead-triceps-extension-rope-attachment',
+  // Drawings of a move that has no page here, named in words.
+  'overhead-press': { en: 'standing barbell overhead press', ar: 'ضغط الكتف بالبار واقفًا' },
+  'seated-calf-raise': { en: 'seated calf raise machine', ar: 'رفع السمانة على جهاز الجلوس' },
+  'inverted-row': { en: 'inverted row under a bar', ar: 'السحب المقلوب تحت البار' },
+  'ab-wheel': { en: 'ab wheel rollout', ar: 'تمرين عجلة البطن' },
+  'tricep-kickback': { en: 'dumbbell triceps kickback', ar: 'كيك باك الترايسبس بالدمبل' },
+};
+const wordsOf = (s) => new Set(s.split('-').map((w) => w.replace(/(?<!s)s$/, '')));
+const byArt = Map.groupBy(ALL, (e) => e.art);
+/** What the figure on this page shows when it is not this exact move: another exercise, or words. */
+export function shownInstead(e) {
+  const named = SHOWS[e.art];
+  if (named && typeof named === 'object') return named;
+  const alike = byArt.get(e.art);
+  const near = (o) => { const a = wordsOf(e.art), b = wordsOf(o.slug); return a.intersection(b).size / a.union(b).size; };
+  const owner = named ? ALL.find((o) => o.slug === named) : alike.reduce((x, o) => (near(o) > near(x) ? o : x));
+  if (!owner) throw new Error(`${e.art}: SHOWS names a move with no page`);
+  return owner === e ? null : owner;
+}
+
+const figure = (lang, e) => {
+  const o = shownInstead(e);
+  const name = o ? (o.name ?? o)[lang] : e.name[lang];
+  const link = o?.slug ? `<a href="${pageUrl(lang, o.slug)}">${esc(o.name[lang])}</a>` : esc(name);
+  return `<figure class="fig"><img src="${IMG}exercises/${e.art}.svg" width="512" height="512" alt="${esc(EX[lang].figureAlt(name))}" fetchpriority="high" decoding="async" />${o ? `<figcaption>${EX[lang].shows(link, esc(e.name[lang]))}</figcaption>` : ''}</figure>`;
+};
 
 const pics = (lang, list, text = (e) => `${DATA.equipment[e.equipment][lang]} · ${DATA.levels[e.level][lang]}`) =>
   `<ul class="cards pics">${list.map((e) => `<li><a href="${pageUrl(lang, e.slug)}"><img src="${IMG}exercises/t/${e.art}.webp" width="72" height="72" alt="" loading="lazy" decoding="async" /><span><b>${esc(e.name[lang])}</b><span>${esc(text(e))}</span></span></a></li>`).join('')}</ul>`;
@@ -134,7 +166,7 @@ function groupCards(lang, groups) {
 }
 
 const credit = (lang) =>
-  `<p class="credit">${esc(EX[lang].credit)} <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">${EX[lang].creditLicence}</a>.</p>`;
+  `<p class="credit">${EX[lang].credit[0]} <a href="https://github.com/everkinetic/data" rel="noopener">Everkinetic</a>${EX[lang].credit[1].startsWith(',') ? '' : ' '}${EX[lang].credit[1]} <a href="https://github.com/bryllim/workout-guide" rel="noopener">Workout Guide</a>${EX[lang].credit[2]} <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">${EX[lang].creditLicence}</a>.</p>`;
 
 /** Six other ways to the same muscle: known moves and the same kind of movement first, no tool twice in a row. */
 export function instead(e) {

@@ -1,6 +1,7 @@
 /* The exercise library: the moving figure, the facts beside it, the mistakes, and picture cards. */
 .fig { justify-self: center; width: min(100%, 420px); margin: 0; border: 1px solid var(--line); border-radius: 28px; background: var(--panel); }
 .fig img { display: block; width: 100%; height: auto; padding: 20px; }
+.fig figcaption { padding: 0 22px 18px; font-size: 14px; line-height: 1.6; color: var(--soft); }
 .facts { display: flex; flex-wrap: wrap; gap: 20px 48px; margin: 40px 0 0; padding: 24px 0; border-block: 1px solid var(--line); line-height: 1.6; }
 .facts dt { font-size: 14px; color: var(--faint); }
 .facts dd { margin: 2px 0 0; font-weight: 600; }

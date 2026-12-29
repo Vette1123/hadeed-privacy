@@ -1,6 +1,6 @@
 # The exercise library
 
-2026-12-29. 1,274 pages: 573 exercises, 63 lists and a hub, in Arabic and English.
+2026-12-29. 1,024 pages: 453 exercises, 58 lists and a hub, in Arabic and English.
 
 ## What
 
@@ -9,8 +9,10 @@ The app already had the drawings, the steps and the mistakes in both languages, 
 ## Mistakes
 
 - The "no equipment" list first held pull-ups, dips and box jumps: the app files them under bodyweight, and a reader at home has no bar. A list named by a promise is checked against the promise, not against the app's own category.
+- The first build had 573 exercises, and 120 of them were wrong to publish: a power clean drawn as a deadlift, a pullover drawn as a fly, a "bodyweight" row that asks for a dumbbell. The app shares one drawing between many moves, and I read the count of drawings (301 for 573) without asking what it meant. A reviewer did, and a second look at every drawing found the last eight.
+- Gym names were matched on any word in the name, so "Side Plank Hip Dip" was titled as a dip.
 - The first export cropped some drawings: the box round them was too tight.
-- The index was one column of 573 links on a phone, 24,000 px of it. Two columns took a third off the page.
+- The index was one column of links on a phone, 24,000 px of it. Two columns took a third off the page.
 
 ## What worked
 
@@ -18,5 +20,6 @@ The app already had the drawings, the steps and the mistakes in both languages, 
 
 ## Rules
 
+- A move whose drawing shows a different movement gets no page. One that shares a drawing with a close variant says which move the figure shows (`shownInstead`).
 - The drawings are CC BY-SA 4.0. Every page keeps its credit line; `exercises.test.mjs` holds it.
 - A new exercise in the app reaches the site with `pnpm site:exercises` there, then `node scripts/build-exercises.mjs` here.

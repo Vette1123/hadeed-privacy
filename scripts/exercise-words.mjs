@@ -26,7 +26,8 @@ export const EX = {
     narrow: 'Narrow it down', primary: 'Main muscle', secondary: 'Also works', gear: 'Equipment', level: 'Level', aka: 'Also called',
     howH: (name) => `How to do the ${name}`, mistakesH: 'Common mistakes', insteadH: 'Same muscle, other ways to train it', browseH: 'Keep browsing', more: 'See them all',
     figureAlt: (name) => `${name}: a drawn figure moving through the exercise`,
-    credit: 'Drawing: Everkinetic, by way of Workout Guide, recoloured and animated,', creditLicence: 'CC BY-SA 4.0',
+    shows: (link, name) => `The figure shows the ${link}, the closest move drawn. The steps below are for the ${name}.`,
+    credit: ['Drawing:', ', by way of', ', recoloured and animated,'], creditLicence: 'CC BY-SA 4.0',
     allH: (label) => `All ${label}`, seeLibrary: 'The whole exercise library', and: ' and ', comma: ', ',
     level1: { Beginner: 'a beginner', Intermediate: 'an intermediate', Advanced: 'an advanced' },
   },
@@ -40,7 +41,8 @@ export const EX = {
     narrow: 'حدّد أكثر', primary: 'العضلة الأساسية', secondary: 'تعمل أيضًا', gear: 'الأداة', level: 'المستوى', aka: 'يُعرف أيضًا باسم',
     howH: (name) => `طريقة أداء ${name}`, mistakesH: 'أخطاء شائعة', insteadH: 'العضلة نفسها بطرق أخرى', browseH: 'تابع التصفح', more: 'شاهدها كلها',
     figureAlt: (name) => `${name}: رسم يتحرك خلال أداء التمرين`,
-    credit: 'الرسم: Everkinetic عبر Workout Guide، بعد تغيير اللون وتحريكه، برخصة', creditLicence: 'CC BY-SA 4.0',
+    shows: (link, name) => `الرسم يوضح ${link}، وهو أقرب تمرين مرسوم. أما الخطوات أدناه فهي لتمرين ${name}.`,
+    credit: ['الرسم:', 'عبر', '، بعد تغيير اللون وتحريكه، برخصة'], creditLicence: 'CC BY-SA 4.0',
     allH: (label) => `كل ${label}`, seeLibrary: 'مكتبة التمارين كاملة', and: ' و', comma: '، ',
     level1: { Beginner: 'للمبتدئين', Intermediate: 'للمستوى المتوسط', Advanced: 'للمتقدمين' },
   },
@@ -109,8 +111,8 @@ export const GEAR = {
   // Not a tool in the data: bodyweight moves whose steps ask for no bar, bench or box (build-exercises.mjs).
   Home: {
     slug: 'home',
-    en: { label: 'Home exercises without equipment', mod: 'at home, no equipment', intro: 'No gym, no weights, no bench: every move here needs only some floor. Push-ups, squats, lunges, planks and bridges cover the whole body between them. When a set gets easy, slow each rep down or switch to one leg before you add more reps.' },
-    ar: { label: 'تمارين منزلية بدون أدوات', mod: 'في البيت بدون أدوات', intro: 'بلا جيم وبلا أوزان وبلا مقعد: كل تمرين هنا لا يحتاج إلا إلى مساحة من الأرض. الضغط والسكوات واللانج والبلانك والجسر تغطي الجسم كله معًا. عندما تصبح المجموعة سهلة، أبطئ كل تكرار أو انتقل إلى ساق واحدة قبل أن تزيد التكرارات.' },
+    en: { label: 'Home exercises without equipment', mod: 'at home, no equipment', intro: 'No gym, no weights, no bench: every move here needs only some floor, and a few use a wall. Push-ups, squats, lunges, planks and bridges cover the whole body between them. When a set gets easy, slow each rep down or switch to one leg before you add more reps.' },
+    ar: { label: 'تمارين منزلية بدون أدوات', mod: 'في البيت بدون أدوات', intro: 'بلا جيم وبلا أوزان وبلا مقعد: كل تمرين هنا لا يحتاج إلا إلى مساحة من الأرض، وبعضها يستند إلى حائط. الضغط والسكوات واللانج والبلانك والجسر تغطي الجسم كله معًا. عندما تصبح المجموعة سهلة، أبطئ كل تكرار أو انتقل إلى ساق واحدة قبل أن تزيد التكرارات.' },
   },
   Dumbbell: {
     slug: 'dumbbell',
@@ -157,6 +159,10 @@ export const GEAR = {
 // What Arabic gym-goers call a move: mostly the English name in Arabic letters. The app's own
 // Arabic name leads the page; these are what they type. The first matching row wins.
 const GYM_AR = [
+  // Names that hold another move's word: no gym name is better than the wrong one.
+  [/hip dip|leg raised|on leg press|rear delt row|handstand|bench pull-up/, ''],
+  [/chest dip|triceps? dip|ring dip/, 'ديبس، متوازي'],
+  [/rear lateral raise|reverse fly|revers fly|rear delt (raise|fly)/, 'رير دلت فلاي، كتف خلفي'],
   [/close-grip bench press/, 'كلوز جريب بنش'],
   [/incline.*bench press/, 'بنش مائل، إنكلاين بنش برس'],
   [/decline.*bench press/, 'ديكلاين بنش برس'],
@@ -185,7 +191,6 @@ const GYM_AR = [
   [/one-arm dumbbell row/, 'منشار دمبل'],
   [/push-up/, 'بوش أب'],
   [/pec deck/, 'بيك ديك، فراشة'],
-  [/reverse fly|rear delt/, 'رير دلت فلاي، كتف خلفي'],
   [/ fly/, 'فلاي، فراشة'],
   [/cross-?over/, 'كروس أوفر'],
   [/lateral raise/, 'لاترال ريز، رفرفة جانبي'],
@@ -212,5 +217,5 @@ const GYM_AR = [
 export function gymAr(nameEn, nameAr) {
   const n = nameEn.toLowerCase();
   const row = GYM_AR.find(([re]) => re.test(n));
-  return row ? row[1].split('، ').filter((w) => !nameAr.includes(w)) : [];
+  return row?.[1] ? row[1].split('، ').filter((w) => !nameAr.includes(w)) : [];
 }

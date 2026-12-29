@@ -1169,39 +1169,6 @@
    }
   },
   {
-   "id": "9XjtHvS",
-   "slug": "dumbbell-pullover",
-   "art": "dumbbell-fly",
-   "primary": "chest",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "press",
-   "aka": [
-    "Pullover (Dumbbell)"
-   ],
-   "name": {
-    "ar": "بول أوفر بالدمبل",
-    "en": "Dumbbell Pullover"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد مستوٍ ورأسك عند أحد طرفيه وقدماك على الأرض.",
-     "أمسك دمبل بكلتا يديك ومدّ ذراعيك فوق صدرك مباشرة.",
-     "مع ثني خفيف في المرفقين، أنزل الدمبل ببطء خلف رأسك حتى تشعر بتمدد في صدرك وكتفيك.",
-     "توقف لحظة، ثم ارفع الدمبل إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on a bench with your head at one end and your feet on the floor.",
-     "Hold a dumbbell with both hands and extend your arms straight above your chest.",
-     "Keeping a slight bend in your elbows, slowly lower the dumbbell behind your head until you feel a stretch in your chest and shoulders.",
-     "Pause for a moment, then raise the dumbbell back to the starting position."
-    ]
-   }
-  },
-  {
    "id": "Kyd9Rz5",
    "slug": "barbell-standing-wide-military-press",
    "art": "overhead-press",
@@ -2901,37 +2868,6 @@
    }
   },
   {
-   "id": "cA9FuWG",
-   "slug": "barbell-bent-arm-pullover",
-   "art": "straight-arm-pulldown",
-   "primary": "back",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "بول أوفر بذراعين مثنيتين بالبار",
-    "en": "Barbell Bent Arm Pullover"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد مستوٍ ورأسك عند أحد طرفيه وقدماك على الأرض.",
-     "أمسك باراً بقبضة بعرض الكتفين ومدّ ذراعيك فوق صدرك مباشرة.",
-     "أنزل البار خلف رأسك مع إبقاء ذراعيك مثنيتين قليلاً.",
-     "توقف لحظة، ثم ارفع البار إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on a bench with your head at one end and your feet on the floor.",
-     "Hold a barbell with a shoulder-width grip and extend your arms straight above your chest.",
-     "Lower the barbell behind your head while keeping your arms slightly bent.",
-     "Pause for a moment, then raise the barbell back to the starting position."
-    ]
-   }
-  },
-  {
    "id": "7vG5o25",
    "slug": "dumbbell-incline-row",
    "art": "chest-supported-row",
@@ -3037,42 +2973,6 @@
    }
   },
   {
-   "id": "72BC5Za",
-   "slug": "archer-pull-up",
-   "art": "pull-up",
-   "primary": "back",
-   "secondary": [
-    "biceps",
-    "forearm"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "pulldown",
-   "aka": [],
-   "name": {
-    "ar": "عقلة الرامي",
-    "en": "Archer Pull Up"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ متعلقاً على بار العقلة بقبضة علوية أوسع قليلاً من عرض الكتفين.",
-     "شدّ جذعك واسحب لوحي كتفيك للأسفل والخلف.",
-     "أثناء صعودك، اثنِ ذراعاً وقرّب مرفقها من جانبك، وأبقِ الذراع الأخرى مستقيمة.",
-     "واصل السحب حتى يصبح ذقنك فوق البار وتنثني ذراعك العاملة تماماً.",
-     "انزل بتحكم، مع مدّ الذراع المثنية، وكرر الحركة على الجانب الآخر.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Start by hanging from a pull-up bar with an overhand grip, slightly wider than shoulder-width apart.",
-     "Engage your core and pull your shoulder blades down and back.",
-     "As you pull yourself up, bend one arm and bring your elbow towards your side, while keeping the other arm straight.",
-     "Continue pulling until your chin is above the bar and your bent arm is fully flexed.",
-     "Lower yourself back down with control, straightening the bent arm and repeating the movement on the other side.",
-     "Keep alternating sides."
-    ]
-   }
-  },
-  {
    "id": "Gk1r408",
    "slug": "weighted-close-grip-chin-up-on-dip-cage",
    "art": "weighted-chin-up",
@@ -3103,66 +3003,6 @@
      "Engage your back muscles and pull your body up towards the bars, keeping your elbows close to your sides.",
      "Continue pulling until your chin is above the bars, then pause for a moment.",
      "Slowly lower your body back down to the starting position, fully extending your arms."
-    ]
-   }
-  },
-  {
-   "id": "hMEptv0",
-   "slug": "barbell-decline-bent-arm-pullover",
-   "art": "straight-arm-pulldown",
-   "primary": "back",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "بول أوفر منحدر بذراعين مثنيتين بالبار",
-    "en": "Barbell Decline Bent Arm Pullover"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد منحدر ورأسك أخفض من وركيك وقدماك مثبّتتان.",
-     "أمسك باراً بقبضة علوية (كفاك بعيداً عنك) ومدّ ذراعيك فوق صدرك مباشرة.",
-     "أنزل البار خلف رأسك بتحكم، مع إبقاء ذراعيك مثنيتين قليلاً.",
-     "توقف لحظة، ثم أعد البار إلى وضع البداية بقبض العضلة الظهرية العريضة."
-    ],
-    "en": [
-     "Lie down on a decline bench with your head lower than your hips and your feet secured.",
-     "Hold a barbell with a pronated grip (palms facing away from you) and extend your arms straight above your chest.",
-     "Lower the barbell behind your head in a controlled manner, keeping your arms slightly bent.",
-     "Pause for a moment, then raise the barbell back to the starting position by contracting your lats."
-    ]
-   }
-  },
-  {
-   "id": "PbzNu7c",
-   "slug": "dumbbell-incline-y-raise",
-   "art": "prone-y-raise",
-   "primary": "back",
-   "secondary": [],
-   "equipment": "Dumbbell",
-   "level": "Beginner",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "رفع حرف واي مائل بالدمبل",
-    "en": "Dumbbell Incline Y-raise"
-   },
-   "steps": {
-    "ar": [
-     "اضبط مقعداً مائلاً بزاوية 45° واجلس عليه ومعك دمبل في كل يد وكفاك للداخل.",
-     "مِل للأمام قليلاً ودع ذراعيك تتدليان، مع ثني خفيف في المرفقين.",
-     "ارفع ذراعيك للجانبين والأعلى على شكل حرف Y حتى توازيا الأرض.",
-     "توقف لحظة في الأعلى، ثم أنزل ذراعيك ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Set an incline bench to a 45-degree angle and sit on it with a dumbbell in each hand, palms facing inwards.",
-     "Lean forward slightly and let your arms hang straight down, keeping a slight bend in your elbows.",
-     "Raise your arms out to the sides and up in a Y shape until they are parallel to the ground.",
-     "Pause for a moment at the top, then slowly lower your arms back down to the starting position."
     ]
    }
   },
@@ -3237,103 +3077,6 @@
      "Engage your back muscles and pull your body up towards the handles, keeping your elbows close to your body.",
      "Continue pulling until your chin is above the handles.",
      "Pause for a moment at the top, then slowly lower your body back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "GaSzzuh",
-   "slug": "back-lever",
-   "art": "dead-hang",
-   "primary": "back",
-   "secondary": [
-    "biceps",
-    "forearm"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "الرافعة الخلفية",
-    "en": "Back Lever"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ متعلقاً على بار العقلة بقبضة علوية ويداك أوسع قليلاً من عرض الكتفين.",
-     "شدّ جذعك واسحب لوحي كتفيك للأسفل والخلف.",
-     "اثنِ ركبتيك وضمّهما نحو صدرك.",
-     "ارفع رجليك ببطء وهما مستقيمتان، حتى يوازي جسمك الأرض.",
-     "اثبت في هذا الوضع بضع ثوانٍ، ثم أنزل رجليك ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Start by hanging from a pull-up bar with an overhand grip, hands slightly wider than shoulder-width apart.",
-     "Engage your core and pull your shoulder blades down and back.",
-     "Bend your knees and tuck them towards your chest.",
-     "Slowly lift your legs up, keeping them straight, until your body is parallel to the ground.",
-     "Hold this position for a few seconds, then slowly lower your legs back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "8urJS9b",
-   "slug": "weighted-hyperextension-on-stability-ball",
-   "art": "back-extension",
-   "primary": "back",
-   "secondary": [
-    "glutes",
-    "hamstrings"
-   ],
-   "equipment": "Weighted",
-   "level": "Beginner",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "فرط التمديد المرجّح (على كرة التوازن)",
-    "en": "Weighted Hyperextension (On Stability Ball)"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على وجهك على كرة التوازن ووركاك على الكرة وقدماك على الحائط لتثبت.",
-     "ضع يديك خلف رأسك أو على صدرك متقاطعتين.",
-     "شدّ جذعك وارفع جزءك العلوي ببطء عن الكرة، ومدّ ظهرك حتى يشكّل جسمك خطاً مستقيماً.",
-     "توقف لحظة في الأعلى، ثم أنزل جزءك العلوي ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Position yourself face down on a stability ball with your hips resting on the ball and your feet against a wall for stability.",
-     "Place your hands behind your head or cross them over your chest.",
-     "Engage your core and slowly lift your upper body off the ball, extending your back until your body forms a straight line.",
-     "Pause for a moment at the top, then slowly lower your upper body back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "Hj4FOCd",
-   "slug": "barbell-decline-wide-grip-pullover",
-   "art": "straight-arm-pulldown",
-   "primary": "back",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "بول أوفر منحدر بقبضة واسعة بالبار",
-    "en": "Barbell Decline Wide-grip Pullover"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد منحدر ورأسك أخفض من وركيك وقدماك مثبّتتان.",
-     "أمسك باراً بقبضة واسعة ومدّ ذراعيك فوق صدرك مباشرة.",
-     "أنزل البار خلف رأسك بتحكم، مع إبقاء ذراعيك مستقيمتين.",
-     "توقف لحظة، ثم ارفع البار إلى وضع البداية."
-    ],
-    "en": [
-     "Lie on a decline bench with your head lower than your hips and your feet secured.",
-     "Hold a barbell with a wide grip and extend your arms straight above your chest.",
-     "Lower the barbell behind your head in a controlled manner, keeping your arms straight.",
-     "Pause for a moment, then raise the barbell back to the starting position."
     ]
    }
   },
@@ -3480,40 +3223,6 @@
    }
   },
   {
-   "id": "JsOV1SU",
-   "slug": "weighted-muscle-up",
-   "art": "pull-up",
-   "primary": "back",
-   "secondary": [
-    "biceps",
-    "triceps"
-   ],
-   "equipment": "Weighted",
-   "level": "Advanced",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "ماسل أب مرجّح",
-    "en": "Weighted Muscle Up"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ متعلقاً على بار العقلة وكفاك بعيداً عنك ويداك أوسع قليلاً من عرض الكتفين.",
-     "شدّ جذعك واسحب جسمك نحو البار، وقُد بصدرك.",
-     "عند وصولك إلى أعلى الحركة، بدّل قبضتك بحيث يصبح كفاك نحوك.",
-     "واصل سحب نفسك حتى يبلغ صدرك البار، ثم توقف لحظة.",
-     "انزل ببطء إلى وضع البداية مع التحكم طوال الحركة."
-    ],
-    "en": [
-     "Start by hanging from a pull-up bar with your palms facing away from you and your hands slightly wider than shoulder-width apart.",
-     "Engage your core and pull your body up towards the bar, leading with your chest.",
-     "As you reach the top of the movement, transition your grip so that your palms are facing towards you.",
-     "Continue pulling yourself up until your chest reaches the bar, then pause for a moment.",
-     "Slowly lower yourself back down to the starting position, maintaining control throughout the movement."
-    ]
-   }
-  },
-  {
    "id": "dmgMp3n",
    "slug": "barbell-incline-row",
    "art": "chest-supported-row",
@@ -3616,71 +3325,6 @@
      "Engage your lats and biceps, and pull yourself up towards the handles.",
      "Pause for a moment at the top, squeezing your back muscles.",
      "Slowly lower yourself back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "3xK09Sk",
-   "slug": "bodyweight-squatting-row",
-   "art": "inverted-row",
-   "primary": "back",
-   "secondary": [
-    "biceps"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "squat",
-   "aka": [],
-   "name": {
-    "ar": "تجديف في وضع السكوات بوزن الجسم",
-    "en": "Bodyweight Squatting Row"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين، ممسكاً بشيء متين أو بأحزمة التعليق وذراعاك ممدودتان.",
-     "انزل إلى وضع القرفصاء مع إبقاء ظهرك مستقيماً وركبتيك خلف أصابع قدميك.",
-     "من وضع القرفصاء، اسحب جسمك نحو الشيء أو أحزمة التعليق، وضمّ لوحي كتفيك.",
-     "توقف لحظة في الأعلى، ثم أنزل جسمك ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, holding onto a sturdy object or suspension trainer with your arms extended.",
-     "Lower your body into a squat position, keeping your back straight and your knees behind your toes.",
-     "From the squat position, pull your body up towards the object or suspension trainer, squeezing your shoulder blades together.",
-     "Pause for a moment at the top, then slowly lower your body back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "fXfqg1E",
-   "slug": "weighted-one-hand-pull-up",
-   "art": "weighted-pull-up",
-   "primary": "back",
-   "secondary": [
-    "biceps",
-    "forearm"
-   ],
-   "equipment": "Weighted",
-   "level": "Intermediate",
-   "tips": "pulldown",
-   "aka": [],
-   "name": {
-    "ar": "عقلة مرجّحة بيد واحدة",
-    "en": "Weighted One Hand Pull Up"
-   },
-   "steps": {
-    "ar": [
-     "أمسك بار العقلة بقبضة علوية أوسع قليلاً من عرض الكتفين.",
-     "تعلّق على البار وذراعك ممدودة تماماً وجسمك مستقيم.",
-     "شدّ جذعك واسحب جسمك نحو البار بثني مرفقك وعصر عضلات ظهرك.",
-     "واصل السحب حتى يصبح ذقنك فوق البار.",
-     "أنزل جسمك إلى وضع البداية بتحكم."
-    ],
-    "en": [
-     "Grab the pull-up bar with an overhand grip, slightly wider than shoulder-width apart.",
-     "Hang from the bar with your arm fully extended and your body straight.",
-     "Engage your core and pull your body up towards the bar by bending your elbow and squeezing your back muscles.",
-     "Continue pulling until your chin is above the bar.",
-     "Lower your body back down to the starting position with control."
     ]
    }
   },
@@ -3800,40 +3444,6 @@
    }
   },
   {
-   "id": "v2DfH14",
-   "slug": "bodyweight-standing-close-grip-one-arm-row",
-   "art": "doorway-row",
-   "primary": "back",
-   "secondary": [
-    "biceps",
-    "forearm"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "تجديف واقفًا بذراع واحدة بقبضة ضيقة بوزن الجسم",
-    "en": "Bodyweight Standing Close-grip One Arm Row"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وركبتاك مثنيتان قليلاً، وأمسك دمبل بيد واحدة بقبضة محايدة.",
-     "مِل للأمام من الوركين مع إبقاء ظهرك مستقيماً وجذعك مشدوداً.",
-     "اسحب الدمبل نحو صدرك، مع إبقاء مرفقك قريباً من جسمك وضم لوحي كتفيك.",
-     "توقف لحظة في الأعلى، ثم أنزل الدمبل ببطء إلى وضع البداية.",
-     "بدّل الجانبين وكرر."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, knees slightly bent, and hold a dumbbell in one hand with a neutral grip.",
-     "Bend forward at the hips, keeping your back straight and your core engaged.",
-     "Pull the dumbbell up towards your chest, keeping your elbow close to your body and squeezing your shoulder blades together.",
-     "Pause for a moment at the top, then slowly lower the dumbbell back down to the starting position.",
-     "Switch sides and repeat."
-    ]
-   }
-  },
-  {
    "id": "HMzLjXx",
    "slug": "weighted-pull-up",
    "art": "weighted-pull-up",
@@ -3866,37 +3476,6 @@
      "Engage your back muscles and pull your body up towards the bar, keeping your elbows close to your body.",
      "Continue pulling until your chin is above the bar.",
      "Pause for a moment at the top, then slowly lower your body back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "i6LWjok",
-   "slug": "barbell-pullover",
-   "art": "straight-arm-pulldown",
-   "primary": "back",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "بول أوفر بالبار",
-    "en": "Barbell Pullover"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد مستوٍ ورأسك عند أحد طرفيه وقدماك على الأرض.",
-     "أمسك باراً بقبضة بعرض الكتفين ومدّ ذراعيك فوق صدرك مباشرة.",
-     "مع إبقاء ذراعيك مستقيمتين، أنزل البار خلف رأسك بتحكم حتى تشعر بتمدد في العضلة الظهرية العريضة.",
-     "توقف لحظة، ثم ارفع البار إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on a bench with your head at one end and your feet on the floor.",
-     "Hold a barbell with a shoulder-width grip and extend your arms straight above your chest.",
-     "Keeping your arms straight, lower the barbell behind your head in a controlled manner until you feel a stretch in your lats.",
-     "Pause for a moment, then raise the barbell back to the starting position."
     ]
    }
   },
@@ -3944,39 +3523,6 @@
    }
   },
   {
-   "id": "ZSJNetl",
-   "slug": "cable-high-row-kneeling",
-   "art": "seated-row",
-   "primary": "back",
-   "secondary": [
-    "biceps"
-   ],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "تجديف عالٍ بالكابل (على الركبتين)",
-    "en": "Cable High Row (Kneeling)"
-   },
-   "steps": {
-    "ar": [
-     "ثبّت باراً مستقيماً على جهاز الكابل عند مستوى الصدر.",
-     "اركع أمام جهاز الكابل وأمسك البار بقبضة علوية ويداك بعرض الكتفين.",
-     "اجلس على كعبيك مع إبقاء ظهرك مستقيماً وجذعك مشدوداً.",
-     "اسحب البار نحو أعلى بطنك، وضمّ لوحي كتفيك.",
-     "توقف لحظة في أعلى الحركة، ثم أعد البار ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Attach a straight bar to a cable machine at chest height.",
-     "Kneel down in front of the cable machine and grab the bar with an overhand grip, hands shoulder-width apart.",
-     "Sit back on your heels, keeping your back straight and your core engaged.",
-     "Pull the bar towards your upper abdomen, squeezing your shoulder blades together.",
-     "Pause for a moment at the top of the movement, then slowly release the bar back to the starting position."
-    ]
-   }
-  },
-  {
    "id": "aaXr7ld",
    "slug": "lever-t-bar-row",
    "art": "t-bar-row",
@@ -4012,71 +3558,6 @@
      "Keep your back straight and engage your core.",
      "Pull the handles towards your torso, squeezing your shoulder blades together.",
      "Pause for a moment at the peak contraction, then slowly release the handles back to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "tig3PXb",
-   "slug": "bodyweight-standing-close-grip-row",
-   "art": "doorway-row",
-   "primary": "back",
-   "secondary": [
-    "biceps",
-    "forearm"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "تجديف واقفًا بقبضة ضيقة بوزن الجسم",
-    "en": "Bodyweight Standing Close-grip Row"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وركبتاك مثنيتان قليلاً.",
-     "مِل للأمام من الخصر مع إبقاء ظهرك مستقيماً وجذعك مشدوداً.",
-     "مدّ ذراعيك أمامك، ممسكاً البار أو المقبضين بقبضة ضيقة.",
-     "اسحب البار أو المقبضين نحو جسمك، وضمّ لوحي كتفيك.",
-     "توقف لحظة في أعلى الحركة، ثم أرخِ ببطء وعد إلى وضع البداية."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and knees slightly bent.",
-     "Bend forward at the waist, keeping your back straight and your core engaged.",
-     "Extend your arms straight in front of you, gripping the bar or handles with a close grip.",
-     "Pull the bar or handles towards your body, squeezing your shoulder blades together.",
-     "Pause for a moment at the top of the movement, then slowly release and return to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "znLogoF",
-   "slug": "barbell-pullover-to-press",
-   "art": "straight-arm-pulldown",
-   "primary": "back",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "بول أوفر مع ضغط بالبار",
-    "en": "Barbell Pullover to Press"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد مستوٍ ورأسك عند أحد طرفيه وقدماك على الأرض.",
-     "أمسك البار بقبضة علوية (كفاك بعيداً عنك) ومدّ ذراعيك فوق صدرك مباشرة.",
-     "مع إبقاء ذراعيك مستقيمتين، أنزل البار خلف رأسك في قوس حتى تشعر بتمدد في العضلة الظهرية العريضة.",
-     "توقف لحظة، ثم اعكس الحركة واضغط البار إلى وضع البداية فوق صدرك."
-    ],
-    "en": [
-     "Lie flat on a bench with your head at one end and your feet on the ground.",
-     "Hold the barbell with a pronated grip (palms facing away from you) and extend your arms straight above your chest.",
-     "Keeping your arms straight, lower the barbell behind your head in an arc-like motion until you feel a stretch in your lats.",
-     "Pause for a moment, then reverse the motion and press the barbell back to the starting position above your chest."
     ]
    }
   },
@@ -4148,44 +3629,6 @@
      "Lean forward from your hips while keeping your back straight and your core engaged.",
      "Pull the cable handle towards your chest by retracting your shoulder blades and bending your elbows.",
      "Squeeze your back muscles at the top of the movement, then slowly extend your arms back to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "xbkPfaw",
-   "slug": "bodyweight-standing-one-arm-row",
-   "art": "doorway-row",
-   "primary": "back",
-   "secondary": [
-    "biceps",
-    "forearm"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "تجديف واقفًا بذراع واحدة بوزن الجسم",
-    "en": "Bodyweight Standing One Arm Row"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وركبتاك مثنيتان قليلاً، وأمسك دمبل بيد واحدة.",
-     "مِل للأمام من الوركين مع إبقاء ظهرك مستقيماً وجذعك مشدوداً.",
-     "دع الدمبل يتدلى أمامك وذراعك ممدودة تماماً.",
-     "اسحب الدمبل نحو صدرك، مع إبقاء مرفقك قريباً من جسمك.",
-     "ضمّ لوحي كتفيك في أعلى الحركة.",
-     "أنزل الدمبل إلى وضع البداية.",
-     "بدّل الجانبين وكرر."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, knees slightly bent, and hold a dumbbell in one hand.",
-     "Bend forward at the hips, keeping your back straight and your core engaged.",
-     "Let the dumbbell hang straight down in front of you, with your arm fully extended.",
-     "Pull the dumbbell up towards your chest, keeping your elbow close to your body.",
-     "Squeeze your shoulder blades together at the top of the movement.",
-     "Lower the dumbbell back down to the starting position.",
-     "Switch sides and repeat."
     ]
    }
   },
@@ -4607,40 +4050,6 @@
    }
   },
   {
-   "id": "towel-row",
-   "slug": "towel-row",
-   "art": "towel-row",
-   "primary": "back",
-   "secondary": [
-    "biceps",
-    "abdomen"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "تجديف بالمنشفة",
-    "en": "Towel Row"
-   },
-   "steps": {
-    "ar": [
-     "لفّ منشفة حول عمود متين على ارتفاع الصدر.",
-     "أمسك طرفاً في كل يد وقدّم قدميك للأمام.",
-     "مِل للخلف وذراعاك مستقيمتان حتى تحمل المنشفة وزنك.",
-     "اسحب صدرك نحو العمود، دافعاً مرفقيك للخلف.",
-     "مدّ ذراعيك ببطء للعودة إلى وضع الميل."
-    ],
-    "en": [
-     "Loop a towel around a sturdy post at chest height.",
-     "Hold one end in each hand and walk your feet forward.",
-     "Lean back with straight arms until the towel takes your weight.",
-     "Pull your chest towards the post, driving your elbows back.",
-     "Straighten your arms slowly to return to the leaning position."
-    ]
-   }
-  },
-  {
    "id": "scapular-push-up",
    "slug": "scapular-push-up",
    "art": "scapular-push-up",
@@ -4671,39 +4080,6 @@
      "Let your chest sink as your shoulder blades squeeze together.",
      "Push the floor away to spread your shoulder blades apart.",
      "Move slowly and only travel a few centimetres each way."
-    ]
-   }
-  },
-  {
-   "id": "prone-t-raise",
-   "slug": "prone-t-raise",
-   "art": "prone-t-raise",
-   "primary": "back",
-   "secondary": [
-    "shoulders"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "رفع حرف تي منبطحًا",
-    "en": "Prone T Raise"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على وجهك على الأرض وذراعاك إلى الجانبين.",
-     "أرِح جبهتك برفق على الأرض.",
-     "ضمّ لوحي كتفيك وارفع ذراعيك عن الأرض.",
-     "أبقِ إبهاميك للأعلى ورقبتك مرتخية.",
-     "أنزل ذراعيك ببطء."
-    ],
-    "en": [
-     "Lie face down on the floor with your arms out to the sides.",
-     "Rest your forehead lightly on the ground.",
-     "Squeeze your shoulder blades and lift both arms off the floor.",
-     "Keep your thumbs pointing up and your neck relaxed.",
-     "Lower your arms slowly back down."
     ]
    }
   },
@@ -5011,40 +4387,6 @@
    }
   },
   {
-   "id": "leg-swings-stretch",
-   "slug": "leg-swings",
-   "art": "leg-swings-stretch",
-   "primary": "back",
-   "secondary": [
-    "glutes",
-    "hamstrings"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "hinge",
-   "aka": [],
-   "name": {
-    "ar": "أرجحة الساقين",
-    "en": "Leg Swings"
-   },
-   "steps": {
-    "ar": [
-     "قف بجانب حائط وأمسكه بيد واحدة.",
-     "أبقِ جذعك منتصباً ورجل الارتكاز ثابتة.",
-     "أرجح الرجل الحرة للأمام والخلف في قوس مرتخٍ.",
-     "دع المدى يزداد قليلاً مع كل أرجحة.",
-     "أكمل التكرارات وبدّل إلى الرجل الأخرى."
-    ],
-    "en": [
-     "Stand next to a wall and hold it with one hand.",
-     "Keep your torso upright and your standing leg steady.",
-     "Swing the free leg forward and back in a relaxed arc.",
-     "Let the range grow a little with each swing.",
-     "Finish the reps and swap to the other leg."
-    ]
-   }
-  },
-  {
    "id": "childs-pose",
    "slug": "childs-pose",
    "art": "childs-pose",
@@ -5148,73 +4490,6 @@
      "Hinge at the hips and pull both handles down past your thighs.",
      "Use your core and lats, not just your arms.",
      "Stand back up and reach overhead for the next pull."
-    ]
-   }
-  },
-  {
-   "id": "swimming",
-   "slug": "swim-bench",
-   "art": "swimming",
-   "primary": "back",
-   "secondary": [
-    "shoulders",
-    "triceps"
-   ],
-   "equipment": "Machine",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "مقعد السباحة",
-    "en": "Swim Bench"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على وجهك على مقعد السباحة وصدرك على الوسادة.",
-     "أمسك مقبضاً في كل يد وذراعاك ممتدتان للأمام.",
-     "اسحب ذراعاً للأسفل والخلف كأنك تسبح سباحة حرة.",
-     "دع تلك الذراع تعود للأمام بينما تسحب الأخرى.",
-     "اجعل الضربات طويلة وبدّل دون توقف."
-    ],
-    "en": [
-     "Lie face down on the swim bench with your chest on the pad.",
-     "Take a handle in each hand with your arms reaching forward.",
-     "Pull one arm down and back as if you were swimming front crawl.",
-     "Let that arm return forward as the other one pulls.",
-     "Keep the strokes long and alternate without pausing."
-    ]
-   }
-  },
-  {
-   "id": "9sgNE2O",
-   "slug": "barbell-decline-pullover",
-   "art": "dumbbell-fly",
-   "primary": "chest",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "press",
-   "aka": [],
-   "name": {
-    "ar": "بول أوفر منحدر بالبار",
-    "en": "Barbell Decline Pullover"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد منحدر ورأسك أخفض من وركيك وقدماك مثبّتتان.",
-     "أمسك البار بقبضة علوية (كفاك بعيداً عنك) ويداك أوسع قليلاً من عرض الكتفين.",
-     "مدّ ذراعيك فوق صدرك، مع ثني خفيف في المرفقين.",
-     "أنزل البار في قوس خلف رأسك، واشعر بتمدد في صدرك وكتفيك.",
-     "توقف لحظة، ثم أعد البار إلى وضع البداية بعكس الحركة."
-    ],
-    "en": [
-     "Lie down on a decline bench with your head lower than your hips and your feet secured.",
-     "Hold the barbell with a pronated grip (palms facing away from you) and your hands slightly wider than shoulder-width apart.",
-     "Extend your arms above your chest, keeping a slight bend in your elbows.",
-     "Lower the barbell in an arc motion behind your head, feeling a stretch in your chest and shoulders.",
-     "Pause for a moment, then return the barbell to the starting position by reversing the motion."
     ]
    }
   },
@@ -5353,43 +4628,6 @@
    }
   },
   {
-   "id": "PSlvNMs",
-   "slug": "weighted-drop-push-up",
-   "art": "weighted-push-up",
-   "primary": "chest",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Weighted",
-   "level": "Intermediate",
-   "tips": "pushup",
-   "aka": [],
-   "name": {
-    "ar": "ضغط أرضي بالسقوط مرجّح",
-    "en": "Weighted Drop Push Up"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ بوضعية البلانك العالي ويداك أوسع قليلاً من عرض الكتفين وقدماك متلاصقتان.",
-     "أنزل صدرك نحو الأرض، مع إبقاء مرفقيك قريبين من جسمك.",
-     "عندما يصبح صدرك فوق الأرض مباشرة، ادفع نفسك بانفجار وارفع يديك عن الأرض.",
-     "أثناء الدفع، حرّك يديك بسرعة إلى الخارج وقليلاً للأمام، ودع جسمك يهبط نحو الأرض.",
-     "استقبل جسمك بيديك في الوضع الأوسع وأنزل صدرك نحو الأرض فوراً.",
-     "كرر حركة الضغط، وانزل لتستقبل جسمك بيديك في الوضع الأضيق.",
-     "استمر في التبديل بين وضعي اليدين الواسع والضيق."
-    ],
-    "en": [
-     "Start in a high plank position with your hands slightly wider than shoulder-width apart and your feet together.",
-     "Lower your chest towards the ground, keeping your elbows close to your body.",
-     "Once your chest is just above the ground, explosively push yourself up, lifting your hands off the ground.",
-     "As you push up, quickly move your hands out to the sides and slightly forward, allowing your body to drop down towards the ground.",
-     "Catch yourself with your hands in the wider position and immediately lower your chest towards the ground again.",
-     "Repeat the push-up motion, dropping down and catching yourself with your hands in the narrower position.",
-     "Keep alternating between the wider and narrower hand positions."
-    ]
-   }
-  },
-  {
    "id": "hl8DUh8",
    "slug": "barbell-decline-wide-grip-press",
    "art": "decline-bench-press",
@@ -5417,37 +4655,6 @@
      "Grasp the barbell with a wide grip, slightly wider than shoulder-width apart.",
      "Lower the barbell to your chest, keeping your elbows out to the sides.",
      "Push the barbell back up to the starting position, fully extending your arms."
-    ]
-   }
-  },
-  {
-   "id": "vi8EhoE",
-   "slug": "dumbbell-around-pullover",
-   "art": "dumbbell-fly",
-   "primary": "chest",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "press",
-   "aka": [],
-   "name": {
-    "ar": "بول أوفر دائري بالدمبل",
-    "en": "Dumbbell Around Pullover"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد مستوٍ ورأسك عند أحد طرفيه وقدماك ثابتتان على الأرض.",
-     "أمسك دمبل بكلتا يديك ومدّ ذراعيك فوق صدرك مباشرة.",
-     "مع إبقاء ذراعيك مستقيمتين، أنزل الدمبل ببطء خلف رأسك في قوس.",
-     "توقف لحظة في الأسفل، ثم ارفع الدمبل إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on a bench with your head at one end and your feet firmly on the ground.",
-     "Hold a dumbbell with both hands and extend your arms straight above your chest.",
-     "Keeping your arms straight, slowly lower the dumbbell behind your head in an arc motion.",
-     "Pause for a moment at the bottom, then raise the dumbbell back to the starting position."
     ]
    }
   },
@@ -5514,39 +4721,6 @@
      "Position yourself between parallel bars with your arms fully extended and your body straight.",
      "Lower your body by bending your elbows until your upper arms are parallel to the ground.",
      "Pause for a moment, then push yourself back up to the starting position by straightening your arms."
-    ]
-   }
-  },
-  {
-   "id": "33AzZeV",
-   "slug": "barbell-front-raise-and-pullover",
-   "art": "front-raise",
-   "primary": "chest",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Barbell",
-   "level": "Beginner",
-   "tips": "raise",
-   "aka": [],
-   "name": {
-    "ar": "رفع أمامي وبول أوفر بالبار",
-    "en": "Barbell Front Raise and Pullover"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وأمسك البار بقبضة علوية وكفاك للأسفل.",
-     "أبقِ ذراعيك مستقيمتين وارفع البار أمامك حتى يصل إلى مستوى الكتفين.",
-     "توقف لحظة في الأعلى، ثم أنزل البار ببطء إلى وضع البداية.",
-     "بعد ذلك، أنزل البار خلف رأسك مع إبقاء ذراعيك مستقيمتين.",
-     "توقف لحظة في الأسفل، ثم ارفع البار إلى وضع البداية."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and hold a barbell with an overhand grip, palms facing down.",
-     "Keep your arms straight and raise the barbell in front of you until it reaches shoulder height.",
-     "Pause for a moment at the top, then slowly lower the barbell back down to the starting position.",
-     "Next, lower the barbell behind your head, keeping your arms straight.",
-     "Pause for a moment at the bottom, then raise the barbell back up to the starting position."
     ]
    }
   },
@@ -6014,41 +5188,6 @@
    }
   },
   {
-   "id": "CMAxnsG",
-   "slug": "clock-push-up",
-   "art": "push-up",
-   "primary": "chest",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "pushup",
-   "aka": [],
-   "name": {
-    "ar": "ضغط أرضي كعقارب الساعة",
-    "en": "Clock Push-up"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ بوضعية البلانك العالي ويداك تحت كتفيك مباشرة وجسمك في خط مستقيم.",
-     "أنزل جسمك نحو الأرض بثني مرفقيك، وأبقِهما قريبين من جانبيك.",
-     "أثناء النزول، أدر جسمك إلى اليسار ومدّ ذراعك اليسرى إلى الجانب.",
-     "ادفع إلى وضع البداية وأنت تدير جسمك إلى المنتصف.",
-     "كرر الضغط، وأدر جسمك هذه المرة إلى اليمين ومدّ ذراعك اليمنى إلى الجانب.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Start in a high plank position with your hands directly under your shoulders and your body in a straight line.",
-     "Lower your body towards the ground by bending your elbows, keeping them close to your sides.",
-     "As you lower, rotate your body to the left, extending your left arm straight out to the side.",
-     "Push back up to the starting position, while rotating your body to the center.",
-     "Repeat the push-up, this time rotating your body to the right and extending your right arm out to the side.",
-     "Keep alternating sides."
-    ]
-   }
-  },
-  {
    "id": "JsKq9so",
    "slug": "barbell-wide-bench-press",
    "art": "bench-press",
@@ -6460,40 +5599,6 @@
    }
   },
   {
-   "id": "seal-jack",
-   "slug": "seal-jack",
-   "art": "seal-jack",
-   "primary": "chest",
-   "secondary": [
-    "shoulders",
-    "quads"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "press",
-   "aka": [],
-   "name": {
-    "ar": "قفز الفقمة",
-    "en": "Seal Jack"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك متلاصقتان وذراعاك ممدودتان إلى الجانبين.",
-     "اقفز مباعداً قدميك وأنت تصفّق بيديك أمام صدرك.",
-     "افتح ذراعيك من جديد وأنت تقفز لتضم قدميك.",
-     "أبقِ ذراعيك بمستوى الكتفين طوال الوقت.",
-     "كرر بإيقاع ثابت."
-    ],
-    "en": [
-     "Stand with your feet together and your arms straight out to the sides.",
-     "Jump your feet apart while you clap your hands in front of your chest.",
-     "Open your arms wide again as you jump your feet back together.",
-     "Keep your arms at shoulder height the whole time.",
-     "Repeat at a steady pace."
-    ]
-   }
-  },
-  {
    "id": "doorway-chest-stretch",
    "slug": "doorway-chest-stretch",
    "art": "doorway-chest-stretch",
@@ -6689,46 +5794,6 @@
    }
   },
   {
-   "id": "xHKN2s8",
-   "slug": "barbell-one-arm-snatch",
-   "art": "kettlebell-swing",
-   "primary": "shoulders",
-   "secondary": [
-    "trapezius",
-    "forearm"
-   ],
-   "equipment": "Barbell",
-   "level": "Advanced",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "سناتش بذراع واحدة بالبار",
-    "en": "Barbell One Arm Snatch"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وأصابعهما للخارج قليلاً.",
-     "أمسك البار بقبضة علوية ويداك أوسع قليلاً من عرض الكتفين.",
-     "اثنِ ركبتيك واخفض وركيك إلى وضع القرفصاء، مع إبقاء ظهرك مستقيماً وصدرك مرفوعاً.",
-     "مدّ وركيك وركبتيك وكاحليك بانفجار، دافعاً البار للأعلى.",
-     "عندما يصل البار إلى مستوى الصدر، اسحبه للأعلى بذراعك وأبقِه قريباً من جسمك.",
-     "أدر مرفقك تحت البار ومدّ ذراعك تماماً فوق رأسك حتى يُقفل المرفق.",
-     "أنزل البار إلى وضع البداية بتحكم.",
-     "بدّل الذراعين وكرر."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, toes pointing slightly outwards.",
-     "Hold the barbell with an overhand grip, hands slightly wider than shoulder-width apart.",
-     "Bend your knees and lower your hips into a squat position, keeping your back straight and chest up.",
-     "Explosively extend your hips, knees, and ankles, driving the barbell upwards.",
-     "As the barbell reaches chest level, pull it upwards with your arm, keeping it close to your body.",
-     "Rotate your elbow under the barbell and extend your arm fully overhead, locking out your elbow.",
-     "Lower the barbell back down to the starting position in a controlled manner.",
-     "Switch arms and repeat."
-    ]
-   }
-  },
-  {
    "id": "aqvSOQE",
    "slug": "cable-cross-over-revers-fly",
    "art": "cable-rear-delt-fly",
@@ -6790,37 +5855,6 @@
      "Grasp the handles with an overhand grip and position your hands at shoulder level.",
      "Push the handles upward until your arms are fully extended, but do not lock your elbows.",
      "Pause for a moment at the top, then slowly lower the handles back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "7uFJuXp",
-   "slug": "weighted-kneeling-step-with-swing",
-   "art": "kettlebell-swing",
-   "primary": "shoulders",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Weighted",
-   "level": "Intermediate",
-   "tips": "hinge",
-   "aka": [],
-   "name": {
-    "ar": "خطوة على الركبتين مع أرجحة مرجّحة",
-    "en": "Weighted Kneeling Step with Swing"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ بوضع الركوع وركبتاك بعرض الوركين وظهرك مستقيم.",
-     "أمسك وزناً في كل يد وذراعاك ممدودتان للأسفل أمامك.",
-     "شدّ جذعك وأرجح الوزنين للأعلى وفوق رأسك، مع إبقاء ذراعيك مستقيمتين.",
-     "أنزل الوزنين إلى وضع البداية."
-    ],
-    "en": [
-     "Start in a kneeling position with your knees hip-width apart and your back straight.",
-     "Hold a weight in each hand, with your arms extended straight down in front of you.",
-     "Engage your core and swing the weights up and overhead, keeping your arms straight.",
-     "Lower the weights back down to the starting position."
     ]
    }
   },
@@ -6957,40 +5991,6 @@
    }
   },
   {
-   "id": "VLYXo8S",
-   "slug": "weighted-round-arm",
-   "art": "arm-circles",
-   "primary": "shoulders",
-   "secondary": [
-    "triceps",
-    "back"
-   ],
-   "equipment": "Weighted",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "تدوير الذراع المرجّح",
-    "en": "Weighted Round Arm"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وأمسك دمبل في كل يد.",
-     "اثنِ ركبتيك قليلاً ومِل للأمام من الوركين مع إبقاء ظهرك مستقيماً.",
-     "ارفع ذراعيك إلى الجانبين، مع ثني خفيف في المرفقين.",
-     "واصل رفع ذراعيك حتى توازيا الأرض.",
-     "توقف لحظة في الأعلى، ثم أنزل ذراعيك ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and hold a dumbbell in each hand.",
-     "Bend your knees slightly and hinge forward at the hips, keeping your back straight.",
-     "Raise your arms out to the sides, keeping a slight bend in your elbows.",
-     "Continue lifting your arms until they are parallel to the ground.",
-     "Pause for a moment at the top, then slowly lower your arms back down to the starting position."
-    ]
-   }
-  },
-  {
    "id": "S9zHIvU",
    "slug": "barbell-rear-delt-row",
    "art": "barbell-row",
@@ -7020,38 +6020,6 @@
      "Bend forward at the hips, keeping your back straight and chest up.",
      "Pull the barbell towards your chest, squeezing your shoulder blades together.",
      "Pause for a moment at the top, then slowly lower the barbell back to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "QfAKy1G",
-   "slug": "dumbbell-cuban-press",
-   "art": "arnold-press",
-   "primary": "shoulders",
-   "secondary": [
-    "triceps",
-    "back"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "overhead",
-   "aka": [],
-   "name": {
-    "ar": "ضغط كوبي بالدمبل",
-    "en": "Dumbbell Cuban Press"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين ومعك دمبل في كل يد على ارتفاع الكتفين وكفاك للأسفل.",
-     "مع إبقاء جذعك مشدوداً ومرفقيك مثنيين قليلاً، اضغط الدمبلين للأعلى وفوق رأسك حتى تمتد ذراعاك تماماً.",
-     "أدر رسغيك حتى يصبح كفاك للأمام.",
-     "أنزل الدمبلين ببطء إلى وضع البداية، مع إعادة رسغيك إلى وضعهما الأول."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, holding a dumbbell in each hand at shoulder height with your palms facing down.",
-     "Keeping your core engaged and your elbows slightly bent, press the dumbbells up and overhead until your arms are fully extended.",
-     "Rotate your wrists so that your palms are facing forward.",
-     "Slowly lower the dumbbells back to the starting position, rotating your wrists back to the starting position as you do so."
     ]
    }
   },
@@ -7260,39 +6228,6 @@
    }
   },
   {
-   "id": "G61cXLk",
-   "slug": "cable-kneeling-rear-delt-row-with-rope",
-   "art": "cable-rear-delt-fly",
-   "primary": "shoulders",
-   "secondary": [
-    "biceps"
-   ],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "raise",
-   "aka": [],
-   "name": {
-    "ar": "تجديف للدالية الخلفية على الركبتين بالكابل (بالحبل)",
-    "en": "Cable Kneeling Rear Delt Row (With Rope)"
-   },
-   "steps": {
-    "ar": [
-     "ثبّت مقبض الحبل على بكرة سفلية واركع مواجهاً الجهاز.",
-     "أمسك الحبل بقبضة محايدة (الكفان متقابلان) ومدّ ذراعيك تماماً أمامك.",
-     "مع إبقاء ظهرك مستقيماً وجذعك مشدوداً، اسحب الحبل نحو جسمك بضم لوحي كتفيك.",
-     "ضمّ لوحي كتفيك في نهاية الحركة واثبت لحظة.",
-     "خفف الشد ببطء وعد إلى وضع البداية."
-    ],
-    "en": [
-     "Attach a rope handle to a low cable pulley and kneel down facing the machine.",
-     "Grasp the rope with a neutral grip (palms facing each other) and extend your arms fully in front of you.",
-     "Keeping your back straight and core engaged, pull the rope towards your body by retracting your shoulder blades.",
-     "Squeeze your shoulder blades together at the end of the movement and hold for a brief pause.",
-     "Slowly release the tension and return to the starting position."
-    ]
-   }
-  },
-  {
    "id": "903mzG8",
    "slug": "smith-shoulder-press",
    "art": "machine-shoulder-press",
@@ -7463,43 +6398,6 @@
      "Lean back on the bench and raise the dumbbells to shoulder height, palms facing forward.",
      "Keeping your back against the bench, exhale and raise the dumbbells above your head, fully extending your arms.",
      "Pause for a moment at the top, then inhale and slowly lower the dumbbells back to shoulder height."
-    ]
-   }
-  },
-  {
-   "id": "yUdIGNs",
-   "slug": "cable-rear-delt-row-stirrups",
-   "art": "cable-rear-delt-fly",
-   "primary": "shoulders",
-   "secondary": [
-    "biceps"
-   ],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "raise",
-   "aka": [],
-   "name": {
-    "ar": "تجديف للدالية الخلفية بالكابل (بمقابض الركاب)",
-    "en": "Cable Rear Delt Row (Stirrups)"
-   },
-   "steps": {
-    "ar": [
-     "ثبّت مقبض الركاب على بكرة سفلية وقف مواجهاً الجهاز.",
-     "أمسك المقبض بيدك اليسرى وارجع بقدمك اليمنى خطوة، مائلاً بجسمك قليلاً.",
-     "اثنِ ركبتيك قليلاً ومِل للأمام من الوركين، مع إبقاء ظهرك مستقيماً وجذعك مشدوداً.",
-     "وذراعك اليسرى ممدودة وكفك للأسفل، اسحب المقبض نحو صدرك بضم لوح كتفك.",
-     "توقف لحظة في أعلى الحركة واعصر لوح كتفك.",
-     "أعد المقبض ببطء إلى وضع البداية.",
-     "بدّل الجانبين وكرر التمرين بذراعك اليمنى."
-    ],
-    "en": [
-     "Attach a stirrup handle to a low cable pulley and stand facing the machine.",
-     "Grasp the handle with your left hand and take a step back with your right foot, positioning your body at a slight angle.",
-     "Bend your knees slightly and hinge forward at the hips, keeping your back straight and your core engaged.",
-     "With your left arm extended and your palm facing down, pull the handle towards your chest by retracting your shoulder blade.",
-     "Pause for a moment at the top of the movement, squeezing your shoulder blade.",
-     "Slowly release the handle back to the starting position.",
-     "Switch sides and repeat the exercise with your right arm."
     ]
    }
   },
@@ -7849,204 +6747,6 @@
    }
   },
   {
-   "id": "xi0yckC",
-   "slug": "barbell-incline-shoulder-raise",
-   "art": "shrug",
-   "primary": "abdomen",
-   "secondary": [],
-   "equipment": "Barbell",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "رفع الكتف المائل بالبار",
-    "en": "Barbell Incline Shoulder Raise"
-   },
-   "steps": {
-    "ar": [
-     "اضبط مقعداً مائلاً بزاوية 45°.",
-     "اجلس على المقعد وظهرك على الوسادة وقدماك مسطّحتان على الأرض.",
-     "أمسك البار بقبضة علوية أوسع قليلاً من عرض الكتفين.",
-     "ارفع البار إلى ارتفاع الكتفين مع إبقاء مرفقيك مثنيين قليلاً.",
-     "ارفع البار ببطء فوق رأسك ومدّ ذراعيك تماماً.",
-     "توقف لحظة في الأعلى، ثم أنزل البار ببطء إلى ارتفاع الكتفين."
-    ],
-    "en": [
-     "Set up an incline bench at a 45-degree angle.",
-     "Sit on the bench with your back against the pad and feet flat on the ground.",
-     "Hold a barbell with an overhand grip, slightly wider than shoulder-width apart.",
-     "Lift the barbell up to shoulder height, keeping your elbows slightly bent.",
-     "Slowly raise the barbell overhead, extending your arms fully.",
-     "Pause for a moment at the top, then slowly lower the barbell back to shoulder height."
-    ]
-   }
-  },
-  {
-   "id": "6e2DcYX",
-   "slug": "dumbbell-incline-shoulder-raise",
-   "art": "dumbbell-shrug",
-   "primary": "abdomen",
-   "secondary": [],
-   "equipment": "Dumbbell",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "رفع الكتف المائل بالدمبل",
-    "en": "Dumbbell Incline Shoulder Raise"
-   },
-   "steps": {
-    "ar": [
-     "اضبط مقعداً مائلاً بزاوية 45° واجلس عليه ومعك دمبل في كل يد وكفاك للأسفل.",
-     "أرِح الدمبلين على فخذيك ومِل للخلف على المقعد.",
-     "استعن بفخذيك لرفع الدمبلين إلى ارتفاع الكتفين، ثم أدر رسغيك حتى يصبح كفاك للأمام.",
-     "ازفر وارفع الدمبلين ببطء فوق رأسك، مع ثني خفيف في المرفقين.",
-     "توقف لحظة في الأعلى، ثم استنشق وأنزل الدمبلين ببطء إلى ارتفاع الكتفين."
-    ],
-    "en": [
-     "Set an incline bench to a 45-degree angle and sit on it with a dumbbell in each hand, palms facing down.",
-     "Rest the dumbbells on your thighs and lean back onto the bench.",
-     "Use your thighs to help raise the dumbbells to shoulder height, then rotate your wrists so that your palms are facing forward.",
-     "Exhale and slowly raise the dumbbells above your head, keeping a slight bend in your elbows.",
-     "Pause for a moment at the top, then inhale and slowly lower the dumbbells back to shoulder height."
-    ]
-   }
-  },
-  {
-   "id": "MvQPqVW",
-   "slug": "cable-judo-flip",
-   "art": "cable-woodchop",
-   "primary": "abdomen",
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "رمية الجودو بالكابل",
-    "en": "Cable Judo Flip"
-   },
-   "steps": {
-    "ar": [
-     "قف مواجهاً جهاز الكابل وقدماك بعرض الكتفين.",
-     "أمسك مقبض الكابل بكلتا يديك عند مستوى الصدر وكفاك للأسفل.",
-     "شدّ جذعك وأدر جذعك إلى اليمين، ساحباً الكابل عبر جسمك.",
-     "أثناء الدوران، أدر قدمك الخلفية على مشطها ودع وركيك يدوران طبيعياً.",
-     "مدّ ذراعيك تماماً وأنهِ الحركة بقلب مقبض الكابل فوق كتفك.",
-     "عد إلى وضع البداية بعكس الحركة، وأدر جذعك إلى المنتصف.",
-     "كرر الحركة على الجانب المقابل.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Stand facing the cable machine with your feet shoulder-width apart.",
-     "Hold the cable handle with both hands at chest level, palms facing down.",
-     "Engage your core and rotate your torso to the right, pulling the cable across your body.",
-     "As you rotate, pivot your back foot and allow your hips to rotate naturally.",
-     "Extend your arms fully and finish the movement by flipping the cable handle over your shoulder.",
-     "Return to the starting position by reversing the movement, rotating your torso back to the center.",
-     "Repeat the movement on the opposite side.",
-     "Keep alternating sides."
-    ]
-   }
-  },
-  {
-   "id": "CqhoytW",
-   "slug": "smith-hip-raise",
-   "art": "smith-machine-hip-thrust",
-   "primary": "abdomen",
-   "secondary": [
-    "glutes",
-    "hamstrings"
-   ],
-   "equipment": "Machine",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "رفع الورك على جهاز سميث",
-    "en": "Smith Hip Raise"
-   },
-   "steps": {
-    "ar": [
-     "اتخذ وضعك على جهاز سميث وظهرك على الوسادة وقدماك بعرض الكتفين.",
-     "ضع يديك على البار، أوسع قليلاً من عرض الكتفين.",
-     "شدّ جذعك وألويتك، ثم ادفع بكعبيك لرفع وركيك عن الأرض.",
-     "واصل الرفع حتى يشكّل جسمك خطاً مستقيماً من ركبتيك إلى كتفيك.",
-     "اثبت لحظة في الأعلى، ثم أنزل وركيك ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Position yourself on the smith machine with your back against the pad and your feet shoulder-width apart.",
-     "Place your hands on the barbell, slightly wider than shoulder-width apart.",
-     "Engage your core and glutes, then push through your heels to raise your hips off the ground.",
-     "Continue lifting until your body forms a straight line from your knees to your shoulders.",
-     "Hold for a moment at the top, then slowly lower your hips back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "2gPfomN",
-   "slug": "three-quarter-sit-up",
-   "art": "crunch",
-   "primary": "abdomen",
-   "secondary": [],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "core",
-   "aka": [
-    "Sit-up",
-    "Sit Up (Bodyweight)"
-   ],
-   "name": {
-    "ar": "سيت أب 3/4",
-    "en": "3/4 Sit-up"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على ظهرك وركبتاك مثنيتان وقدماك مسطّحتان على الأرض.",
-     "ضع يديك خلف رأسك ومرفقاك للخارج.",
-     "مع شدّ بطنك، ارفع جزءك العلوي ببطء عن الأرض، ملتفاً للأمام حتى يصبح جذعك بزاوية 45°.",
-     "توقف لحظة في الأعلى، ثم أنزل جزءك العلوي ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on your back with your knees bent and feet flat on the ground.",
-     "Place your hands behind your head with your elbows pointing outwards.",
-     "Engaging your abs, slowly lift your upper body off the ground, curling forward until your torso is at a 45-degree angle.",
-     "Pause for a moment at the top, then slowly lower your upper body back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "wnEscH8",
-   "slug": "barbell-press-sit-up",
-   "art": "decline-sit-up",
-   "primary": "abdomen",
-   "secondary": [],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "سيت أب مع الضغط بالبار",
-    "en": "Barbell Press Sit-up"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على ظهرك على فرشة وركبتاك مثنيتان وقدماك مسطّحتان على الأرض.",
-     "أمسك البار بقبضة علوية وأرِحه على صدرك.",
-     "مع شدّ بطنك، ارفع جزءك العلوي ببطء عن الأرض، ملتفاً للأمام حتى يصبح جذعك بزاوية 45°.",
-     "توقف لحظة في الأعلى، ثم أنزل جزءك العلوي ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on your back on a mat with your knees bent and feet flat on the ground.",
-     "Hold the barbell with an overhand grip, resting it on your chest.",
-     "Engaging your abs, slowly lift your upper body off the ground, curling forward until your torso is at a 45-degree angle.",
-     "Pause for a moment at the top, then slowly lower your upper body back down to the starting position."
-    ]
-   }
-  },
-  {
    "id": "IpONWYv",
    "slug": "dumbbell-side-bend",
    "art": "dumbbell-side-bend",
@@ -8108,72 +6808,6 @@
      "Hold the rope handle with both hands and place it behind your head, keeping your elbows out to the sides.",
      "Keeping your hips stationary, flex your waist and crunch your torso down towards your thighs.",
      "Pause for a moment at the bottom, then slowly return to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "ayAHcEm",
-   "slug": "smith-incline-shoulder-raises",
-   "art": "shrug",
-   "primary": "abdomen",
-   "secondary": [],
-   "equipment": "Machine",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "رفع الكتف المائل على جهاز سميث",
-    "en": "Smith Incline Shoulder Raises"
-   },
-   "steps": {
-    "ar": [
-     "اضبط جهاز سميث على وضع المقعد المائل.",
-     "قف مواجهاً الجهاز وقدماك بعرض الكتفين.",
-     "أمسك البار بقبضة علوية أوسع قليلاً من عرض الكتفين.",
-     "أبقِ ظهرك مستقيماً وجذعك مشدوداً.",
-     "ارفع البار نحو السقف، وقُد بمرفقيك.",
-     "توقف لحظة في الأعلى، ثم أنزل البار ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Adjust the smith machine to an incline position.",
-     "Stand facing the machine with your feet shoulder-width apart.",
-     "Grasp the bar with an overhand grip, slightly wider than shoulder-width apart.",
-     "Keep your back straight and core engaged.",
-     "Raise the barbell up towards the ceiling, leading with your elbows.",
-     "Pause for a moment at the top, then slowly lower the barbell back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "Hy9D21L",
-   "slug": "45-side-bend",
-   "art": "dumbbell-side-bend",
-   "primary": "abdomen",
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "ثني جانبي 45°",
-    "en": "45° Side Bend"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وذراعاك ممدودتان للأسفل بجانبيك.",
-     "مع إبقاء ظهرك مستقيماً وجذعك مشدوداً، مِل بجذعك ببطء إلى جانب، وأنزل يدك نحو ركبتك.",
-     "توقف لحظة في الأسفل، ثم عد ببطء إلى وضع البداية.",
-     "كرر على الجانب الآخر.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and your arms extended straight down by your sides.",
-     "Keeping your back straight and your core engaged, slowly bend your torso to one side, lowering your hand towards your knee.",
-     "Pause for a moment at the bottom, then slowly return to the starting position.",
-     "Repeat on the other side.",
-     "Keep alternating sides."
     ]
    }
   },
@@ -8334,74 +6968,6 @@
    }
   },
   {
-   "id": "Gxg9lDc",
-   "slug": "barbell-rollerout-from-bench",
-   "art": "ab-wheel",
-   "primary": "abdomen",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "دحرجة بالبار من المقعد",
-    "en": "Barbell Rollerout from Bench"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ راكعاً على الأرض والبار موضوع على مقعد أمامك.",
-     "أمسك البار بقبضة علوية أوسع قليلاً من عرض الكتفين.",
-     "مع إبقاء جذعك مشدوداً وظهرك مستقيماً، دحرج البار ببطء للأمام، مادّاً ذراعيك أمامك.",
-     "واصل دحرجة البار للأمام حتى يتمدد جسمك تماماً وتصبح ذراعاك فوق رأسك.",
-     "توقف لحظة عند المدّ الكامل، ثم دحرج البار ببطء نحو جسمك عائداً إلى وضع البداية."
-    ],
-    "en": [
-     "Start by kneeling on the floor with a barbell placed on a bench in front of you.",
-     "Grasp the barbell with an overhand grip, slightly wider than shoulder-width apart.",
-     "Keeping your core engaged and your back straight, slowly roll the barbell forward, extending your arms in front of you.",
-     "Continue rolling the barbell forward until your body is fully extended and your arms are overhead.",
-     "Pause for a moment at the fully extended position, then slowly roll the barbell back towards your body, returning to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "d9Xaxq6",
-   "slug": "cable-russian-twists-on-stability-ball",
-   "art": "russian-twist",
-   "primary": "abdomen",
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "لف روسي بالكابل (على كرة التوازن)",
-    "en": "Cable Russian Twists (On Stability Ball)"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على كرة التوازن وقدماك مسطّحتان على الأرض وركبتاك بزاوية 90°.",
-     "أمسك مقبض الكابل بكلتا يديك ومدّ ذراعيك أمامك.",
-     "مِل للخلف قليلاً مع إبقاء ظهرك مستقيماً وجذعك مشدوداً.",
-     "أدر جذعك إلى اليمين، مقرّباً مقبض الكابل من وركك الأيمن.",
-     "توقف لحظة، ثم أدر جذعك إلى اليسار، مقرّباً مقبض الكابل من وركك الأيسر.",
-     "استمر في تبديل اللفّ."
-    ],
-    "en": [
-     "Sit on a stability ball with your feet flat on the ground and your knees bent at a 90-degree angle.",
-     "Hold the cable handle with both hands and extend your arms straight out in front of you.",
-     "Lean back slightly while keeping your back straight and your core engaged.",
-     "Twist your torso to the right, bringing the cable handle towards your right hip.",
-     "Pause for a moment, then twist your torso to the left, bringing the cable handle towards your left hip.",
-     "Keep alternating twists."
-    ]
-   }
-  },
-  {
    "id": "uWpxD4v",
    "slug": "arm-slingers-hanging-bent-knee-legs",
    "art": "hanging-knee-raise",
@@ -8425,72 +6991,6 @@
      "Hang from a pull-up bar with your arms fully extended and your knees bent at a 90-degree angle.",
      "Engage your core and lift your knees towards your chest, bringing them as close to your elbows as possible.",
      "Slowly lower your legs back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "xmM75XG",
-   "slug": "weighted-overhead-crunch-on-stability-ball",
-   "art": "weighted-crunch",
-   "primary": "abdomen",
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": "Weighted",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "كرانش فوق الرأس مرجّح (على كرة التوازن)",
-    "en": "Weighted Overhead Crunch (On Stability Ball)"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على كرة التوازن وقدماك مسطّحتان على الأرض وركبتاك بزاوية 90°.",
-     "أمسك قرص وزن أو دمبل بكلتا يديك ومدّ ذراعيك فوق رأسك.",
-     "شدّ بطنك ولفّ جذعك ببطء للأمام، مقرّباً صدرك من ركبتيك.",
-     "توقف لحظة في الأعلى، ثم أعد جذعك ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Sit on a stability ball with your feet flat on the ground and your knees bent at a 90-degree angle.",
-     "Hold a weight plate or dumbbell with both hands and extend your arms overhead.",
-     "Engage your abs and slowly curl your torso forward, bringing your chest towards your knees.",
-     "Pause for a moment at the top, then slowly lower your torso back to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "dFSNDOA",
-   "slug": "barbell-seated-twist",
-   "art": "russian-twist",
-   "primary": "abdomen",
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "لف جالسًا بالبار",
-    "en": "Barbell Seated Twist"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على مقعد مستوٍ وقدماك مسطّحتان على الأرض وركبتاك مثنيتان.",
-     "أمسك البار بكلتا يديك أمام صدرك، مع إبقاء مرفقيك مثنيين قليلاً.",
-     "شدّ جذعك وأدر جذعك ببطء إلى جانب، مع إبقاء ظهرك مستقيماً.",
-     "توقف لحظة في نهاية اللفّ، ثم عد ببطء إلى وضع البداية.",
-     "كرر اللفّ إلى الجانب الآخر.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Sit on a flat bench with your feet flat on the ground and your knees bent.",
-     "Hold a barbell with both hands in front of your chest, keeping your elbows slightly bent.",
-     "Engage your core and slowly twist your torso to one side, keeping your back straight.",
-     "Pause for a moment at the end of the twist, then slowly rotate back to the starting position.",
-     "Repeat the twist to the other side.",
-     "Keep alternating sides."
     ]
    }
   },
@@ -8590,134 +7090,6 @@
    }
   },
   {
-   "id": "UEjSrKI",
-   "slug": "cable-seated-twist",
-   "art": "cable-woodchop",
-   "primary": "abdomen",
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "لف جالسًا بالكابل",
-    "en": "Cable Seated Twist"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على جهاز الكابل وقدماك مسطّحتان على الأرض وركبتاك مثنيتان قليلاً.",
-     "أمسك مقبض الكابل بكلتا يديك ومدّ ذراعيك أمامك.",
-     "مع إبقاء جذعك مشدوداً، أدر جذعك ببطء إلى جانب، ساحباً الكابل عبر جسمك.",
-     "توقف لحظة في نهاية المدى، ثم عد ببطء إلى وضع البداية.",
-     "كرر على الجانب الآخر.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Sit on a cable machine with your feet flat on the ground and your knees slightly bent.",
-     "Hold the cable handle with both hands and extend your arms straight in front of you.",
-     "Keeping your core engaged, slowly rotate your torso to one side, pulling the cable across your body.",
-     "Pause for a moment at the end of the range of motion, then slowly rotate back to the starting position.",
-     "Repeat on the other side.",
-     "Keep alternating sides."
-    ]
-   }
-  },
-  {
-   "id": "NAkmgdx",
-   "slug": "arms-overhead-full-sit-up",
-   "art": "crunch",
-   "primary": "abdomen",
-   "secondary": [],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "سيت أب كامل والذراعان فوق الرأس",
-    "en": "Arms Overhead Full Sit-up"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على ظهرك وركبتاك مثنيتان وقدماك مسطّحتان على الأرض.",
-     "مدّ ذراعيك فوق رأسك وأبقِهما مستقيمتين.",
-     "مع شدّ بطنك، ارفع جزءك العلوي ببطء عن الأرض، ملتفاً للأمام حتى ينتصب جذعك.",
-     "توقف لحظة في الأعلى، ثم أنزل جزءك العلوي ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on your back with your knees bent and feet flat on the ground.",
-     "Extend your arms overhead, keeping them straight.",
-     "Engaging your abs, slowly lift your upper body off the ground, curling forward until your torso is upright.",
-     "Pause for a moment at the top, then slowly lower your upper body back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "s34Y4LR",
-   "slug": "weighted-seated-twist-on-stability-ball",
-   "art": "weighted-russian-twist",
-   "primary": "abdomen",
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": "Weighted",
-   "level": "Intermediate",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "لف جالسًا مرجّح (على كرة التوازن)",
-    "en": "Weighted Seated Twist (On Stability Ball)"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على كرة التوازن وقدماك مسطّحتان على الأرض وركبتاك بزاوية 90°.",
-     "أمسك قرص وزن أو دمبل بكلتا يديك قريباً من صدرك.",
-     "شدّ جذعك وأدر جذعك ببطء إلى جانب، مع إبقاء وركيك ثابتين.",
-     "توقف لحظة في نهاية الدوران، ثم عد ببطء إلى وضع البداية.",
-     "كرر الدوران إلى الجانب الآخر.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Sit on a stability ball with your feet flat on the ground and your knees bent at a 90-degree angle.",
-     "Hold a weight plate or dumbbell with both hands close to your chest.",
-     "Engage your core and slowly rotate your torso to one side, keeping your hips stable.",
-     "Pause for a moment at the end of the rotation, then slowly return to the starting position.",
-     "Repeat the rotation to the other side.",
-     "Keep alternating sides."
-    ]
-   }
-  },
-  {
-   "id": "G7xoEzr",
-   "slug": "barbell-seated-alternate-leg-raise",
-   "art": "seated-knee-tuck",
-   "primary": "abdomen",
-   "secondary": [],
-   "equipment": "Barbell",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "رفع الساقين بالتناوب جالسًا بالبار",
-    "en": "Barbell Seated Alternate Leg Raise"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على مقعد وظهرك مستقيم وأمسك البار على فخذيك.",
-     "مع إبقاء رجليك مستقيمتين، ارفع رجلاً إلى أعلى ما يمكن وأبقِ الأخرى على الأرض.",
-     "أنزل الرجل المرفوعة وكرر بالرجل الأخرى.",
-     "استمر في التبديل بين الرجلين."
-    ],
-    "en": [
-     "Sit on a bench with your back straight and hold a barbell across your thighs.",
-     "Keeping your legs straight, lift one leg up as high as possible while keeping the other leg on the ground.",
-     "Lower the raised leg back down and repeat with the other leg.",
-     "Keep alternating legs."
-    ]
-   }
-  },
-  {
    "id": "wPypxFY",
    "slug": "cable-side-bend",
    "art": "dumbbell-side-bend",
@@ -8782,68 +7154,6 @@
      "Engage your core and lift your hips off the ground, creating a straight line from your head to your feet.",
      "Hold this position.",
      "Lower your hips back down to the ground and repeat on the other side."
-    ]
-   }
-  },
-  {
-   "id": "6bOA1Oi",
-   "slug": "weighted-side-bend-on-stability-ball",
-   "art": "dumbbell-side-bend",
-   "primary": "abdomen",
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": "Weighted",
-   "level": "Intermediate",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "ثني جانبي مرجّح (على كرة التوازن)",
-    "en": "Weighted Side Bend (On Stability Ball)"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على كرة التوازن وقدماك بعرض الكتفين ومسطّحتان على الأرض.",
-     "أمسك وزناً بيد واحدة وضع يدك الأخرى على وركك.",
-     "شدّ جذعك ومِل ببطء نحو جانب الوزن، مع إبقاء ظهرك مستقيماً.",
-     "توقف لحظة في الأسفل، ثم عد ببطء إلى وضع البداية.",
-     "بدّل الجانبين وكرر."
-    ],
-    "en": [
-     "Sit on a stability ball with your feet shoulder-width apart and flat on the ground.",
-     "Hold a weight in one hand and place your other hand on your hip.",
-     "Engage your core and slowly bend sideways towards the weighted side, keeping your back straight.",
-     "Pause for a moment at the bottom, then slowly return to the starting position.",
-     "Switch sides and repeat."
-    ]
-   }
-  },
-  {
-   "id": "xnInPfE",
-   "slug": "barbell-standing-ab-rollerout",
-   "art": "ab-wheel",
-   "primary": "abdomen",
-   "secondary": [],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "دحرجة البطن واقفًا بالبار",
-    "en": "Barbell Standing Ab Rollerout"
-   },
-   "steps": {
-    "ar": [
-     "قف منتصباً وقدماك بعرض الكتفين وأمسك البار بكلتا يديك أمام فخذيك.",
-     "شدّ جذعك ودحرج البار ببطء للأسفل نحو الأرض، مع إبقاء ظهرك مستقيماً وذراعيك ممدودتين.",
-     "واصل دحرجة البار للأمام حتى يتمدد جسمك تماماً وتصبح يداك فوق رأسك مباشرة.",
-     "توقف لحظة، ثم دحرج البار ببطء نحو فخذيك مع التحكم وإبقاء جذعك مشدوداً."
-    ],
-    "en": [
-     "Stand upright with your feet shoulder-width apart and hold the barbell with both hands in front of your thighs.",
-     "Engage your core and slowly roll the barbell down towards the ground, keeping your back straight and your arms extended.",
-     "Continue rolling the barbell forward until your body is fully extended and your hands are directly above your head.",
-     "Pause for a moment, then slowly roll the barbell back towards your thighs, maintaining control and keeping your core engaged."
     ]
    }
   },
@@ -9765,41 +8075,6 @@
    }
   },
   {
-   "id": "gFyFj9z",
-   "slug": "dumbbell-step-up-lunge",
-   "art": "step-up",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "lunge",
-   "aka": [],
-   "name": {
-    "ar": "لانج مع صعود الدرجة بالدمبل",
-    "en": "Dumbbell Step-up Lunge"
-   },
-   "steps": {
-    "ar": [
-     "قف أمام درجة أو منصة ومعك دمبل في كل يد وكفاك نحو جانبيك.",
-     "ضع قدمك اليمنى على الدرجة وتأكد أن القدم كلها على السطح.",
-     "ادفع بكعبك الأيمن وارفع جسمك على الدرجة، مع رفع قدمك اليسرى أيضاً.",
-     "عندما تصبح قدماك على الدرجة، أنزل قدمك اليسرى إلى وضع البداية مع إبقاء اليمنى على الدرجة.",
-     "كرر الحركة، مع تبديل القدم التي تصعد بها كل مرة."
-    ],
-    "en": [
-     "Stand in front of a step or platform with a dumbbell in each hand, palms facing your sides.",
-     "Place your right foot on the step, ensuring your entire foot is on the surface.",
-     "Push through your right heel and lift your body up onto the step, bringing your left foot up as well.",
-     "Once both feet are on the step, lower your left foot back down to the starting position, keeping your right foot on the step.",
-     "Repeat the movement, alternating which foot you step up with each time."
-    ]
-   }
-  },
-  {
    "id": "hBGWILP",
    "slug": "cable-hip-adduction",
    "art": "cable-standing-hip-adduction",
@@ -9866,37 +8141,6 @@
      "Engage your core and keep your chest up as you slowly lower your body by bending your knees and hips.",
      "Continue lowering until your thighs are parallel to the ground, or as low as you can comfortably go.",
      "Pause for a moment, then push through your heels to return to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "SaDOwk7",
-   "slug": "backward-jump",
-   "art": "jump-squat",
-   "primary": "quads",
-   "secondary": [
-    "hamstrings",
-    "glutes",
-    "calves"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "jump",
-   "aka": [],
-   "name": {
-    "ar": "قفز للخلف",
-    "en": "Backward Jump"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين.",
-     "اثنِ ركبتيك قليلاً واقفز للخلف، دافعاً بكلتا قدميك.",
-     "اهبط برفق على مشطي قدميك، ثانياً ركبتيك لامتصاص الصدمة."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart.",
-     "Bend your knees slightly and jump backwards, pushing off with both feet.",
-     "Land softly on the balls of your feet, bending your knees to absorb the impact."
     ]
    }
   },
@@ -9975,45 +8219,6 @@
    }
   },
   {
-   "id": "QjE2DcA",
-   "slug": "dumbbell-step-up-split-squat",
-   "art": "step-up",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "lunge",
-   "aka": [],
-   "name": {
-    "ar": "سكوات منفصل مع صعود الدرجة بالدمبل",
-    "en": "Dumbbell Step-up Split Squat"
-   },
-   "steps": {
-    "ar": [
-     "قف أمام مقعد أو درجة ومعك دمبل في كل يد وكفاك نحو جسمك.",
-     "ضع قدمك اليمنى على المقعد أو الدرجة وتأكد أن القدم كلها ملامسة للسطح.",
-     "اصعد على المقعد أو الدرجة بقدمك اليمنى، دافعاً بكعبك لرفع جسمك.",
-     "أثناء صعودك، ارفع ركبتك اليسرى نحو صدرك في الوقت نفسه.",
-     "توقف في أعلى الحركة، ثم أنزل قدمك اليسرى ببطء إلى الأرض مع إبقاء اليمنى على المقعد أو الدرجة.",
-     "كرر الحركة وقدمك اليسرى على المقعد أو الدرجة.",
-     "استمر في التبديل بين القدم اليمنى واليسرى."
-    ],
-    "en": [
-     "Stand in front of a bench or step with a dumbbell in each hand, palms facing your body.",
-     "Place your right foot on the bench or step, ensuring your entire foot is in contact with the surface.",
-     "Step up onto the bench or step with your right foot, pushing through your heel to lift your body up.",
-     "As you step up, simultaneously lift your left knee towards your chest.",
-     "Pause at the top of the movement, then slowly lower your left foot back to the ground while keeping your right foot on the bench or step.",
-     "Repeat the movement with your left foot on the bench or step.",
-     "Keep alternating between your right and left foot."
-    ]
-   }
-  },
-  {
    "id": "wWFspEi",
    "slug": "smith-single-leg-split-squat",
    "art": "smith-machine-split-squat",
@@ -10046,47 +8251,6 @@
      "Bend your front knee and lower your body down into a lunge position, keeping your back straight.",
      "Pause for a moment at the bottom, then push through your front heel to return to the starting position.",
      "Switch legs and repeat."
-    ]
-   }
-  },
-  {
-   "id": "SGY8Zui",
-   "slug": "barbell-clean-and-press",
-   "art": "push-press",
-   "primary": "quads",
-   "secondary": [
-    "hamstrings",
-    "glutes",
-    "triceps"
-   ],
-   "equipment": "Barbell",
-   "level": "Advanced",
-   "tips": "general",
-   "aka": [
-    "Clean and Press (Barbell)"
-   ],
-   "name": {
-    "ar": "كلين وضغط بالبار",
-    "en": "Barbell Clean and Press"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين والبار على الأرض أمامك.",
-     "اثنِ ركبتيك ومِل من الوركين لتنزل وتمسك البار بقبضة علوية، ويداك أوسع قليلاً من عرض الكتفين.",
-     "ادفع بكعبيك ومدّ وركيك وركبتيك لرفع البار عن الأرض، مع إبقائه قريباً من جسمك.",
-     "عندما يصل البار إلى فخذيك، مدّ وركيك بانفجار وارفع كتفيك واسحب البار نحو صدرك.",
-     "عندما يصل البار إلى ارتفاع الصدر، انزل تحته بسرعة والتقطه عند مستوى الكتفين ومرفقاك للأمام وكفاك للأعلى.",
-     "من وضع الالتقاط، اضغط البار فوق رأسك بمدّ ذراعيك ودفعه مستقيماً للأعلى.",
-     "أنزل البار إلى وضع البداية."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and the barbell on the floor in front of you.",
-     "Bend your knees and hinge at the hips to lower down and grip the barbell with an overhand grip, hands slightly wider than shoulder-width apart.",
-     "Drive through your heels and extend your hips and knees to lift the barbell off the floor, keeping it close to your body.",
-     "As the barbell reaches your thighs, explosively extend your hips, shrug your shoulders, and pull the barbell up towards your chest.",
-     "As the barbell reaches chest height, quickly drop under it and catch it at shoulder level, with your elbows pointing forward and your palms facing up.",
-     "From the catch position, press the barbell overhead by extending your arms and pushing the barbell straight up.",
-     "Lower the barbell back down to the starting position."
     ]
    }
   },
@@ -10192,110 +8356,6 @@
      "Bend your standing leg and lower your body down as if sitting back into a chair, keeping your chest up and your back straight.",
      "Lower yourself until your thigh is parallel to the ground, then push through your heel to return to the starting position.",
      "Switch legs and repeat."
-    ]
-   }
-  },
-  {
-   "id": "gfk9kD4",
-   "slug": "barbell-overhead-squat",
-   "art": "squat",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Barbell",
-   "level": "Advanced",
-   "tips": "squat",
-   "aka": [
-    "Overhead Squat (Barbell)"
-   ],
-   "name": {
-    "ar": "سكوات فوق الرأس بالبار",
-    "en": "Barbell Overhead Squat"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وأصابعهما للخارج قليلاً.",
-     "أمسك البار بقبضة واسعة وضعه فوق رأسك وذراعاك ممدودتان تماماً.",
-     "شدّ جذعك وانزل إلى وضع القرفصاء، مع إبقاء صدرك مرفوعاً وركبتيك باتجاه أصابع قدميك.",
-     "توقف لحظة في الأسفل، ثم ادفع بكعبيك للعودة إلى وضع البداية."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and toes slightly turned out.",
-     "Hold the barbell with a wide grip, positioning it overhead with your arms fully extended.",
-     "Engage your core and lower your body down into a squat position, keeping your chest up and knees tracking over your toes.",
-     "Pause for a moment at the bottom, then push through your heels to return to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "c8f5cSY",
-   "slug": "side-lying-hip-adduction",
-   "art": "side-lying-hip-abduction",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "ضم الورك مستلقيًا على الجنب",
-    "en": "Side Lying Hip Adduction"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على جانبك ورجلاك مستقيمتان واحدة فوق الأخرى.",
-     "ضع ذراعك السفلية تحت رأسك للاستناد.",
-     "شدّ العضلات المقرّبة وارفع رجلك العليا إلى أعلى ما يمكن دون لف وركيك أو الميل للخلف.",
-     "توقف لحظة في الأعلى، ثم أنزل رجلك ببطء إلى وضع البداية.",
-     "بدّل الجانبين وكرر."
-    ],
-    "en": [
-     "Lie on your side with your legs straight and stacked on top of each other.",
-     "Place your bottom arm under your head for support.",
-     "Engage your adductors and lift your top leg as high as possible without rotating your hips or leaning backward.",
-     "Pause for a moment at the top, then slowly lower your leg back down to the starting position.",
-     "Switch sides and repeat."
-    ]
-   }
-  },
-  {
-   "id": "W31mMjd",
-   "slug": "barbell-side-split-squat",
-   "art": "lateral-lunge",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "lunge",
-   "aka": [],
-   "name": {
-    "ar": "سكوات منفصل جانبي بالبار",
-    "en": "Barbell Side Split Squat"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك أوسع من عرض الكتفين وأصابعهما للخارج قليلاً.",
-     "أمسك البار على أعلى ظهرك مستنداً على الترابيس.",
-     "شدّ جذعك وأبقِ صدرك مرفوعاً وأنت تنزل إلى القرفصاء بثني الركبتين والوركين.",
-     "أثناء النزول، ادفع ركبتيك للخارج وأبقِ وزنك على كعبيك.",
-     "انزل حتى يوازي فخذاك الأرض، ثم ادفع بكعبيك للعودة إلى وضع البداية."
-    ],
-    "en": [
-     "Stand with your feet wider than shoulder-width apart, toes pointing slightly outward.",
-     "Hold a barbell across your upper back, resting it on your traps.",
-     "Engage your core and keep your chest up as you lower your body down into a squat position, bending at the knees and hips.",
-     "As you lower, push your knees out to the sides and keep your weight on your heels.",
-     "Lower until your thighs are parallel to the ground, then push through your heels to return to the starting position."
     ]
    }
   },
@@ -10446,148 +8506,6 @@
    }
   },
   {
-   "id": "oR7O9LW",
-   "slug": "barbell-squat-on-knees",
-   "art": "squat",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "squat",
-   "aka": [],
-   "name": {
-    "ar": "سكوات على الركبتين بالبار",
-    "en": "Barbell Squat (On Knees)"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ راكعاً على الأرض وركبتاك بعرض الوركين وأصابع قدميك للأمام.",
-     "ضع باراً على كتفيك وأمسكه بقبضة علوية ويداك أوسع قليلاً من عرض الكتفين.",
-     "شدّ جذعك وأبقِ صدرك مرفوعاً وأنت تنزل ببطء بثني ركبتيك، مع إبقاء ظهرك مستقيماً.",
-     "واصل النزول حتى يوازي فخذاك الأرض، أو إلى أدنى نقطة مريحة لك.",
-     "توقف لحظة في الأسفل، ثم ادفع بكعبيك للعودة إلى وضع البداية."
-    ],
-    "en": [
-     "Start by kneeling on the ground with your knees hip-width apart and your toes pointing forward.",
-     "Place a barbell across your shoulders, gripping it with an overhand grip and your hands slightly wider than shoulder-width apart.",
-     "Engage your core and keep your chest lifted as you slowly lower your body down by bending your knees, keeping your back straight.",
-     "Continue lowering until your thighs are parallel to the ground, or as low as you can comfortably go.",
-     "Pause for a moment at the bottom, then push through your heels to return to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "QChZi3x",
-   "slug": "squat-to-overhead-reach",
-   "art": "bodyweight-squat",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "squat",
-   "aka": [],
-   "name": {
-    "ar": "سكوات مع مد فوق الرأس",
-    "en": "Squat to Overhead Reach"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وأصابعهما للخارج قليلاً.",
-     "انزل إلى وضع القرفصاء بثني ركبتيك ودفع وركيك للخلف.",
-     "أثناء صعودك من القرفصاء، مدّ ذراعيك فوق رأسك نحو السقف.",
-     "عد إلى وضع البداية بإنزال ذراعيك وثني ركبتيك للقرفصاء من جديد."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and toes slightly turned out.",
-     "Lower your body down into a squat position by bending your knees and pushing your hips back.",
-     "As you come up from the squat, extend your arms overhead, reaching towards the ceiling.",
-     "Return to the starting position by lowering your arms and bending your knees to squat down again."
-    ]
-   }
-  },
-  {
-   "id": "RYcV1kH",
-   "slug": "barbell-squat-jump-step-rear-lunge",
-   "art": "jump-squat",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "jump",
-   "aka": [],
-   "name": {
-    "ar": "سكوات قافز مع لانج خلفي بالبار",
-    "en": "Barbell Squat Jump Step Rear Lunge"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ واقفاً وقدماك بعرض الكتفين والبار على أعلى ظهرك.",
-     "انزل إلى وضع القرفصاء بثني ركبتيك ودفع وركيك للخلف.",
-     "اندفع للأعلى واقفز عن الأرض إلى أعلى ما يمكن.",
-     "اهبط برفق على قدميك وارجع فوراً بإحدى رجليك إلى طعن خلفي.",
-     "انزل حتى يوازي فخذك الأمامي الأرض مع إبقاء ظهرك مستقيماً.",
-     "ادفع بكعبك الأمامي للعودة إلى وضع البداية.",
-     "كرر تسلسل القفز والطعن على الرجل الأخرى.",
-     "استمر في التبديل بين الرجلين."
-    ],
-    "en": [
-     "Start by standing with your feet shoulder-width apart, holding a barbell across your upper back.",
-     "Lower your body into a squat position by bending your knees and pushing your hips back.",
-     "Explode upwards, jumping off the ground as high as you can.",
-     "Land softly on your feet and immediately step back with one leg into a reverse lunge.",
-     "Lower your body down until your front thigh is parallel to the ground, keeping your back straight.",
-     "Push through your front heel to return to the starting position.",
-     "Repeat the jump and lunge sequence on the other leg.",
-     "Keep alternating legs."
-    ]
-   }
-  },
-  {
-   "id": "5BZHW9s",
-   "slug": "squat-to-overhead-reach-with-twist",
-   "art": "bodyweight-squat",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "squat",
-   "aka": [],
-   "name": {
-    "ar": "سكوات مع مد فوق الرأس ولف",
-    "en": "Squat to Overhead Reach with Twist"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وأصابعهما للخارج قليلاً.",
-     "انزل إلى وضع القرفصاء بثني ركبتيك ودفع وركيك للخلف.",
-     "أثناء صعودك من القرفصاء، ارفع ذراعيك فوق رأسك وأدر جذعك إلى جانب.",
-     "عد إلى وضع البداية وكرر القرفصاء، وأدر جذعك هذه المرة إلى الجانب المقابل.",
-     "واصل تبديل الجانبين مع كل تكرار قرفصاء."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and toes slightly turned out.",
-     "Lower your body into a squat position by bending your knees and pushing your hips back.",
-     "As you come up from the squat, raise your arms overhead and twist your torso to one side.",
-     "Return to the starting position and repeat the squat, this time twisting your torso to the opposite side.",
-     "Continue alternating sides with each squat repetition."
-    ]
-   }
-  },
-  {
    "id": "s7HX1BY",
    "slug": "barbell-wide-squat",
    "art": "squat",
@@ -10654,86 +8572,6 @@
      "Bend your standing leg and lower your body down into a lunge position, keeping your chest up and your knee in line with your toes.",
      "Push through your heel to return to the starting position.",
      "Switch legs and repeat."
-    ]
-   }
-  },
-  {
-   "id": "dG5Smob",
-   "slug": "snatch-pull",
-   "art": "rack-pull",
-   "primary": "quads",
-   "secondary": [
-    "hamstrings",
-    "glutes",
-    "calves"
-   ],
-   "equipment": "Barbell",
-   "level": "Advanced",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "سحب السناتش",
-    "en": "Snatch Pull"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين والبار على الأرض أمامك.",
-     "اثنِ ركبتيك ومِل من الوركين لتنزل إلى القرفصاء، ممسكاً البار بقبضة علوية.",
-     "أبقِ ظهرك مستقيماً وصدرك مرفوعاً وأنت تدفع بكعبيك لرفع البار عن الأرض، مع مدّ وركيك وركبتيك.",
-     "عندما يصل البار إلى مستوى الورك، اسحبه بانفجار للأعلى، رافعاً كتفيك وساحباً مرفقيك عالياً وللخارج.",
-     "عندما يبلغ البار أعلى نقطة، انزل تحته بسرعة إلى قرفصاء عميق.",
-     "التقط البار فوق رأسك وذراعاك ممدودتان تماماً وركبتاك مثنيتان.",
-     "قف بمدّ وركيك وركبتيك مع إبقاء البار فوق رأسك.",
-     "أنزل البار إلى وضع البداية بعكس الحركة."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and the barbell on the ground in front of you.",
-     "Bend your knees and hinge at the hips to lower into a squat position, gripping the barbell with an overhand grip.",
-     "Keep your back straight and chest up as you drive through your heels to lift the barbell off the ground, extending your hips and knees.",
-     "As the barbell reaches hip level, explosively pull it upwards, shrugging your shoulders and pulling your elbows high and to the sides.",
-     "As the barbell reaches its highest point, quickly drop underneath it, pulling yourself into a deep squat position.",
-     "Catch the barbell overhead with your arms fully extended and your knees bent.",
-     "Stand up by extending your hips and knees, keeping the barbell overhead.",
-     "Lower the barbell back down to the starting position by reversing the movement."
-    ]
-   }
-  },
-  {
-   "id": "IMRsOCn",
-   "slug": "squat-jerk",
-   "art": "squat",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "squat",
-   "aka": [],
-   "name": {
-    "ar": "سكوات جيرك",
-    "en": "Squat Jerk"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ والبار على كتفيك وقدماك بعرض الكتفين.",
-     "انزل إلى وضع القرفصاء مع إبقاء صدرك مرفوعاً وركبتيك باتجاه أصابع قدميك.",
-     "عند وصولك إلى أسفل القرفصاء، ادفع برجليك بانفجار وادفع البار فوق رأسك.",
-     "عندما يبلغ البار أعلى نقطة، انزل بسرعة إلى وضع متفارق، قدم للأمام وقدم للخلف.",
-     "التقط البار فوق رأسك وذراعاك ممدودتان تماماً وركبتك الخلفية تلمس الأرض برفق.",
-     "قف من الوضع المتفارق وضمّ قدميك.",
-     "أعد البار إلى كتفيك."
-    ],
-    "en": [
-     "Start with the barbell resting on your shoulders, with your feet shoulder-width apart.",
-     "Lower your body into a squat position, keeping your chest up and your knees tracking over your toes.",
-     "As you reach the bottom of the squat, explosively drive through your legs and push the barbell overhead.",
-     "As the barbell reaches its peak, quickly drop into a split position, with one foot forward and one foot back.",
-     "Catch the barbell overhead with your arms fully extended and your back knee slightly touching the ground.",
-     "Stand up from the split position, bringing your feet back together.",
-     "Lower the barbell back to your shoulders."
     ]
    }
   },
@@ -11636,40 +9474,6 @@
    }
   },
   {
-   "id": "hiking",
-   "slug": "vertical-climber",
-   "art": "hiking",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "calves"
-   ],
-   "equipment": "Machine",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "المتسلق العمودي",
-    "en": "Vertical Climber"
-   },
-   "steps": {
-    "ar": [
-     "اصعد على جهاز التسلق وأمسك مقبضاً في كل يد.",
-     "ضع قدماً على كل دواسة وجسمك منتصب.",
-     "ادفع ركبة للأعلى بينما تمتد الرجل الأخرى للأسفل.",
-     "أبقِ الحركة ثابتة دون ارتداد.",
-     "خفف الإيقاع في الدقيقة الأخيرة من المجموعة."
-    ],
-    "en": [
-     "Step onto the climber and take a handle in each hand.",
-     "Put one foot on each pedal with your body upright.",
-     "Drive one knee up as the other leg extends down.",
-     "Keep the movement steady instead of bouncing.",
-     "Slow the pace down for the last minute of the set."
-    ]
-   }
-  },
-  {
    "id": "cycling",
    "slug": "stationary-bike",
    "art": "cycling",
@@ -11848,39 +9652,6 @@
      "Exhale and curl the bar up towards your shoulders, contracting your biceps.",
      "Pause for a moment at the top of the movement, squeezing your biceps.",
      "Inhale and slowly lower the bar back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "sJFIDIp",
-   "slug": "biceps-leg-concentration-curl",
-   "art": "concentration-curl",
-   "primary": "biceps",
-   "secondary": [
-    "forearm"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "curl",
-   "aka": [],
-   "name": {
-    "ar": "كيرل تركيز للبايسبس على الساق",
-    "en": "Biceps Leg Concentration Curl"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على مقعد ورجلاك متباعدتان وقدماك مسطّحتان على الأرض.",
-     "أمسك دمبل بيد واحدة وضع مرفقك على باطن فخذك فوق الركبة مباشرة.",
-     "وكفك للأعلى، ارفع الدمبل نحو كتفك مع إبقاء عضدك ثابتاً.",
-     "اعصر البايسبس في أعلى الحركة، ثم أنزل الدمبل ببطء إلى وضع البداية.",
-     "بدّل الذراعين وكرر."
-    ],
-    "en": [
-     "Sit on a bench with your legs spread apart and your feet flat on the ground.",
-     "Hold a dumbbell in one hand and place your elbow on the inside of your thigh, just above the knee.",
-     "With your palm facing up, curl the dumbbell towards your shoulder while keeping your upper arm stationary.",
-     "Squeeze your biceps at the top of the movement, then slowly lower the dumbbell back to the starting position.",
-     "Switch arms and repeat."
     ]
    }
   },
@@ -12283,35 +10054,6 @@
    }
   },
   {
-   "id": "gscGLOU",
-   "slug": "bodyweight-side-lying-biceps-curl",
-   "art": "bicep-curl",
-   "primary": "biceps",
-   "secondary": [
-    "forearm"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "curl",
-   "aka": [],
-   "name": {
-    "ar": "كيرل بايسبس مستلقيًا على الجنب بوزن الجسم",
-    "en": "Bodyweight Side Lying Biceps Curl"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على جانبك ورجلاك ممدودتان ورأسك مسنود على ذراعك.",
-     "أبقِ عضدك على جانبك واثنِ مرفقك لترفع ساعدك نحو كتفك.",
-     "توقف لحظة في الأعلى، ثم أنزل ساعدك ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Lie on your side with your legs extended and your head supported by your arm.",
-     "Hold your upper arm against your side and bend your elbow to curl your forearm towards your shoulder.",
-     "Pause for a moment at the top, then slowly lower your forearm back down to the starting position."
-    ]
-   }
-  },
-  {
    "id": "WLvTAv5",
    "slug": "barbell-prone-incline-curl",
    "art": "spider-curl",
@@ -12350,39 +10092,6 @@
      "Continue to raise the barbell until your biceps are fully contracted and the bar is at shoulder level.",
      "Hold the contracted position for a brief pause as you squeeze your biceps.",
      "Inhale and slowly begin to lower the barbell back to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "Zwiw7XR",
-   "slug": "dumbbell-alternating-bicep-curl-with-leg-raised-on-exercise-ball",
-   "art": "bicep-curl",
-   "primary": "biceps",
-   "secondary": [
-    "forearm"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "كيرل بايسبس بالدمبل بالتبادل والساق مرفوعة على كرة التمرين",
-    "en": "Dumbbell Alternating Bicep Curl with Leg Raised on Exercise Ball"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وأمسك دمبل في كل يد وكفاك للأمام.",
-     "ضع كرة التمرين خلفك وضع إحدى قدميك فوقها، مع الحفاظ على توازنك.",
-     "وذراعاك ممدودتان تماماً ومرفقاك قريبان من جانبيك، ارفع دمبلاً نحو كتفك مع إبقاء عضدك ثابتاً.",
-     "أنزل الدمبل إلى وضع البداية وكرر بالذراع الأخرى.",
-     "استمر في التبديل بين الذراعين."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and hold a dumbbell in each hand, palms facing forward.",
-     "Place an exercise ball behind you and position one foot on top of it, keeping your balance.",
-     "With your arms fully extended and elbows close to your sides, curl one dumbbell towards your shoulder while keeping your upper arm stationary.",
-     "Lower the dumbbell back down to the starting position and repeat with the other arm.",
-     "Keep alternating arms."
     ]
    }
   },
@@ -12459,78 +10168,6 @@
    }
   },
   {
-   "id": "J74XlNf",
-   "slug": "dumbbell-alternating-seated-bicep-curl-on-exercise-ball",
-   "art": "bicep-curl",
-   "primary": "biceps",
-   "secondary": [
-    "forearm"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Beginner",
-   "tips": "curl",
-   "aka": [],
-   "name": {
-    "ar": "كيرل بايسبس جالسًا بالدمبل بالتبادل على كرة التمرين",
-    "en": "Dumbbell Alternating Seated Bicep Curl on Exercise Ball"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على كرة التمرين وقدماك مسطّحتان على الأرض وظهرك مستقيم.",
-     "أمسك دمبل في كل يد وكفاك للأمام وذراعاك ممدودتان تماماً.",
-     "مع إبقاء عضديك ثابتين، ازفر وارفع أحد الدمبلين مع تدوير ساعدك حتى يواجه كفك كتفك.",
-     "استنشق وأنزل الدمبل ببطء إلى وضع البداية.",
-     "كرر الرفعة بالذراع الأخرى.",
-     "استمر في التبديل بين الذراعين."
-    ],
-    "en": [
-     "Sit on an exercise ball with your feet flat on the ground and your back straight.",
-     "Hold a dumbbell in each hand with your palms facing forward and your arms fully extended.",
-     "Keeping your upper arms stationary, exhale and curl one dumbbell while rotating your forearm until your palm is facing your shoulder.",
-     "Inhale and slowly lower the dumbbell back to the starting position.",
-     "Repeat the curl with the other arm.",
-     "Keep alternating curls."
-    ]
-   }
-  },
-  {
-   "id": "otqIxU4",
-   "slug": "cable-lying-bicep-curl",
-   "art": "cable-curl",
-   "primary": "biceps",
-   "secondary": [
-    "forearm"
-   ],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "curl",
-   "aka": [],
-   "name": {
-    "ar": "كيرل بايسبس مستلقيًا بالكابل",
-    "en": "Cable Lying Bicep Curl"
-   },
-   "steps": {
-    "ar": [
-     "ثبّت باراً مستقيماً على بكرة كابل سفلية.",
-     "استلقِ على ظهرك على مقعد مستوٍ وقدماك مسطّحتان على الأرض.",
-     "أمسك البار بقبضة سفلية ويداك بعرض الكتفين.",
-     "مدّ ذراعيك تماماً مع إبقاء مرفقيك قريبين من جانبيك.",
-     "مع إبقاء عضديك ثابتين، ازفر وارفع البار نحو كتفيك.",
-     "توقف لحظة في الأعلى واعصر البايسبس.",
-     "استنشق وأنزل البار ببطء إلى وضع البداية ومدّ ذراعيك تماماً."
-    ],
-    "en": [
-     "Attach a straight bar to a low pulley cable machine.",
-     "Lie face up on a flat bench with your feet flat on the ground.",
-     "Grasp the bar with an underhand grip, hands shoulder-width apart.",
-     "Extend your arms fully, keeping your elbows close to your sides.",
-     "Keeping your upper arms stationary, exhale and curl the bar up towards your shoulders.",
-     "Pause for a moment at the top, squeezing your biceps.",
-     "Inhale and slowly lower the bar back to the starting position, fully extending your arms."
-    ]
-   }
-  },
-  {
    "id": "4LIG9xr",
    "slug": "barbell-reverse-preacher-curl",
    "art": "reverse-curl",
@@ -12564,80 +10201,6 @@
    }
   },
   {
-   "id": "1VpF8db",
-   "slug": "dumbbell-bicep-curl-lunge-with-bowling-motion",
-   "art": "bicep-curl",
-   "primary": "biceps",
-   "secondary": [
-    "forearm"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Beginner",
-   "tips": "lunge",
-   "aka": [],
-   "name": {
-    "ar": "لانج مع كيرل بحركة البولينج بالدمبل",
-    "en": "Dumbbell Bicep Curl Lunge with Bowling Motion"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين ومعك دمبل في كل يد وكفاك للأمام.",
-     "خذ خطوة للأمام بقدمك اليمنى، واثنِ ركبتك اليمنى وانزل إلى وضع الطعن.",
-     "أثناء الطعن، ارفع الدمبلين نحو كتفيك مع إبقاء مرفقيك قريبين من جسمك.",
-     "في أسفل الطعن، أدر جذعك إلى اليمين كأنك ترمي كرة بولينغ.",
-     "اعكس الحركة، ارجع بقدمك اليمنى وعد إلى وضع البداية وأنت تنزل الدمبلين.",
-     "كرر حركة الطعن والرفع، وأدر جذعك هذه المرة إلى اليسار.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, holding a dumbbell in each hand with your palms facing forward.",
-     "Take a step forward with your right foot, bending your right knee and lowering your body into a lunge position.",
-     "As you lunge forward, curl the dumbbells up towards your shoulders, keeping your elbows close to your body.",
-     "At the bottom of the lunge, rotate your torso to the right, as if you were bowling a ball.",
-     "Reverse the motion, stepping back with your right foot and returning to the starting position while lowering the dumbbells back down.",
-     "Repeat the lunge and curl motion, this time rotating your torso to the left.",
-     "Keep alternating sides."
-    ]
-   }
-  },
-  {
-   "id": "61GrD55",
-   "slug": "cable-lying-close-grip-curl",
-   "art": "cable-curl",
-   "primary": "biceps",
-   "secondary": [
-    "forearm"
-   ],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "curl",
-   "aka": [],
-   "name": {
-    "ar": "كيرل مستلقيًا بقبضة ضيقة بالكابل",
-    "en": "Cable Lying Close-grip Curl"
-   },
-   "steps": {
-    "ar": [
-     "ثبّت باراً مستقيماً على بكرة كابل سفلية.",
-     "استلقِ على ظهرك على مقعد مستوٍ وقدماك مسطّحتان على الأرض.",
-     "أمسك البار بقبضة سفلية ويداك بعرض الكتفين.",
-     "مدّ ذراعيك تماماً مع إبقاء مرفقيك قريبين من جانبيك.",
-     "مع إبقاء عضديك ثابتين، ارفع البار نحو صدرك بقبض البايسبس.",
-     "توقف لحظة في الأعلى واعصر البايسبس.",
-     "أنزل البار ببطء إلى وضع البداية ومدّ ذراعيك تماماً."
-    ],
-    "en": [
-     "Attach a straight bar to a low pulley cable machine.",
-     "Lie face up on a flat bench with your feet flat on the ground.",
-     "Grasp the bar with an underhand grip, hands shoulder-width apart.",
-     "Extend your arms fully, keeping your elbows close to your sides.",
-     "Keeping your upper arms stationary, curl the bar towards your chest by contracting your biceps.",
-     "Pause for a moment at the top, squeezing your biceps.",
-     "Slowly lower the bar back to the starting position, fully extending your arms."
-    ]
-   }
-  },
-  {
    "id": "1V1gj1u",
    "slug": "barbell-seated-close-grip-concentration-curl",
    "art": "concentration-curl",
@@ -12665,41 +10228,6 @@
      "Rest your upper arms against your inner thighs, just above your knees, and let the barbell hang down in front of you.",
      "Keeping your upper arms stationary, exhale and curl the barbell up towards your shoulders, contracting your biceps.",
      "Hold the contracted position for a brief pause, then inhale and slowly lower the barbell back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "2NImIAG",
-   "slug": "dumbbell-bicep-curl-on-exercise-ball-with-leg-raised",
-   "art": "bicep-curl",
-   "primary": "biceps",
-   "secondary": [
-    "forearm"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Beginner",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "كيرل بايسبس بالدمبل على كرة التمرين والساق مرفوعة",
-    "en": "Dumbbell Bicep Curl on Exercise Ball with Leg Raised"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على كرة التمرين وقدماك مسطّحتان على الأرض وظهرك مستقيم.",
-     "أمسك دمبل في كل يد وكفاك للأمام وذراعاك ممدودتان تماماً.",
-     "ارفع الدمبلين ببطء نحو كتفيك مع إبقاء مرفقيك قريبين من جانبيك.",
-     "توقف لحظة في أعلى الحركة، ثم أنزل الدمبلين ببطء إلى وضع البداية.",
-     "أثناء تمرين البايسبس، ارفع رجلاً عن الأرض وأبقِها في الهواء طوال التمرين.",
-     "بدّل الرجلين وكرر."
-    ],
-    "en": [
-     "Sit on an exercise ball with your feet flat on the ground and your back straight.",
-     "Hold a dumbbell in each hand with your palms facing forward and your arms fully extended.",
-     "Slowly curl the dumbbells towards your shoulders, keeping your elbows close to your sides.",
-     "Pause for a moment at the top of the movement, then slowly lower the dumbbells back to the starting position.",
-     "While performing the bicep curl, raise one leg off the ground and hold it in the air for the duration of the exercise.",
-     "Switch legs and repeat."
     ]
    }
   },
@@ -12988,70 +10516,6 @@
    }
   },
   {
-   "id": "Db7eEgw",
-   "slug": "cable-concentration-extension-on-knee",
-   "art": "overhead-tricep-extension",
-   "primary": "triceps",
-   "secondary": [
-    "forearm"
-   ],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "triceps",
-   "aka": [],
-   "name": {
-    "ar": "تمديد تركيز بالكابل (على ركبة)",
-    "en": "Cable Concentration Extension (On Knee)"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على مقعد أو كرسي وركبتاك مثنيتان وقدماك مسطّحتان على الأرض.",
-     "أمسك مقبض الكابل بيدك اليمنى وضع مرفقك على باطن ركبتك اليمنى.",
-     "مدّ ذراعك تماماً، مع إبقاء مرفقك ثابتاً وقريباً من ركبتك.",
-     "توقف لحظة في الأعلى، ثم أنزل ذراعك ببطء إلى وضع البداية.",
-     "بدّل الجانبين وكرر."
-    ],
-    "en": [
-     "Sit on a bench or chair with your knees bent and feet flat on the ground.",
-     "Hold the cable handle with your right hand and place your elbow on the inside of your right knee.",
-     "Extend your arm fully, keeping your elbow stationary and close to your knee.",
-     "Pause for a moment at the top, then slowly lower your arm back to the starting position.",
-     "Switch sides and repeat."
-    ]
-   }
-  },
-  {
-   "id": "Ser9eQp",
-   "slug": "lever-triceps-extension",
-   "art": "overhead-tricep-extension",
-   "primary": "triceps",
-   "secondary": [],
-   "equipment": "Machine",
-   "level": "Beginner",
-   "tips": "triceps",
-   "aka": [
-    "Triceps Extension (Machine)"
-   ],
-   "name": {
-    "ar": "تمديد الترايسبس على آلة الرافعة",
-    "en": "Lever Triceps Extension"
-   },
-   "steps": {
-    "ar": [
-     "اضبط ارتفاع المقعد واتخذ وضعك على الجهاز وظهرك على الوسادة.",
-     "أمسك المقبضين بقبضة علوية ومدّ ذراعيك تماماً أمامك.",
-     "مع إبقاء عضديك ثابتين، أنزل المقبضين ببطء نحو جبهتك بثني مرفقيك.",
-     "توقف لحظة في الأسفل، ثم ادفع المقبضين إلى وضع البداية بمدّ ذراعيك."
-    ],
-    "en": [
-     "Adjust the seat height and position yourself on the machine with your back against the pad.",
-     "Grasp the handles with an overhand grip and fully extend your arms in front of you.",
-     "Keeping your upper arms stationary, slowly lower the handles towards your forehead by bending your elbows.",
-     "Pause for a moment at the bottom, then push the handles back up to the starting position by extending your arms."
-    ]
-   }
-  },
-  {
    "id": "9RT8oQW",
    "slug": "bench-dip-on-floor",
    "art": "bench-dip",
@@ -13234,35 +10698,6 @@
    }
   },
   {
-   "id": "U6G2gk9",
-   "slug": "body-up",
-   "art": "push-up",
-   "primary": "triceps",
-   "secondary": [],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "triceps",
-   "aka": [],
-   "name": {
-    "ar": "رفع الجسم",
-    "en": "Body-up"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ بوضع يديك على سطح مرتفع، مثل مقعد أو قضيبي المتوازي، وكفاك للأسفل وأصابعك للأمام.",
-     "مدّ رجليك أمامك مع إبقاء كعبيك على الأرض وجسمك مستقيماً.",
-     "أنزل جسمك بثني مرفقيك، وأبقِهما قريبين من جانبيك، حتى يوازي عضداك الأرض.",
-     "توقف لحظة، ثم ادفع بكفيك لمدّ ذراعيك ورفع جسمك إلى وضع البداية."
-    ],
-    "en": [
-     "Start by placing your hands on a raised surface, such as a bench or parallel bars, with your palms facing down and fingers pointing forward.",
-     "Extend your legs out in front of you, keeping your heels on the ground and your body straight.",
-     "Lower your body by bending your elbows, keeping them close to your sides, until your upper arms are parallel to the ground.",
-     "Pause for a moment, then push through your palms to straighten your arms and lift your body back up to the starting position."
-    ]
-   }
-  },
-  {
    "id": "bZq4bwK",
    "slug": "weighted-tricep-dips",
    "art": "weighted-dip",
@@ -13420,37 +10855,6 @@
    }
   },
   {
-   "id": "s0HKO2I",
-   "slug": "bodyweight-kneeling-triceps-extension",
-   "art": "overhead-tricep-extension",
-   "primary": "triceps",
-   "secondary": [],
-   "equipment": "Cable",
-   "level": "Beginner",
-   "tips": "triceps",
-   "aka": [],
-   "name": {
-    "ar": "تمديد الترايسبس على الركبتين بوزن الجسم",
-    "en": "Bodyweight Kneeling Triceps Extension"
-   },
-   "steps": {
-    "ar": [
-     "اركع على الأرض وركبتاك بعرض الوركين.",
-     "ضع يديك على الأرض أمامك بعرض الكتفين وأصابعك للأمام.",
-     "مدّ رجليك مستقيمتين خلفك، متوازناً على أصابع قدميك ويديك، في خط مستقيم من رأسك إلى كعبيك.",
-     "اثنِ مرفقيك وأنزل جزءك العلوي نحو الأرض، مع إبقاء مرفقيك قريبين من جانبيك.",
-     "توقف لحظة في الأسفل، ثم ادفع بيديك لمدّ ذراعيك والعودة إلى وضع البداية."
-    ],
-    "en": [
-     "Kneel down on the ground with your knees hip-width apart.",
-     "Place your hands on the ground in front of you, shoulder-width apart, fingers pointing forward.",
-     "Extend your legs straight behind you, balancing on your toes and hands, forming a straight line from head to heels.",
-     "Bend your elbows and lower your upper body towards the ground, keeping your elbows close to your sides.",
-     "Pause for a moment at the bottom, then push through your hands to straighten your arms and return to the starting position."
-    ]
-   }
-  },
-  {
    "id": "K1vlode",
    "slug": "weighted-triceps-dip-on-high-parallel-bars",
    "art": "weighted-dip",
@@ -13503,41 +10907,6 @@
      "Grasp the barbell with an overhand grip, slightly wider than shoulder-width apart.",
      "Lower the barbell to your chest, keeping your elbows tucked in close to your body.",
      "Push the barbell back up to the starting position, fully extending your arms."
-    ]
-   }
-  },
-  {
-   "id": "XalXcvM",
-   "slug": "dumbbell-forward-lunge-triceps-extension",
-   "art": "dumbbell-overhead-tricep-extension",
-   "primary": "triceps",
-   "secondary": [],
-   "equipment": "Dumbbell",
-   "level": "Beginner",
-   "tips": "lunge",
-   "aka": [],
-   "name": {
-    "ar": "لانج أمامي مع تمديد الترايسبس بالدمبل",
-    "en": "Dumbbell Forward Lunge Triceps Extension"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين ومعك دمبل في كل يد.",
-     "خذ خطوة للأمام بقدمك اليمنى وانزل إلى وضع الطعن.",
-     "أبقِ ظهرك مستقيماً وصدرك مرفوعاً.",
-     "مدّ ذراعيك فوق رأسك مع إبقاء مرفقيك قريبين من أذنيك.",
-     "أنزل الدمبلين خلف رأسك بثني مرفقيك.",
-     "توقف لحظة، ثم مدّ ذراعيك للعودة إلى وضع البداية.",
-     "بدّل الرجلين وكرر."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, holding a dumbbell in each hand.",
-     "Take a step forward with your right foot, lowering your body into a lunge position.",
-     "Keep your back straight and your chest up.",
-     "Extend your arms straight overhead, keeping your elbows close to your ears.",
-     "Lower the dumbbells behind your head by bending your elbows.",
-     "Pause for a moment, then straighten your arms to return to the starting position.",
-     "Switch legs and repeat."
     ]
    }
   },
@@ -13981,40 +11350,6 @@
    }
   },
   {
-   "id": "RtyAsy1",
-   "slug": "arms-apart-circular-toe-touch",
-   "art": "toe-touch",
-   "primary": "glutes",
-   "secondary": [
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "لمس أصابع القدم دائريًا والذراعان متباعدتان",
-    "en": "Arms Apart Circular Toe Touch"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وذراعاك ممدودتان إلى الجانبين.",
-     "مع إبقاء رجليك مستقيمتين، انحنِ للأمام من الخصر ومدّ يدك اليمنى نحو أصابع قدميك.",
-     "أثناء النزول، ارفع رجلك اليسرى مستقيمة خلفك في الوقت نفسه، مع الحفاظ على توازنك.",
-     "عد إلى وضع البداية وكرر الحركة بيدك اليسرى نحو أصابع قدميك ورجلك اليمنى مرفوعة خلفك.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and arms extended to the sides.",
-     "Keeping your legs straight, bend forward at the waist and reach down towards your toes with your right hand.",
-     "As you reach down, simultaneously lift your left leg straight up behind you, maintaining balance.",
-     "Return to the starting position and repeat the movement with your left hand reaching towards your toes and your right leg lifting up behind you.",
-     "Keep alternating sides."
-    ]
-   }
-  },
-  {
    "id": "GWoKnIm",
    "slug": "weighted-cossack-squats",
    "art": "cossack-squat",
@@ -14084,42 +11419,6 @@
      "Engage your core and keep your chest up as you lower your body down into a squat position, pushing your hips back and bending your knees.",
      "Lower until your thighs are parallel to the ground, or as low as you can comfortably go.",
      "Pause for a moment at the bottom, then push through your heels to return to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "7Hg55JG",
-   "slug": "dumbbell-clean",
-   "art": "kettlebell-swing",
-   "primary": "glutes",
-   "secondary": [
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Advanced",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "كلين بالدمبل",
-    "en": "Dumbbell Clean"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين ومعك دمبل في كل يد بقبضة علوية.",
-     "اثنِ ركبتيك واخفض وركيك إلى وضع القرفصاء، مع إبقاء ظهرك مستقيماً وصدرك مرفوعاً.",
-     "مدّ وركيك وركبتيك بانفجار، دافعاً بكعبيك لتقفز عن الأرض.",
-     "أثناء القفز، ارفع كتفيك واسحب الدمبلين نحو كتفيك، مع إبقائهما قريبين من جسمك.",
-     "التقط الدمبلين على ارتفاع الكتفين ومرفقاك للأمام وكفاك للأعلى.",
-     "أنزل الدمبلين إلى وضع البداية بعكس الحركة."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, holding a dumbbell in each hand with an overhand grip.",
-     "Bend your knees and lower your hips into a squat position, keeping your back straight and chest up.",
-     "Explosively extend your hips and knees, driving through your heels to jump off the ground.",
-     "As you jump, shrug your shoulders and pull the dumbbells up towards your shoulders, keeping them close to your body.",
-     "Catch the dumbbells at shoulder height, with your elbows pointing forward and your palms facing up.",
-     "Lower the dumbbells back down to the starting position by reversing the movement."
     ]
    }
   },
@@ -14226,40 +11525,6 @@
    }
   },
   {
-   "id": "5WiFcYk",
-   "slug": "weighted-lunge-with-swing",
-   "art": "walking-lunge",
-   "primary": "glutes",
-   "secondary": [
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Weighted",
-   "level": "Intermediate",
-   "tips": "lunge",
-   "aka": [],
-   "name": {
-    "ar": "لانج مع أرجحة مرجّح",
-    "en": "Weighted Lunge with Swing"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين ومعك وزن في كل يد.",
-     "خذ خطوة للأمام بقدمك اليمنى وانزل إلى وضع الطعن.",
-     "أثناء الطعن للأمام، أرجح الوزنين للأمام والأعلى مع إبقاء ذراعيك مستقيمتين.",
-     "ادفع بقدمك اليمنى وعد إلى وضع البداية، مؤرجحاً الوزنين للأسفل.",
-     "كرر بقدمك اليسرى وواصل تبديل الرجلين."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, holding a weight in each hand.",
-     "Take a step forward with your right foot, lowering your body into a lunge position.",
-     "As you lunge forward, swing the weights forward and upward, keeping your arms straight.",
-     "Push off with your right foot and return to the starting position, swinging the weights back down.",
-     "Repeat with your left foot and keep alternating legs."
-    ]
-   }
-  },
-  {
    "id": "ecl28tP",
    "slug": "dumbbell-contralateral-forward-lunge",
    "art": "forward-lunge",
@@ -14336,37 +11601,6 @@
    }
   },
   {
-   "id": "u27Kcdz",
-   "slug": "bench-hip-extension",
-   "art": "glute-focused-back-extension",
-   "primary": "glutes",
-   "secondary": [
-    "hamstrings"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "تمديد الورك على المقعد",
-    "en": "Bench Hip Extension"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على مقعد وظهرك على المقعد وقدماك مسطّحتان على الأرض.",
-     "ضع يديك على المقعد للاستناد.",
-     "شدّ ألويتك وأوتار الركبة، ثم ارفع وركيك عن المقعد حتى يشكّل جسمك خطاً مستقيماً من ركبتيك إلى كتفيك.",
-     "توقف لحظة في الأعلى، ثم أنزل وركيك ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Sit on a bench with your back against the bench and your feet flat on the ground.",
-     "Place your hands on the bench for support.",
-     "Engage your glutes and hamstrings, then lift your hips off the bench until your body forms a straight line from your knees to your shoulders.",
-     "Pause for a moment at the top, then slowly lower your hips back down to the starting position."
-    ]
-   }
-  },
-  {
    "id": "JZuApnB",
    "slug": "weighted-squat",
    "art": "goblet-squat",
@@ -14397,45 +11631,6 @@
      "Engage your core and keep your chest up as you lower your hips down and back, as if sitting into a chair.",
      "Lower until your thighs are parallel to the ground, or as low as you can comfortably go.",
      "Push through your heels to stand back up, squeezing your glutes at the top."
-    ]
-   }
-  },
-  {
-   "id": "vR1vold",
-   "slug": "barbell-full-zercher-squat",
-   "art": "front-squat",
-   "primary": "glutes",
-   "secondary": [
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "squat",
-   "aka": [
-    "Zercher Squat",
-    "Zercher Squat (Barbell)"
-   ],
-   "name": {
-    "ar": "سكوات زيرشر كامل بالبار",
-    "en": "Barbell Full Zercher Squat"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وأصابعهما للخارج قليلاً.",
-     "احمل البار في ثنية مرفقيك، ويداك تمسكانه للثبات.",
-     "شدّ جذعك وأبقِ صدرك مرفوعاً وأنت تنزل وركيك للخلف والأسفل إلى وضع القرفصاء.",
-     "أبقِ ركبتيك على خط أصابع قدميك ووزنك على كعبيك.",
-     "انزل حتى يوازي فخذاك الأرض، أو إلى أدنى نقطة مريحة لك.",
-     "ادفع بكعبيك لتقف من جديد، واعصر ألويتك في أعلى الحركة."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and toes slightly turned out.",
-     "Hold the barbell in the crooks of your elbows, with your hands gripping the barbell for stability.",
-     "Engage your core and keep your chest lifted as you lower your hips back and down into a squat position.",
-     "Keep your knees in line with your toes and your weight in your heels.",
-     "Lower until your thighs are parallel to the ground, or as low as you can comfortably go.",
-     "Drive through your heels to stand back up, squeezing your glutes at the top of the movement."
     ]
    }
   },
@@ -14513,41 +11708,6 @@
    }
   },
   {
-   "id": "6sYyrRX",
-   "slug": "bent-knee-lying-twist",
-   "art": "torso-twist-stretch",
-   "primary": "glutes",
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "لف مستلقيًا والركبتان مثنيتان",
-    "en": "Bent Knee Lying Twist"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على ظهرك وركبتاك مثنيتان وقدماك مسطّحتان على الأرض.",
-     "مدّ ذراعيك إلى الجانبين، عموديتين على جسمك.",
-     "مع إبقاء ركبتيك متلاصقتين، أنزلهما ببطء إلى أحد الجانبين، محاولاً لمس الأرض بهما.",
-     "توقف لحظة، ثم شدّ جذعك وارفع ركبتيك ببطء إلى وضع البداية.",
-     "كرر الحركة إلى الجانب الآخر.",
-     "استمر في التبديل بين الجانبين."
-    ],
-    "en": [
-     "Lie flat on your back with your knees bent and feet flat on the ground.",
-     "Extend your arms out to the sides, perpendicular to your body.",
-     "Keeping your knees together, slowly lower them to one side, aiming to touch the ground with your knees.",
-     "Pause for a moment, then engage your core and slowly lift your knees back to the starting position.",
-     "Repeat the movement to the other side.",
-     "Keep alternating sides."
-    ]
-   }
-  },
-  {
    "id": "qg2PGl6",
    "slug": "barbell-glute-bridge-two-legs-on-bench",
    "art": "barbell-glute-bridge",
@@ -14577,45 +11737,6 @@
      "Engage your glutes and core muscles, then press through your heels to lift your hips off the bench, creating a straight line from your knees to your shoulders.",
      "Pause for a moment at the top, squeezing your glutes.",
      "Slowly lower your hips back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "6pTkI99",
-   "slug": "dumbbell-one-arm-snatch",
-   "art": "kettlebell-swing",
-   "primary": "glutes",
-   "secondary": [
-    "hamstrings"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Advanced",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "سناتش بذراع واحدة بالدمبل",
-    "en": "Dumbbell One Arm Snatch"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين ومعك دمبل بيد واحدة بقبضة علوية.",
-     "اثنِ ركبتيك قليلاً ومِل للأمام من الوركين، مع إبقاء ظهرك مستقيماً وصدرك مرفوعاً.",
-     "أنزل الدمبل نحو الأرض مع إبقائه قريباً من جسمك.",
-     "مدّ وركيك وركبتيك وكاحليك بانفجار، دافعاً الدمبل للأعلى في خط مستقيم.",
-     "عندما يصل الدمبل إلى ارتفاع الكتف، أدر يدك بسرعة وادفعه فوق رأسك ومدّ ذراعك تماماً.",
-     "التقط الدمبل فوق رأسك مع ثني خفيف في الركبتين والوركين.",
-     "أنزل الدمبل إلى وضع البداية بتحكم.",
-     "بدّل الذراعين وكرر."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart, holding a dumbbell in one hand with an overhand grip.",
-     "Bend your knees slightly and hinge forward at the hips, keeping your back straight and chest up.",
-     "Lower the dumbbell towards the ground, keeping it close to your body.",
-     "Explosively extend your hips, knees, and ankles, driving the dumbbell upwards in a straight line.",
-     "As the dumbbell reaches shoulder height, quickly rotate your hand and punch it overhead, fully extending your arm.",
-     "Catch the dumbbell overhead with a slight bend in your knees and hips.",
-     "Lower the dumbbell back down to the starting position in a controlled manner.",
-     "Switch arms and repeat."
     ]
    }
   },
@@ -14661,76 +11782,6 @@
      "Bend your knees and lower your body down, keeping your chest up and back straight.",
      "Continue descending until your thighs are parallel to the ground or slightly below.",
      "Pause for a moment at the bottom, then push through your heels to return to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "wfotm7S",
-   "slug": "bodyweight-drop-jump-squat",
-   "art": "jump-squat",
-   "primary": "glutes",
-   "secondary": [
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "jump",
-   "aka": [],
-   "name": {
-    "ar": "قفز سكوات من السقوط بوزن الجسم",
-    "en": "Bodyweight Drop Jump Squat"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين.",
-     "انزل إلى وضع القرفصاء بثني ركبتيك ودفع وركيك للخلف.",
-     "اقفز للأعلى بانفجار، ومدّ وركيك وركبتيك وكاحليك.",
-     "وأنت في الهواء، ضمّ قدميك بسرعة.",
-     "اهبط برفق على مشطي قدميك وانزل فوراً إلى وضع القرفصاء."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart.",
-     "Lower your body into a squat position by bending your knees and pushing your hips back.",
-     "Jump up explosively, extending your hips, knees, and ankles.",
-     "While in mid-air, quickly bring your feet together.",
-     "Land softly on the balls of your feet and immediately drop back into a squat position."
-    ]
-   }
-  },
-  {
-   "id": "5VCj6iH",
-   "slug": "barbell-hack-squat",
-   "art": "hack-squat",
-   "primary": "glutes",
-   "secondary": [
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Barbell",
-   "level": "Intermediate",
-   "tips": "squat",
-   "aka": [
-    "Hack Squat (Barbell)"
-   ],
-   "name": {
-    "ar": "هاك سكوات بالبار",
-    "en": "Barbell Hack Squat"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ واقفاً وقدماك بعرض الكتفين وأصابعهما للخارج قليلاً.",
-     "أمسك البار خلف رجليك، مستنداً على أعلى فخذيك.",
-     "أنزل جسمك بثني الركبتين والوركين مع إبقاء ظهرك مستقيماً وصدرك مرفوعاً.",
-     "واصل النزول حتى يوازي فخذاك الأرض، أو إلى أدنى نقطة مريحة لك.",
-     "توقف لحظة، ثم ادفع بكعبيك للعودة إلى وضع البداية."
-    ],
-    "en": [
-     "Start by standing with your feet shoulder-width apart and your toes slightly turned out.",
-     "Hold the barbell behind your legs, resting it on your upper thighs.",
-     "Lower your body by bending at the knees and hips, keeping your back straight and your chest up.",
-     "Continue lowering until your thighs are parallel to the ground, or as low as you can comfortably go.",
-     "Pause for a moment, then push through your heels to return to the starting position."
     ]
    }
   },
@@ -16330,42 +13381,6 @@
    }
   },
   {
-   "id": "iPm26QU",
-   "slug": "box-jump-down-with-one-leg-stabilization",
-   "art": "step-down",
-   "primary": "calves",
-   "secondary": [
-    "hamstrings",
-    "glutes"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "jump",
-   "aka": [],
-   "name": {
-    "ar": "النزول بالقفز من الصندوق مع التثبيت على ساق واحدة",
-    "en": "Box Jump Down with One Leg Stabilization"
-   },
-   "steps": {
-    "ar": [
-     "قف أمام صندوق أو منصة وقدماك بعرض الكتفين.",
-     "اثنِ ركبتيك واقفز على الصندوق، واهبط برفق بقدم على الصندوق والأخرى خارج الحافة.",
-     "ثبّت نفسك على الصندوق بالقدم التي عليه، مع إبقاء الأخرى عن الأرض.",
-     "اثبت في هذا الوضع بضع ثوانٍ، مشغّلاً ربلة الساق للحفاظ على التوازن.",
-     "انزل ببطء بالقدم التي على الصندوق، عائداً إلى وضع البداية.",
-     "كرر التمرين بالرجل الأخرى."
-    ],
-    "en": [
-     "Stand in front of a box or platform with your feet shoulder-width apart.",
-     "Bend your knees and jump onto the box, landing softly with one foot on the box and the other foot hanging off the edge.",
-     "Stabilize yourself on the box with the foot that is on it, while keeping the other foot off the ground.",
-     "Hold this position for a few seconds, engaging your calf muscles to maintain balance.",
-     "Slowly step down with the foot that is on the box, returning to the starting position.",
-     "Repeat the exercise with the other leg."
-    ]
-   }
-  },
-  {
    "id": "VW88JNd",
    "slug": "dumbbell-seated-one-leg-calf-raise-palm-up",
    "art": "seated-calf-raise",
@@ -16398,41 +13413,6 @@
      "Raise your heel as high as possible by pushing through the ball of your foot.",
      "Pause for a moment at the top, then slowly lower your heel back down.",
      "Switch legs and repeat."
-    ]
-   }
-  },
-  {
-   "id": "ywaNfuh",
-   "slug": "smith-reverse-calf-raises",
-   "art": "standing-calf-raise",
-   "primary": "calves",
-   "secondary": [
-    "hamstrings"
-   ],
-   "equipment": "Machine",
-   "level": "Beginner",
-   "tips": "calf",
-   "aka": [],
-   "name": {
-    "ar": "رفع ربلة الساق العكسي على جهاز سميث",
-    "en": "Smith Reverse Calf Raises"
-   },
-   "steps": {
-    "ar": [
-     "اضبط بار جهاز سميث على ارتفاع أسفل كتفيك مباشرة.",
-     "قف مواجهاً البار وقدماك بعرض الوركين وأصابعهما للأمام.",
-     "ضع مشطي قدميك على حافة درجة أو منصة وكعباك خارجها.",
-     "أمسك البار للاستناد، مع إبقاء ظهرك مستقيماً وجذعك مشدوداً.",
-     "ارفع كعبيك إلى أعلى ما يمكن، ناقلاً وزن جسمك إلى مشطي قدميك.",
-     "توقف لحظة في الأعلى، ثم أنزل كعبيك ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Adjust the smith machine bar to a height just below your shoulders.",
-     "Stand facing the bar with your feet hip-width apart and toes pointing forward.",
-     "Place the balls of your feet on the edge of a step or platform, with your heels hanging off.",
-     "Hold onto the bar for support, keeping your back straight and core engaged.",
-     "Raise your heels as high as possible, lifting your body weight onto the balls of your feet.",
-     "Pause for a moment at the top, then slowly lower your heels back down to the starting position."
     ]
    }
   },
@@ -16730,35 +13710,6 @@
    }
   },
   {
-   "id": "mtXengz",
-   "slug": "dumbbell-finger-curls",
-   "art": "wrist-curl",
-   "primary": "forearm",
-   "secondary": [],
-   "equipment": "Dumbbell",
-   "level": "Beginner",
-   "tips": "curl",
-   "aka": [],
-   "name": {
-    "ar": "كيرل الأصابع بالدمبل",
-    "en": "Dumbbell Finger Curls"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على مقعد أو كرسي وقدماك مسطّحتان على الأرض وظهرك مستقيم.",
-     "أمسك دمبل بيد واحدة بقبضة سفلية، وساعدك على فخذك وكفك للأعلى.",
-     "دع الدمبل يتدحرج إلى أطراف أصابعك، ثم ارفعه بثني أصابعك.",
-     "بدّل اليدين وكرر."
-    ],
-    "en": [
-     "Sit on a bench or chair with your feet flat on the ground and your back straight.",
-     "Hold a dumbbell in one hand with an underhand grip, resting your forearm on your thigh, palm facing up.",
-     "Allow the dumbbell to roll down to your fingertips, then curl it back up by flexing your fingers.",
-     "Switch hands and repeat."
-    ]
-   }
-  },
-  {
    "id": "eYmsEPR",
    "slug": "cable-reverse-wrist-curl",
    "art": "wrist-extension",
@@ -16823,69 +13774,6 @@
    }
   },
   {
-   "id": "arvaszz",
-   "slug": "modified-push-up-to-lower-arms",
-   "art": "push-up",
-   "primary": "forearm",
-   "secondary": [
-    "triceps"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "pushup",
-   "aka": [],
-   "name": {
-    "ar": "ضغط أرضي معدل إلى الساعدين",
-    "en": "Modified Push Up to Lower Arms"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ بوضعية الضغط ويداك تحت كتفيك مباشرة وجسمك في خط مستقيم.",
-     "أنزل جسمك نحو الأرض بثني مرفقيك، وأبقِهما قريبين من جانبيك.",
-     "عندما يصبح مرفقاك بزاوية 90°، أنزل ساعديك إلى الأرض مع إبقاء مرفقيك تحت كتفيك مباشرة.",
-     "توقف لحظة، ثم ادفع بكفيك لرفع ساعديك إلى وضع البداية."
-    ],
-    "en": [
-     "Start in a push-up position with your hands directly under your shoulders and your body in a straight line.",
-     "Lower your body down towards the ground by bending your elbows, keeping them close to your sides.",
-     "Once your elbows are at a 90-degree angle, lower your forearms to the ground, keeping your elbows directly under your shoulders.",
-     "Pause for a moment, then push through your palms to lift your forearms back up to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "bjqbauy",
-   "slug": "weighted-standing-hand-squeeze",
-   "art": "farmer-carry",
-   "primary": "forearm",
-   "secondary": [
-    "biceps",
-    "triceps"
-   ],
-   "equipment": "Weighted",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "عصر اليدين واقفًا مرجّح",
-    "en": "Weighted Standing Hand Squeeze"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الكتفين وأمسك وزناً في كل يد.",
-     "مدّ ذراعيك أمامك وكفاك متقابلان.",
-     "اضغط يديك معاً بأقصى قوة، مشغّلاً ساعديك.",
-     "اثبت في الضغط بضع ثوانٍ، ثم أرخِ."
-    ],
-    "en": [
-     "Stand with your feet shoulder-width apart and hold a weight in each hand.",
-     "Extend your arms straight in front of you, palms facing each other.",
-     "Squeeze your hands together as hard as you can, engaging your forearms.",
-     "Hold the squeeze for a few seconds, then release."
-    ]
-   }
-  },
-  {
    "id": "SJAA2IQ",
    "slug": "barbell-palms-up-wrist-curl-over-a-bench",
    "art": "wrist-curl",
@@ -16913,37 +13801,6 @@
      "Rest your forearms on the bench, allowing your wrists to hang off the edge.",
      "Keeping your forearms stationary, exhale and curl your wrists upwards as far as possible.",
      "Hold the contracted position for a brief pause, then inhale and slowly lower the barbell back to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "mym4hJo",
-   "slug": "dumbbell-lying-pronation",
-   "art": "wrist-extension",
-   "primary": "forearm",
-   "secondary": [
-    "biceps"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "كب الساعد مستلقيًا بالدمبل",
-    "en": "Dumbbell Lying Pronation"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد وصدرك للأسفل وذراعاك ممدودتان للأسفل، ومعك دمبل في كل يد.",
-     "أدر كفيك حتى يصبحا للأعلى.",
-     "مع إبقاء عضديك ثابتين، ازفر وارفع الدمبلين وأنت تدير كفيك للأسفل.",
-     "استنشق وأنزل الدمبلين ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on a bench with your chest facing down and your arms extended straight down, holding a dumbbell in each hand.",
-     "Rotate your palms so they are facing up.",
-     "Keeping your upper arms stationary, exhale and curl the dumbbells as you rotate your palms to face down.",
-     "Inhale and slowly lower the dumbbells back to the starting position."
     ]
    }
   },
@@ -17011,74 +13868,6 @@
      "Keep your back straight and your elbows close to your body.",
      "Slowly curl your wrists upwards, bringing the barbell towards your body.",
      "Pause for a moment at the top, then slowly lower the barbell back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "bd5b860",
-   "slug": "wrist-rollerer",
-   "art": "wrist-curl",
-   "primary": "forearm",
-   "secondary": [
-    "biceps",
-    "triceps"
-   ],
-   "equipment": "Weighted",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "أداة لف المعصم",
-    "en": "Wrist Rollerer"
-   },
-   "steps": {
-    "ar": [
-     "ثبّت وزناً في أحد طرفي حبل أو قضيب.",
-     "أمسك الطرف الآخر من الحبل أو القضيب بكلتا يديك وكفاك للأسفل.",
-     "قف وقدماك بعرض الكتفين وذراعاك ممدودتان تماماً أمامك.",
-     "لفّ الوزن ببطء للأعلى نحو يديك بثني رسغيك.",
-     "توقف لحظة في الأعلى، ثم أنزل الوزن ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Attach a weight to one end of a rope or bar.",
-     "Hold the other end of the rope or bar with both hands, palms facing down.",
-     "Stand with your feet shoulder-width apart and your arms fully extended in front of you.",
-     "Slowly roll the weight up towards your hands by flexing your wrists.",
-     "Pause for a moment at the top, then slowly lower the weight back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "7RWNjiB",
-   "slug": "dumbbell-lying-pronation-on-floor",
-   "art": "wrist-extension",
-   "primary": "forearm",
-   "secondary": [
-    "biceps",
-    "triceps"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "كب الساعد مستلقيًا على الأرض بالدمبل",
-    "en": "Dumbbell Lying Pronation on Floor"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على الأرض ووجهك للأسفل وذراعاك ممدودتان أمامك، ومعك دمبل في كل يد.",
-     "أدر كفيك حتى يصبحا للأسفل نحو الأرض.",
-     "مع إبقاء ذراعيك مستقيمتين، ارفع الدمبلين عن الأرض بشدّ ساعديك.",
-     "واصل الرفع حتى ينقبض ساعداك تماماً ويصبح الدمبلان بمستوى الكتفين.",
-     "اثبت لحظة، ثم أنزل الدمبلين ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on the floor with your face down and your arms extended straight out in front of you, holding a dumbbell in each hand.",
-     "Rotate your palms so they are facing down towards the floor.",
-     "Keeping your arms straight, lift the dumbbells off the floor by contracting your forearms.",
-     "Continue lifting until your forearms are fully contracted and the dumbbells are at shoulder level.",
-     "Hold for a moment, then slowly lower the dumbbells back down to the starting position."
     ]
    }
   },
@@ -17151,37 +13940,6 @@
    }
   },
   {
-   "id": "M2Pm3zj",
-   "slug": "dumbbell-lying-supination",
-   "art": "wrist-curl",
-   "primary": "forearm",
-   "secondary": [
-    "biceps"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "بسط الساعد مستلقيًا بالدمبل",
-    "en": "Dumbbell Lying Supination"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على مقعد مستوٍ وقدماك مسطّحتان على الأرض.",
-     "أمسك دمبل في كل يد وكفاك للأعلى وذراعاك ممدودتان تماماً.",
-     "مع إبقاء عضديك ثابتين، ارفع الدمبلين نحو كتفيك بشدّ ساعديك.",
-     "توقف لحظة في الأعلى، ثم أنزل الدمبلين ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on a bench with your feet flat on the ground.",
-     "Hold a dumbbell in each hand with your palms facing up and your arms fully extended.",
-     "Keeping your upper arms stationary, curl the dumbbells towards your shoulders by contracting your forearms.",
-     "Pause for a moment at the top, then slowly lower the dumbbells back to the starting position."
-    ]
-   }
-  },
-  {
    "id": "2qTvJAZ",
    "slug": "barbell-standing-back-wrist-curl",
    "art": "wrist-extension",
@@ -17209,37 +13967,6 @@
      "Rest the barbell on the back of your hands with your palms facing down and your fingers pointing towards your body.",
      "Keeping your upper arms stationary, exhale and curl your wrists upwards as far as possible.",
      "Hold the contracted position for a brief pause, then inhale and slowly lower the barbell back to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "rEhi2o5",
-   "slug": "dumbbell-lying-supination-on-floor",
-   "art": "wrist-curl",
-   "primary": "forearm",
-   "secondary": [
-    "biceps"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "بسط الساعد مستلقيًا على الأرض بالدمبل",
-    "en": "Dumbbell Lying Supination on Floor"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على ظهرك على الأرض ورجلاك ممدودتان وذراعاك بجانبيك، ومعك دمبل في كل يد.",
-     "أدر كفيك للأعلى، مع إبقاء مرفقيك قريبين من جانبيك.",
-     "ارفع الدمبلين ببطء نحو كتفيك، واعصر ساعديك.",
-     "توقف لحظة في الأعلى، ثم أنزل الدمبلين ببطء إلى وضع البداية."
-    ],
-    "en": [
-     "Lie flat on your back on the floor with your legs extended and your arms by your sides, holding a dumbbell in each hand.",
-     "Rotate your palms to face up, keeping your elbows close to your sides.",
-     "Slowly curl the dumbbells towards your shoulders, squeezing your forearms.",
-     "Pause for a moment at the top, then slowly lower the dumbbells back down to the starting position."
     ]
    }
   },
@@ -17366,35 +14093,6 @@
      "Grasp the handles with an overhand grip and keep your arms straight.",
      "Keeping your back straight, lift your shoulders up towards your ears as high as possible.",
      "Hold the contraction for a moment, then slowly lower your shoulders back down to the starting position."
-    ]
-   }
-  },
-  {
-   "id": "7xeukSt",
-   "slug": "scapula-dips",
-   "art": "dip",
-   "primary": "trapezius",
-   "secondary": [],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "triceps",
-   "aka": [],
-   "name": {
-    "ar": "ديبس لوح الكتف",
-    "en": "Scapula Dips"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ واقفاً وقدماك بعرض الكتفين وذراعاك ممدودتان أمامك.",
-     "اثنِ ركبتيك قليلاً ومِل للأمام من الوركين مع إبقاء ظهرك مستقيماً.",
-     "أنزل جسمك بثني مرفقيك وضمّ لوحي كتفيك، كأنك تحاول عصر قلم رصاص بينهما.",
-     "توقف لحظة في الأسفل، ثم ادفع بيديك لمدّ مرفقيك والعودة إلى وضع البداية."
-    ],
-    "en": [
-     "Start by standing with your feet shoulder-width apart and your arms extended in front of you.",
-     "Bend your knees slightly and hinge forward at the hips, keeping your back straight.",
-     "Lower your body by bending your elbows and retracting your shoulder blades, as if you are trying to squeeze a pencil between them.",
-     "Pause for a moment at the bottom, then push through your hands to extend your elbows and return to the starting position."
     ]
    }
   },
@@ -17618,112 +14316,6 @@
    }
   },
   {
-   "id": "SiWCcTN",
-   "slug": "power-clean",
-   "art": "deadlift",
-   "primary": "hamstrings",
-   "secondary": [
-    "glutes",
-    "calves"
-   ],
-   "equipment": "Barbell",
-   "level": "Advanced",
-   "tips": "general",
-   "aka": [
-    "Power Clean (Barbell)"
-   ],
-   "name": {
-    "ar": "باور كلين",
-    "en": "Power Clean"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ والبار على الأرض أمامك وقدماك بعرض الكتفين.",
-     "انحنِ وأمسك البار بقبضة علوية أوسع قليلاً من عرض الكتفين.",
-     "أبقِ ظهرك مستقيماً وصدرك مرفوعاً وأنت ترفع البار عن الأرض بمدّ وركيك وركبتيك.",
-     "عندما يصل البار إلى منتصف فخذيك، اسحبه للأعلى بانفجار، رافعاً كتفيك ومرفقيك عالياً وإلى الجانبين.",
-     "عندما يبلغ البار أعلى نقطة، انزل تحته بسرعة، وأدر مرفقيك والتقطه على كتفيك في وضعية القرفصاء الأمامي.",
-     "قف بالبار، ومدّ وركيك وركبتيك تماماً.",
-     "أنزل البار إلى وضع البداية، مع التحكم بالوزن طوال الحركة."
-    ],
-    "en": [
-     "Start with the barbell on the ground in front of you, with your feet shoulder-width apart.",
-     "Bend down and grip the barbell with an overhand grip, slightly wider than shoulder-width apart.",
-     "Keep your back straight and chest up as you lift the barbell off the ground, extending your hips and knees.",
-     "As the barbell reaches your mid-thigh, explosively pull it upwards, shrugging your shoulders and pulling your elbows high and to the sides.",
-     "As the barbell reaches its highest point, quickly drop underneath it, rotating your elbows around and catching the barbell on your shoulders in a front squat position.",
-     "Stand up with the barbell, fully extending your hips and knees.",
-     "Lower the barbell back down to the starting position, keeping control of the weight throughout the movement."
-    ]
-   }
-  },
-  {
-   "id": "LNE3wfo",
-   "slug": "single-leg-platform-slide",
-   "art": "towel-hamstring-curl",
-   "primary": "hamstrings",
-   "secondary": [
-    "glutes"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "انزلاق المنصة بساق واحدة",
-    "en": "Single Leg Platform Slide"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ واقفاً بقدم واحدة على منصة أو لوح انزلاق.",
-     "اثنِ ركبتك قليلاً وازلق القدم التي على المنصة للخلف، مع مدّ رجلك.",
-     "أبقِ جذعك مشدوداً وحافظ على استقامة جسمك طوال الحركة.",
-     "عد ببطء إلى وضع البداية بإرجاع قدمك إلى مكانها الأول.",
-     "بدّل الرجلين وكرر."
-    ],
-    "en": [
-     "Start by standing with one foot on a platform or slide board.",
-     "Bend your knee slightly and slide the foot on the platform backward, extending your leg.",
-     "Keep your core engaged and maintain a straight posture throughout the movement.",
-     "Slowly return to the starting position by sliding your foot back to the initial position.",
-     "Switch legs and repeat."
-    ]
-   }
-  },
-  {
-   "id": "C5jncD2",
-   "slug": "standing-single-leg-curl",
-   "art": "leg-curl",
-   "primary": "hamstrings",
-   "secondary": [
-    "glutes"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "legMachine",
-   "aka": [],
-   "name": {
-    "ar": "كيرل ساق واحدة واقفًا",
-    "en": "Standing Single Leg Curl"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الوركين ويداك على وركيك.",
-     "انقل وزنك إلى رجلك اليسرى وارفع قدمك اليمنى عن الأرض بثني ركبتك.",
-     "ارفع كعبك الأيمن ببطء نحو ألويتك، واعصر أوتار الركبة.",
-     "توقف لحظة في الأعلى، ثم أنزل قدمك اليمنى ببطء إلى وضع البداية.",
-     "بدّل الرجلين وكرر."
-    ],
-    "en": [
-     "Stand with your feet hip-width apart and your hands on your hips.",
-     "Shift your weight onto your left leg and lift your right foot off the ground, bending your knee.",
-     "Slowly curl your right heel towards your glutes, squeezing your hamstring.",
-     "Pause for a moment at the top, then slowly lower your right foot back down to the starting position.",
-     "Switch legs and repeat."
-    ]
-   }
-  },
-  {
    "id": "seated-leg-curl",
    "slug": "seated-leg-curl",
    "art": "seated-leg-curl",
@@ -17864,40 +14456,6 @@
    }
   },
   {
-   "id": "lying-hamstring-walkout",
-   "slug": "lying-hamstring-walkout",
-   "art": "lying-hamstring-walkout",
-   "primary": "hamstrings",
-   "secondary": [
-    "glutes",
-    "abdomen"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "المشي بالكعبين لأوتار الركبة مستلقيًا",
-    "en": "Lying Hamstring Walkout"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على ظهرك وركبتاك مثنيتان وارفع وركيك في وضعية الجسر.",
-     "أبقِ وركيك مرفوعين طوال التمرين.",
-     "امشِ بكعبيك للخارج خطوة خطوة حتى تكاد رجلاك تستقيمان.",
-     "أعدهما بالمشي بالطريقة نفسها.",
-     "توقف إذا بدأ وركاك بالهبوط نحو الأرض."
-    ],
-    "en": [
-     "Lie on your back with your knees bent and lift your hips into a bridge.",
-     "Keep your hips up for the whole exercise.",
-     "Walk your heels out step by step until your legs are almost straight.",
-     "Walk them back in the same way.",
-     "Stop if your hips start to drop towards the floor."
-    ]
-   }
-  },
-  {
    "id": "stability-ball-hamstring-curl",
    "slug": "stability-ball-hamstring-curl",
    "art": "stability-ball-hamstring-curl",
@@ -17928,40 +14486,6 @@
      "Pull the ball towards your glutes by bending your knees.",
      "Keep your hips high while the ball rolls in.",
      "Push the ball back out slowly until your legs are straight."
-    ]
-   }
-  },
-  {
-   "id": "hamstring-stretch",
-   "slug": "hamstring-stretch",
-   "art": "hamstring-stretch",
-   "primary": "hamstrings",
-   "secondary": [
-    "calves",
-    "back"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "stretch",
-   "aka": [],
-   "name": {
-    "ar": "إطالة أوتار الركبة",
-    "en": "Hamstring Stretch"
-   },
-   "steps": {
-    "ar": [
-     "اجلس على الأرض وإحدى رجليك مستقيمة والأخرى مطوية.",
-     "أبقِ ظهرك ممدوداً ولا تقوّسه.",
-     "مِل للأمام فوق الرجل المستقيمة.",
-     "مدّ يدك نحو قدمك حتى تشعر بشدّ أوتار الركبة.",
-     "اثبت في التمدد، ثم بدّل الرجلين."
-    ],
-    "en": [
-     "Sit on the floor with one leg straight and the other tucked in.",
-     "Keep your back long instead of rounding it.",
-     "Hinge forward over the straight leg.",
-     "Reach towards your foot until you feel the hamstring pull.",
-     "Hold the stretch, then change legs."
     ]
    }
   },
@@ -18307,40 +14831,6 @@
    }
   },
   {
-   "id": "kettlebell-high-pull",
-   "slug": "kettlebell-high-pull",
-   "art": "upright-row",
-   "primary": "trapezius",
-   "secondary": [
-    "shoulders",
-    "glutes"
-   ],
-   "equipment": "Kettlebell",
-   "level": "Advanced",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "سحب عالٍ بالكيتل بيل",
-    "en": "Kettlebell High Pull"
-   },
-   "steps": {
-    "ar": [
-     "استعد كما للأرجحة، والكيتل بيل بين قدميك.",
-     "مِل من الوركين وأرجع الكيتل بيل للخلف، ثم ادفع وركيك للأمام بقوة.",
-     "مع ارتفاع الكيتل بيل، اسحب مرفقك عالياً وللخلف.",
-     "يجب أن ينتهي الكيتل بيل أمام كتفك لا فوق رأسك.",
-     "وجّهه للأسفل إلى الإمالة التالية."
-    ],
-    "en": [
-     "Set up as if for a swing, kettlebell between your feet.",
-     "Hinge and hike the bell back, then snap your hips forward.",
-     "As the bell rises, pull your elbow high and back.",
-     "The bell should end up in front of your shoulder, not overhead.",
-     "Guide it back down into the next hinge."
-    ]
-   }
-  },
-  {
    "id": "kettlebell-shrug",
    "slug": "kettlebell-shrug",
    "art": "dumbbell-shrug",
@@ -18573,74 +15063,6 @@
    }
   },
   {
-   "id": "rNG3fly",
-   "slug": "ring-chest-fly",
-   "art": "cable-fly",
-   "primary": "chest",
-   "secondary": [
-    "shoulders",
-    "abdomen"
-   ],
-   "equipment": "Rings",
-   "level": "Advanced",
-   "tips": "fly",
-   "aka": [],
-   "name": {
-    "ar": "تفتيح الصدر على الحلقات",
-    "en": "Ring Chest Fly"
-   },
-   "steps": {
-    "ar": [
-     "اضبط الحلقات على ارتفاع الصدر ومِل للأمام وذراعاك أمامك.",
-     "أبقِ ثنياً بسيطاً في مرفقيك وجسمك على خط واحد.",
-     "افتح ذراعيك إلى الجانبين، ودع صدرك يتمدد بتحكم.",
-     "اجمع الحلقات بعصر صدرك لا بثني ذراعيك.",
-     "ارجع بقدميك للخلف لتصعيب التمرين، وللأمام لتسهيله."
-    ],
-    "en": [
-     "Set the rings at chest height and lean forward with arms out in front.",
-     "Keep a soft bend in your elbows and your body in one line.",
-     "Open your arms out to the sides, letting your chest stretch under control.",
-     "Pull the rings back together by squeezing your chest, not by bending your arms.",
-     "Walk your feet back to make it harder, forward to make it easier."
-    ]
-   }
-  },
-  {
-   "id": "rNG4tri",
-   "slug": "ring-triceps-extension",
-   "art": "dumbbell-overhead-tricep-extension",
-   "primary": "triceps",
-   "secondary": [
-    "chest",
-    "abdomen"
-   ],
-   "equipment": "Rings",
-   "level": "Advanced",
-   "tips": "triceps",
-   "aka": [],
-   "name": {
-    "ar": "تمديد الترايسبس على الحلقات",
-    "en": "Ring Triceps Extension"
-   },
-   "steps": {
-    "ar": [
-     "اضبط الحلقات على ارتفاع الخصر ومِل للأمام وذراعاك مستقيمتان.",
-     "أبقِ جسمك على خط واحد من رأسك إلى كعبيك.",
-     "اثنِ من المرفقين فقط، ودع يديك تتحركان فوق رأسك.",
-     "توقف عندما يصل ساعداك إلى الحلقات، ثم ادفع حتى تستقيم ذراعاك.",
-     "أبقِ مرفقيك متجهين للأمام طوال الحركة."
-    ],
-    "en": [
-     "Set the rings at waist height and lean forward with straight arms.",
-     "Keep your body in one line from head to heels.",
-     "Bend only at the elbows, letting your hands travel over your head.",
-     "Stop when your forearms reach the rings, then press back to straight arms.",
-     "Keep your elbows pointing forward the whole way."
-    ]
-   }
-  },
-  {
    "id": "rNG5pul",
    "slug": "ring-pull-up",
    "art": "pull-up",
@@ -18743,40 +15165,6 @@
    }
   },
   {
-   "id": "rNG8fac",
-   "slug": "ring-face-pull",
-   "art": "face-pull",
-   "primary": "shoulders",
-   "secondary": [
-    "back",
-    "trapezius"
-   ],
-   "equipment": "Rings",
-   "level": "Beginner",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "سحب للوجه على الحلقات",
-    "en": "Ring Face Pull"
-   },
-   "steps": {
-    "ar": [
-     "أمسك الحلقات على ارتفاع الرأس ومِل للخلف وذراعاك مستقيمتان.",
-     "أبقِ جسمك على خط واحد من كتفيك إلى كعبيك.",
-     "باعد الحلقات واسحبها نحو جبهتك ومرفقاك مرتفعان.",
-     "اعصر الدالية الخلفية ثانية في النهاية.",
-     "انزل ببطء وأبقِ رقبتك مرتخية."
-    ],
-    "en": [
-     "Hold the rings at head height and lean back with straight arms.",
-     "Keep your body in one line from shoulders to heels.",
-     "Pull the rings apart and towards your forehead, elbows high.",
-     "Squeeze your rear shoulders for a second at the end.",
-     "Lower slowly and keep your neck relaxed."
-    ]
-   }
-  },
-  {
    "id": "rNG9cur",
    "slug": "ring-biceps-curl",
    "art": "bicep-curl",
@@ -18811,74 +15199,6 @@
    }
   },
   {
-   "id": "rNGaham",
-   "slug": "ring-hamstring-curl",
-   "art": "nordic-hamstring-curl",
-   "primary": "hamstrings",
-   "secondary": [
-    "glutes",
-    "abdomen"
-   ],
-   "equipment": "Rings",
-   "level": "Intermediate",
-   "tips": "legMachine",
-   "aka": [],
-   "name": {
-    "ar": "كيرل أوتار الركبة على الحلقات",
-    "en": "Ring Hamstring Curl"
-   },
-   "steps": {
-    "ar": [
-     "استلقِ على ظهرك وكعباك في الحلقات المضبوطة فوق الأرض مباشرة.",
-     "ارفع وركيك حتى يشكّل جسمك خطاً واحداً من كتفيك إلى كعبيك.",
-     "اسحب كعبيك نحو مؤخرتك بثني ركبتيك.",
-     "أبقِ وركيك مرفوعين طوال الحركة، ثم مدّ رجليك ببطء.",
-     "أنزل وركيك إلى الأرض للراحة بين المجموعات."
-    ],
-    "en": [
-     "Lie on your back with your heels in the rings, set just off the floor.",
-     "Lift your hips so your body makes one line from shoulders to heels.",
-     "Pull your heels towards your backside by bending your knees.",
-     "Keep your hips high the whole way, then straighten your legs slowly.",
-     "Drop your hips to the floor to rest between sets."
-    ]
-   }
-  },
-  {
-   "id": "rNGbrol",
-   "slug": "ring-ab-rollout",
-   "art": "ab-wheel",
-   "primary": "abdomen",
-   "secondary": [
-    "shoulders",
-    "back"
-   ],
-   "equipment": "Rings",
-   "level": "Advanced",
-   "tips": "core",
-   "aka": [],
-   "name": {
-    "ar": "دحرجة البطن على الحلقات",
-    "en": "Ring Ab Rollout"
-   },
-   "steps": {
-    "ar": [
-     "أمسك الحلقات على ارتفاع الورك وذراعاك مستقيمتان ومِل عليها.",
-     "شدّ بطنك واعصر ألويتك حتى يبقى ظهرك مستوياً.",
-     "دع ذراعيك تمتدان فوق رأسك مع نزول جسمك للأمام.",
-     "انزل فقط بالقدر الذي تستطيع الثبات فيه دون أن يهبط وركاك.",
-     "اسحب الحلقات إلى وركيك للعودة."
-    ],
-    "en": [
-     "Hold the rings at hip height with straight arms and lean in.",
-     "Brace your abs and squeeze your glutes so your back stays flat.",
-     "Let your arms travel out overhead as your body lowers forward.",
-     "Go only as far as you can hold without your hips sagging.",
-     "Pull the rings back down to your hips to return."
-    ]
-   }
-  },
-  {
    "id": "rNGclsi",
    "slug": "ring-l-sit",
    "art": "l-sit-hold",
@@ -18909,75 +15229,6 @@
      "Lift your legs until they are straight out in front of you.",
      "Hold the position, breathing steadily, with your toes pointed.",
      "Bend your knees to come out of it before your form breaks."
-    ]
-   }
-  },
-  {
-   "id": "rNGdsup",
-   "slug": "ring-support-hold",
-   "art": "dip",
-   "primary": "shoulders",
-   "secondary": [
-    "triceps",
-    "abdomen"
-   ],
-   "equipment": "Rings",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [],
-   "name": {
-    "ar": "ثبات الارتكاز على الحلقات",
-    "en": "Ring Support Hold"
-   },
-   "steps": {
-    "ar": [
-     "أمسك الحلقات واقفز إلى وضع الارتكاز وذراعاك مستقيمتان.",
-     "أدر الحلقات للخارج حتى يصبح كفاك للأمام.",
-     "أنزل كتفيك واعصر ألويتك وبطنك.",
-     "اثبت دون حركة، ولا تدع الحلقات تهتز أو تنجرف.",
-     "انزل قبل أن يغلبك الارتعاش."
-    ],
-    "en": [
-     "Grip the rings and jump into support with your arms locked.",
-     "Turn the rings out so your palms face forward.",
-     "Pull your shoulders down and squeeze your glutes and abs.",
-     "Hold still, without letting the rings wobble or drift.",
-     "Step down before the shake gets the better of you."
-    ]
-   }
-  },
-  {
-   "id": "rNGemus",
-   "slug": "ring-muscle-up",
-   "art": "pull-up",
-   "primary": "back",
-   "secondary": [
-    "chest",
-    "triceps",
-    "shoulders"
-   ],
-   "equipment": "Rings",
-   "level": "Advanced",
-   "tips": "row",
-   "aka": [],
-   "name": {
-    "ar": "ماسل أب على الحلقات",
-    "en": "Ring Muscle-Up"
-   },
-   "steps": {
-    "ar": [
-     "تعلّق على الحلقات بالقبضة الزائفة ورسغاك فوقها.",
-     "اسحب بانفجار، مقرّباً الحلقات من صدرك.",
-     "مِل للأمام ومرّر كتفيك فوق الحلقات وأنت تتجاوزها.",
-     "ادفع من وضع الديبس حتى تستقيم ذراعاك في الارتكاز.",
-     "انزل بالطريقة نفسها، بتحكم، خطوة بخطوة."
-    ],
-    "en": [
-     "Hang from the rings with a false grip, wrists over the rings.",
-     "Pull explosively, bringing the rings to your chest.",
-     "Lean forward and roll your shoulders over the rings as you pass them.",
-     "Press out of the dip until your arms are locked in support.",
-     "Come down the same way, under control, one step at a time."
     ]
    }
   },
@@ -19199,79 +15450,6 @@
    }
   },
   {
-   "id": "outdoor-hike",
-   "slug": "hiking",
-   "art": "treadmill-incline-walk",
-   "primary": "glutes",
-   "secondary": [
-    "quads",
-    "calves",
-    "hamstrings"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Beginner",
-   "tips": "general",
-   "aka": [
-    "Hike"
-   ],
-   "name": {
-    "ar": "المشي الجبلي",
-    "en": "Hiking"
-   },
-   "steps": {
-    "ar": [
-     "ارتدِ حذاءً جيد الثبات وخذ معك ماءً.",
-     "قصّر خطوتك في الصعود الحاد وحافظ على إيقاع ثابت.",
-     "مِل قليلاً مع المنحدر صعوداً واثنِ ركبتيك نزولاً.",
-     "خذ استراحات قصيرة قبل أن تُنهك لا بعدها."
-    ],
-    "en": [
-     "Wear shoes with good grip and bring water.",
-     "Shorten your stride on steep climbs and keep a steady rhythm.",
-     "Lean slightly into the slope going up and bend your knees going down.",
-     "Take short breaks before you are exhausted, not after."
-    ]
-   }
-  },
-  {
-   "id": "swim",
-   "slug": "swimming",
-   "art": "swimming",
-   "primary": "back",
-   "secondary": [
-    "shoulders",
-    "chest",
-    "triceps"
-   ],
-   "equipment": "Other",
-   "level": "Intermediate",
-   "tips": "row",
-   "aka": [
-    "Swim",
-    "Pool Swim"
-   ],
-   "name": {
-    "ar": "السباحة",
-    "en": "Swimming"
-   },
-   "steps": {
-    "ar": [
-     "قم بالإحماء ببضعة أطوال سهلة.",
-     "أبقِ جسمك ممدوداً ومستوياً ورأسك على خط عمودك الفقري.",
-     "مدّ ذراعك للأمام مع كل ضربة واسحب الماء للخلف إلى ما بعد وركيك.",
-     "تنفّس من الجانب بإيقاع ضرباتك.",
-     "سجّل المسافة الكلية والوقت الذي قضيته في السباحة."
-    ],
-    "en": [
-     "Warm up with a few easy lengths.",
-     "Keep your body long and flat, with your head in line with your spine.",
-     "Reach forward on each stroke and pull the water back past your hips.",
-     "Breathe to the side in rhythm with your strokes.",
-     "Log the total distance and the time you spent swimming."
-    ]
-   }
-  },
-  {
    "id": "leg-extension",
    "slug": "leg-extension",
    "art": "leg-extension",
@@ -19449,41 +15627,6 @@
      "Hold the sleeve with both hands or a V-handle.",
      "Row the bar to your stomach, driving your elbows back.",
      "Lower it slowly until your arms are straight."
-    ]
-   }
-  },
-  {
-   "id": "jefferson-curl",
-   "slug": "jefferson-curl",
-   "art": "toe-touch",
-   "primary": "hamstrings",
-   "secondary": [
-    "back"
-   ],
-   "equipment": "Barbell",
-   "level": "Advanced",
-   "tips": "general",
-   "aka": [
-    "Jefferson Curl (Barbell)"
-   ],
-   "name": {
-    "ar": "كيرل جيفرسون",
-    "en": "Jefferson Curl"
-   },
-   "steps": {
-    "ar": [
-     "قف على صندوق وأنت تمسك باراً خفيفاً أو دمبلاً.",
-     "ضمّ ذقنك وانحنِ للأسفل فقرة تلو الأخرى.",
-     "أبقِ رجليك مستقيمتين ودع الوزن يتدلى أسفل قدميك.",
-     "انزل فقط بقدر ما تسمح به أوتار الركبة دون ألم.",
-     "افرد عمودك الفقري ببطء من الأسفل فقرة فوق فقرة."
-    ],
-    "en": [
-     "Stand on a box holding a light barbell or dumbbell.",
-     "Tuck your chin and roll down one vertebra at a time.",
-     "Keep your legs straight and let the weight hang below your feet.",
-     "Go only as far as your hamstrings allow without pain.",
-     "Stack your spine back up slowly from the bottom."
     ]
    }
   },
@@ -19825,82 +15968,6 @@
    }
   },
   {
-   "id": "renegade-row",
-   "slug": "renegade-row",
-   "art": "one-arm-dumbbell-row",
-   "primary": "back",
-   "secondary": [
-    "abdomen",
-    "biceps",
-    "shoulders"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Advanced",
-   "tips": "row",
-   "aka": [
-    "Renegade Row (Dumbbell)",
-    "Plank Row"
-   ],
-   "name": {
-    "ar": "تجديف المتمرد",
-    "en": "Renegade Row"
-   },
-   "steps": {
-    "ar": [
-     "ضع دمبلين على الأرض وخذ وضعية البلانك على مقبضيهما.",
-     "باعد قدميك حتى يبقى وركاك مستويين.",
-     "اسحب أحد الدمبلين إلى أضلاعك دون لفّ جسمك.",
-     "ضعه برفق واسحب بالجانب الآخر.",
-     "أبقِ وركيك ثابتين طوال المجموعة."
-    ],
-    "en": [
-     "Set two dumbbells on the floor and take a plank on the handles.",
-     "Spread your feet wide so your hips stay level.",
-     "Row one dumbbell to your ribs without twisting your body.",
-     "Set it down softly and row the other side.",
-     "Keep your hips still for the whole set."
-    ]
-   }
-  },
-  {
-   "id": "dumbbell-thruster",
-   "slug": "dumbbell-thruster",
-   "art": "front-squat",
-   "primary": "quads",
-   "secondary": [
-    "shoulders",
-    "glutes",
-    "triceps"
-   ],
-   "equipment": "Dumbbell",
-   "level": "Intermediate",
-   "tips": "general",
-   "aka": [
-    "Thruster",
-    "Thruster (Dumbbell)"
-   ],
-   "name": {
-    "ar": "ثرستر بالدمبل",
-    "en": "Dumbbell Thruster"
-   },
-   "steps": {
-    "ar": [
-     "أمسك دمبل عند كل كتف ومرفقاك للأمام.",
-     "انزل بالقرفصاء حتى يوازي فخذاك الأرض على الأقل.",
-     "اندفع من الأسفل بقوة.",
-     "دع هذه السرعة ترفع الدمبلين مباشرة فوق رأسك.",
-     "أعدهما إلى كتفيك وانتقل إلى القرفصاء التالية."
-    ],
-    "en": [
-     "Hold a dumbbell at each shoulder with your elbows in front.",
-     "Squat down until your thighs are at least parallel.",
-     "Drive up hard out of the bottom.",
-     "Let that speed carry the dumbbells straight overhead.",
-     "Bring them back to your shoulders and go into the next squat."
-    ]
-   }
-  },
-  {
    "id": "cable-straight-arm-pulldown",
    "slug": "cable-straight-arm-pulldown",
    "art": "straight-arm-pulldown",
@@ -20162,81 +16229,6 @@
    }
   },
   {
-   "id": "broad-jump",
-   "slug": "broad-jump",
-   "art": "jump-squat",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "hamstrings",
-    "calves"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "jump",
-   "aka": [
-    "Standing Broad Jump",
-    "Standing Long Jump"
-   ],
-   "name": {
-    "ar": "القفز العريض",
-    "en": "Broad Jump"
-   },
-   "steps": {
-    "ar": [
-     "قف وقدماك بعرض الوركين خلف خط.",
-     "أرجح ذراعيك للخلف وانزل في ربع قرفصاء محمّلاً وركيك.",
-     "اقفز للأمام أبعد ما تستطيع، دافعاً ذراعيك أمامك.",
-     "اهبط على القدمين بركبتين مرنتين.",
-     "ارجع مشياً إلى الخط واستعد قبل القفزة التالية."
-    ],
-    "en": [
-     "Stand with your feet hip-width apart behind a line.",
-     "Swing your arms back and load your hips into a quarter squat.",
-     "Jump forward as far as you can, throwing your arms ahead.",
-     "Land on both feet with soft knees.",
-     "Walk back to the line and reset before the next jump."
-    ]
-   }
-  },
-  {
-   "id": "jumping-lunge",
-   "slug": "jumping-lunge",
-   "art": "forward-lunge",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "calves"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "lunge",
-   "aka": [
-    "Jump Lunge",
-    "Split Jump"
-   ],
-   "name": {
-    "ar": "لانج قافز",
-    "en": "Jumping Lunge"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ في وضع الطعن وركبتاك مثنيتان.",
-     "اقفز للأعلى مباشرة وبدّل رجليك في الهواء.",
-     "اهبط برفق في وضع الطعن والقدم الأخرى في الأمام.",
-     "دع ركبتيك تنثنيان لامتصاص الهبوط.",
-     "واصل تبديل الرجلين دون توقف بين التكرارات."
-    ],
-    "en": [
-     "Start in a lunge with both knees bent.",
-     "Jump straight up and switch your legs in the air.",
-     "Land softly in a lunge with the other foot forward.",
-     "Let your knees bend to absorb the landing.",
-     "Keep swapping legs without pausing between reps."
-    ]
-   }
-  },
-  {
    "id": "jump-squat",
    "slug": "jump-squat",
    "art": "jump-squat",
@@ -20310,44 +16302,6 @@
    }
   },
   {
-   "id": "plank-up-down",
-   "slug": "plank-up-down",
-   "art": "plank-shoulder-tap",
-   "primary": "abdomen",
-   "secondary": [
-    "shoulders",
-    "triceps",
-    "chest"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "plank",
-   "aka": [
-    "Up Down Plank",
-    "Commando Plank"
-   ],
-   "name": {
-    "ar": "بلانك صعودًا ونزولًا",
-    "en": "Plank Up-Down"
-   },
-   "steps": {
-    "ar": [
-     "ابدأ في بلانك على الساعدين ومرفقاك تحت كتفيك.",
-     "ادفع الأرض بيد ثم بالأخرى لترتفع.",
-     "أنهِ في بلانك بذراعين مستقيمتين دون أن يتمايل وركاك.",
-     "انزل على ساعد واحد في كل مرة.",
-     "بدّل الذراع التي تبدأ بها في كل تكرار."
-    ],
-    "en": [
-     "Start in a forearm plank with your elbows under your shoulders.",
-     "Press one hand into the floor and then the other to push up.",
-     "Finish in a straight-arm plank without rocking your hips.",
-     "Drop back onto one forearm at a time.",
-     "Alternate which arm leads each rep."
-    ]
-   }
-  },
-  {
    "id": "dumbbell-reverse-lunge",
    "slug": "dumbbell-reverse-lunge",
    "art": "reverse-lunge",
@@ -20381,43 +16335,6 @@
      "Keep your front shin upright and your chest tall.",
      "Push through the front heel to bring the back foot home.",
      "Finish all the reps on one side before swapping."
-    ]
-   }
-  },
-  {
-   "id": "box-jump",
-   "slug": "box-jump",
-   "art": "jump-squat",
-   "primary": "quads",
-   "secondary": [
-    "glutes",
-    "calves"
-   ],
-   "equipment": "Bodyweight",
-   "level": "Intermediate",
-   "tips": "jump",
-   "aka": [
-    "Box Jump (Bodyweight)",
-    "Plyo Box Jump"
-   ],
-   "name": {
-    "ar": "قفز الصندوق",
-    "en": "Box Jump"
-   },
-   "steps": {
-    "ar": [
-     "قف على بعد خطوة قصيرة من صندوق متين.",
-     "أرجح ذراعيك للخلف وانزل في ربع قرفصاء.",
-     "اقفز واهبط بقدميك مسطّحتين على الصندوق.",
-     "قف منتصباً على الصندوق لإنهاء التكرار.",
-     "انزل بقدم تلو الأخرى بدل القفز."
-    ],
-    "en": [
-     "Stand a short step away from a sturdy box.",
-     "Swing your arms back and dip into a quarter squat.",
-     "Jump up and land with both feet flat on the box.",
-     "Stand up tall on the box to finish the rep.",
-     "Step back down one foot at a time rather than jumping off."
     ]
    }
   },
