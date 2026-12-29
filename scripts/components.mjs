@@ -45,11 +45,11 @@ ${faq.map(([q, a]) => `          <details><summary>${esc(q)}</summary><p>${esc(a
         </div>
       </section>`;
 
-export const cta = (lang, ui, campaign) => `
+export const cta = (lang, ui, campaign, medium) => `
       <section class="cta">
         <img class="ic" src="${IMG}icon-192.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
         <h2>${esc(ui.ctaH)}</h2>
-        ${stores(lang, ui, campaign, 'cta')}
+        ${stores(lang, ui, campaign, 'cta', medium)}
         <p class="meta">${esc(ui.ctaMeta)}</p>
       </section>`;
 

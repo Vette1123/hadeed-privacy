@@ -5,6 +5,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { FEATURES, UI } from './features-data.mjs';
 import { buildAll } from './build-features.mjs';
+import { planSlugs } from './plan-pages.mjs';
 
 const slugs = new Set(FEATURES.map((f) => f.slug));
 
@@ -23,9 +24,9 @@ test('every feature is complete in both languages', () => {
   }
 });
 
-test('one page per feature per language, plus both hubs', () => {
+test('one page per feature and per plan in each language, plus the hubs', () => {
   const files = [...buildAll().keys()];
-  assert.equal(files.length, FEATURES.length * 2 + 2);
+  assert.equal(files.length, (FEATURES.length + planSlugs().length) * 2 + 2);
   assert.ok(files.includes('features/index.html') && files.includes('features/en/index.html'));
 });
 

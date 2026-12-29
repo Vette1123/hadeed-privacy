@@ -15,8 +15,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { applyPartials, css, localImages, SITE } from './partials.mjs';
 import { UI } from './features-data.mjs';
-import { BASE, crumbs, cta, esc, featureUrl, graph, IMG, shell, stores } from './components.mjs';
+import { BASE, cards, crumbs, cta, esc, featureUrl, graph, IMG, shell, stores } from './components.mjs';
 import { countAr, countEn, EX, GEAR, gymAr, MUSCLES } from './exercise-words.mjs';
+import { plansWith } from './plan-data.mjs';
+import { PLAN_UI, PLANS } from './plan-words.mjs';
 
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DATA = JSON.parse(fs.readFileSync(path.join(repo, 'content/exercises.json'), 'utf8'));
@@ -140,7 +142,7 @@ export function shownInstead(e) {
 const moveOf = (e) => `${e.move}|${e.primary}|${e.secondary.join(',')}`;
 const moves = (e) => `data-move="${moveOf(e)}"`;
 
-const figure = (lang, e) => {
+export const figure = (lang, e) => {
   const t = EX[lang];
   const o = shownInstead(e);
   const name = o ? (o.name ?? o)[lang] : e.name[lang];
@@ -148,9 +150,9 @@ const figure = (lang, e) => {
   return `<figure class="fig"><div class="stage" data-figure data-pause="${esc(t.pause)}" data-play="${esc(t.play)}" data-hint="${esc(t.turn)}"><img src="${IMG}exercises/${e.slug}.webp" width="1200" height="900" alt="${esc(t.figureAlt(name))}" ${moves(e)} fetchpriority="high" decoding="async" /></div>${o ? `<figcaption>${t.shows(link, esc(e.name[lang]))}</figcaption>` : ''}</figure>`;
 };
 
-const thumb = (e, size = 88) => `<img src="${IMG}exercises/s/${e.slug}.webp" width="${size}" height="${size}" alt="" ${moves(e)} loading="lazy" decoding="async" />`;
+export const thumb = (e, size = 88) => `<img src="${IMG}exercises/s/${e.slug}.webp" width="${size}" height="${size}" alt="" ${moves(e)} loading="lazy" decoding="async" />`;
 
-const pics = (lang, list, text = (e) => `${DATA.equipment[e.equipment][lang]} · ${DATA.levels[e.level][lang]}`) =>
+export const pics = (lang, list, text = (e) => `${DATA.equipment[e.equipment][lang]} · ${DATA.levels[e.level][lang]}`) =>
   `<ul class="cards pics">${list.map((e) => `<li><a href="${pageUrl(lang, e.slug)}">${thumb(e)}<span><b>${esc(e.name[lang])}</b><span>${esc(text(e))}</span></span></a></li>`).join('')}</ul>`;
 
 /** One picture per card, never the same figure twice in a row of groups that share their best-known move. */
@@ -225,20 +227,20 @@ export function instead(e) {
 
 const groupsOf = (e) => GROUPS.filter((g) => g.list.includes(e));
 
-function hero(lang, { trail, h1, text, campaign, aside = '', extra = '' }) {
+export function hero(lang, { trail, h1, text, campaign, aside = '', extra = '', medium = 'exercise_page' }) {
   const ui = UI[lang];
   return `      <div class="head${aside ? ' split ex' : ''}">
         <div>
           ${crumbs(ui, trail)}
           <h1 class="title rise">${esc(h1)}</h1>
           <p class="lede rise d1">${esc(text)}</p>${extra ? `\n${extra}` : ''}
-          ${stores(lang, ui, campaign, 'hero', 'exercise_page')}
+          ${stores(lang, ui, campaign, 'hero', medium)}
           <p class="meta">${esc(ui.ctaMeta)}</p>
         </div>${aside ? `\n        ${aside}` : ''}
       </div>`;
 }
 
-const section = (h, body) => `      <section class="sec">
+export const section = (h, body, id = '') => `      <section class="sec"${id && ` id="${id}"`}>
         <h2>${esc(h)}</h2>
         ${body}
       </section>`;
@@ -261,6 +263,7 @@ function exercisePage(lang, e) {
   const name = e.name[lang];
   const { title, description } = meta(lang, e);
   const muscle = groupBySlug.get(e.primary);
+  const plans = plansWith(e.id);
   const url = pageUrl(lang, e.slug);
   const trail = [[ui.brand, BASE], [t.library, root(lang)], [groupLabel(lang, muscle), pageUrl(lang, muscle.slug)], [name, url]];
   const aka = akaOf(lang, e).slice(0, 3);
@@ -277,6 +280,7 @@ function exercisePage(lang, e) {
     section(t.howH(name), `<ol class="how">${e.steps[lang].map((s) => `<li>${esc(s)}</li>`).join('')}</ol>`),
     section(t.mistakesH, `<ul class="fix">${DATA.tips[e.tips][lang].map(([m, f]) => `<li><b>${esc(m)}</b><span>${esc(f)}</span></li>`).join('')}</ul>`),
     section(t.insteadH, pics(lang, instead(e))),
+    ...(plans.length ? [section(PLAN_UI[lang].inPlansH, cards(plans.map((p) => ({ href: featureUrl(lang, p.slug), title: PLANS[p.slug][lang].name, text: PLANS[p.slug][lang].lede }))))] : []),
     section(t.browseH, groupCards(lang, groupsOf(e))),
   ].join('\n\n');
   return page(lang, {
