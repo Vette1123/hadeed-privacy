@@ -7,7 +7,7 @@
 //   node scripts/build-exercises.mjs           write the pages
 //   node scripts/build-exercises.mjs --check   exit 1 naming pages that are stale
 //
-// The data (content/exercises.json) and the drawings (go-img/exercises/) come from the app:
+// The data (content/exercises.json) and the 3D figures (go-img/exercises/) come from the app:
 // `pnpm site:exercises` in the hadeed repo. The words around them are in exercise-words.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -99,9 +99,9 @@ function meta(lang, e) {
     return {
       title: fit([`${name}: Form, Muscles and Mistakes | Hadeed`, `${name}: How to Do It | Hadeed`, `${name}: Form Guide | Hadeed`, `${name} | Hadeed`, name.replace(/ \([^)]*\)/g, ''), `${name.slice(0, 57)}...`], 60),
       description: fit([
-        `How to do the ${name}: ${n} steps with a moving figure, the muscles it works (${muscles}) and the common mistakes to avoid.`,
-        `How to do the ${name}: ${n} steps, a moving figure, the muscles it works and the mistakes to avoid.`,
-        `${name}: ${n} steps, a moving figure, muscles worked and common mistakes.`,
+        `How to do the ${name}: ${n} steps with a 3D figure you can turn, the muscles it works (${muscles}) and the common mistakes to avoid.`,
+        `How to do the ${name}: ${n} steps, a 3D figure, the muscles it works and the mistakes to avoid.`,
+        `${name}: ${n} steps, a 3D figure, muscles worked and common mistakes.`,
       ], 160),
     };
   }
@@ -109,64 +109,63 @@ function meta(lang, e) {
   return {
     title: fit([...(gym ? [`${name} (${gym}): الطريقة والأخطاء | حديد`, `${name} (${gym}) | حديد`] : []), `${name}: الطريقة والعضلات والأخطاء | حديد`, `${name}: طريقة الأداء | حديد`, `${name} | حديد`, name.replace(/ \([^)]*\)/g, ''), `${name.slice(0, 57)}...`], 60),
     description: fit([
-      `طريقة أداء ${name}: ${stepsAr(n)} مع رسم متحرك، والعضلات العاملة (${muscles})، والأخطاء الشائعة وكيف تتجنبها.`,
-      `طريقة أداء ${name}: ${stepsAr(n)} مع رسم متحرك، والعضلات العاملة، والأخطاء الشائعة.`,
+      `طريقة أداء ${name}: ${stepsAr(n)} مع مجسّم ثلاثي الأبعاد متحرك، والعضلات العاملة (${muscles})، والأخطاء الشائعة وكيف تتجنبها.`,
+      `طريقة أداء ${name}: ${stepsAr(n)} مع مجسّم ثلاثي الأبعاد، والعضلات العاملة، والأخطاء الشائعة.`,
     ], 160),
   };
 }
 
-// Several moves share one drawing when they are the same movement with another grip or tool. Which
-// one the figure really shows, where its file name alone does not say.
+// A few moves share one figure when they are the same movement with another grip, bench or tool. Which
+// exercise the figure really shows, where the movement's name alone does not say.
 const SHOWS = {
-  squat: 'barbell-full-squat', 'skull-crusher': 'barbell-lying-triceps-extension', 'ez-bar-curl': 'barbell-curl',
-  'wrist-extension': 'barbell-reverse-wrist-curl', 'wrist-curl': 'barbell-wrist-curl', 'push-press': 'barbell-push-press',
-  'standing-calf-raise': 'lever-standing-calf-raise', 'cable-crunch': 'cable-kneeling-crunch', cycling: 'stationary-bike',
-  'walking-lunge': 'dumbbell-lunge', 'split-squat': 'dumbbell-single-leg-split-squat', 'smith-machine-squat': 'smith-full-squat',
-  'lat-pulldown': 'cable-pulldown', 'overhead-tricep-extension': 'cable-overhead-triceps-extension-rope-attachment',
-  // Drawings of a move that has no page here, named in words.
-  'overhead-press': { en: 'standing barbell overhead press', ar: 'ضغط الكتف بالبار واقفًا' },
-  'seated-calf-raise': { en: 'seated calf raise machine', ar: 'رفع السمانة على جهاز الجلوس' },
-  'inverted-row': { en: 'inverted row under a bar', ar: 'السحب المقلوب تحت البار' },
-  'ab-wheel': { en: 'ab wheel rollout', ar: 'تمرين عجلة البطن' },
-  'tricep-kickback': { en: 'dumbbell triceps kickback', ar: 'كيك باك الترايسبس بالدمبل' },
+  squat: 'barbell-full-squat', 'smith-machine-squat': 'smith-full-squat', 'forward-lunge': 'dumbbell-lunge', jump: 'broad-jump',
+  // A move that has no page here, named in words.
+  'seated-forearm-rotation': { en: 'seated forearm rotation', ar: 'تدوير الساعد جلوسًا' },
 };
-const wordsOf = (s) => new Set(s.split('-').map((w) => w.replace(/(?<!s)s$/, '')));
-const byArt = Map.groupBy(ALL, (e) => e.art);
+const wordsOf = (s) => new Set(s.split(/[-@_]/).map((w) => w.replace(/(?<!s)s$/, '')));
+const byMove = Map.groupBy(ALL, (e) => e.move);
 /** What the figure on this page shows when it is not this exact move: another exercise, or words. */
 export function shownInstead(e) {
-  const named = SHOWS[e.art];
+  const named = SHOWS[e.move];
   if (named && typeof named === 'object') return named;
-  const alike = byArt.get(e.art);
-  const near = (o) => { const a = wordsOf(e.art), b = wordsOf(o.slug); return a.intersection(b).size / a.union(b).size; };
+  const alike = byMove.get(e.move);
+  const near = (o) => { const a = wordsOf(e.move), b = wordsOf(o.slug); return a.intersection(b).size / a.union(b).size; };
   const owner = named ? ALL.find((o) => o.slug === named) : alike.reduce((x, o) => (near(o) > near(x) ? o : x));
-  if (!owner) throw new Error(`${e.art}: SHOWS names a move with no page`);
+  if (!owner) throw new Error(`${e.move}: SHOWS names a move with no page`);
   return owner === e ? null : owner;
 }
 
+/** What the viewer needs to move a picture: the movement and the muscles to light. */
+const moveOf = (e) => `${e.move}|${e.primary}|${e.secondary.join(',')}`;
+const moves = (e) => `data-move="${moveOf(e)}"`;
+
 const figure = (lang, e) => {
+  const t = EX[lang];
   const o = shownInstead(e);
   const name = o ? (o.name ?? o)[lang] : e.name[lang];
   const link = o?.slug ? `<a href="${pageUrl(lang, o.slug)}">${esc(o.name[lang])}</a>` : esc(name);
-  return `<figure class="fig"><img src="${IMG}exercises/${e.art}.svg" width="512" height="512" alt="${esc(EX[lang].figureAlt(name))}" fetchpriority="high" decoding="async" />${o ? `<figcaption>${EX[lang].shows(link, esc(e.name[lang]))}</figcaption>` : ''}</figure>`;
+  return `<figure class="fig"><div class="stage" data-figure data-pause="${esc(t.pause)}" data-play="${esc(t.play)}" data-hint="${esc(t.turn)}"><img src="${IMG}exercises/${e.slug}.webp" width="1200" height="900" alt="${esc(t.figureAlt(name))}" ${moves(e)} fetchpriority="high" decoding="async" /></div>${o ? `<figcaption>${t.shows(link, esc(e.name[lang]))}</figcaption>` : ''}</figure>`;
 };
 
+const thumb = (e, size = 88) => `<img src="${IMG}exercises/s/${e.slug}.webp" width="${size}" height="${size}" alt="" ${moves(e)} loading="lazy" decoding="async" />`;
+
 const pics = (lang, list, text = (e) => `${DATA.equipment[e.equipment][lang]} · ${DATA.levels[e.level][lang]}`) =>
-  `<ul class="cards pics">${list.map((e) => `<li><a href="${pageUrl(lang, e.slug)}"><img src="${IMG}exercises/t/${e.art}.webp" width="72" height="72" alt="" loading="lazy" decoding="async" /><span><b>${esc(e.name[lang])}</b><span>${esc(text(e))}</span></span></a></li>`).join('')}</ul>`;
+  `<ul class="cards pics">${list.map((e) => `<li><a href="${pageUrl(lang, e.slug)}">${thumb(e)}<span><b>${esc(e.name[lang])}</b><span>${esc(text(e))}</span></span></a></li>`).join('')}</ul>`;
 
 /** One picture per card, never the same figure twice in a row of groups that share their best-known move. */
 function pictures(groups) {
   const used = new Set();
   return groups.map((g) => {
     const list = ranked(g.list, 'en');
-    const e = list.find((o) => !used.has(o.art)) ?? list[0];
-    used.add(e.art);
-    return e.art;
+    const e = list.find((o) => !used.has(o.move)) ?? list[0];
+    used.add(e.move);
+    return e;
   });
 }
 
 function groupCards(lang, groups) {
-  const arts = pictures(groups);
-  return `<ul class="cards pics">${groups.map((g, i) => `<li><a href="${pageUrl(lang, g.slug)}"><img src="${IMG}exercises/t/${arts[i]}.webp" width="72" height="72" alt="" loading="lazy" decoding="async" /><span><b>${esc(groupLabel(lang, g))}</b><span>${esc(count[lang](g.list.length))}</span></span></a></li>`).join('')}</ul>`;
+  const shown = pictures(groups);
+  return `<ul class="cards pics">${groups.map((g, i) => `<li><a href="${pageUrl(lang, g.slug)}">${thumb(shown[i])}<span><b>${esc(groupLabel(lang, g))}</b><span>${esc(count[lang](g.list.length))}</span></span></a></li>`).join('')}</ul>`;
 }
 
 // The moves people ask for by name, across the body.
@@ -180,9 +179,9 @@ export function showcase(lang) {
     if (!e) throw new Error(`showcase: no exercise ${slug}`);
     return e;
   });
-  const tile = (href, art, title, small) => `<li><a href="${href}"><img src="${IMG}exercises/t/${art}.webp" width="88" height="88" alt="" loading="lazy" decoding="async" /><b>${esc(title)}</b><span>${esc(small)}</span></a></li>`;
+  const tile = (href, e, title, small) => `<li><a href="${href}">${thumb(e)}<b>${esc(title)}</b><span>${esc(small)}</span></a></li>`;
   const muscles = GROUPS.filter((g) => g.kind === 'muscle');
-  const arts = pictures(muscles);
+  const shown = pictures(muscles);
   const squat = known[1];
   return `      <section class="lib" id="exercises">
         <div class="lib-head">
@@ -191,18 +190,15 @@ export function showcase(lang) {
             <p>${esc(t.showP)}</p>
             <a class="lib-go" href="${root(lang)}" data-place="library">${esc(t.showAll(ALL.length))}</a>
           </div>
-          <a href="${pageUrl(lang, squat.slug)}" data-place="library"><img src="${IMG}exercises/${squat.art}.svg" width="300" height="300" alt="${esc(t.showFigure)}" loading="lazy" decoding="async" /></a>
+          <a href="${pageUrl(lang, squat.slug)}" data-place="library"><img src="${IMG}exercises/${squat.slug}.webp" width="1200" height="900" alt="${esc(t.showFigure)}" ${moves(squat)} loading="lazy" decoding="async" /></a>
         </div>
-        <ul class="lib-grid">${muscles.map((g, i) => tile(pageUrl(lang, g.slug), arts[i], groupLabel(lang, g), count[lang](g.list.length))).join('')}${tile(root(lang), 'kettlebell-swing', t.all, count[lang](ALL.length))}</ul>
+        <ul class="lib-grid">${muscles.map((g, i) => tile(pageUrl(lang, g.slug), shown[i], groupLabel(lang, g), count[lang](g.list.length))).join('')}${tile(root(lang), ALL.find((e) => e.slug === 'kettlebell-swing') ?? known[0], t.all, count[lang](ALL.length))}</ul>
         <div class="lib-rows">
           <div><h3>${esc(t.showGear)}</h3><ul>${GROUPS.filter((g) => g.kind === 'gear').map((g) => `<li><a href="${pageUrl(lang, g.slug)}">${esc(groupLabel(lang, g))}</a></li>`).join('')}</ul></div>
           <div><h3>${esc(t.showKnown)}</h3><ul>${known.map((e) => `<li><a href="${pageUrl(lang, e.slug)}">${esc(e.name[lang])}</a></li>`).join('')}</ul></div>
         </div>
       </section>`;
 }
-
-const credit = (lang) =>
-  `<p class="credit">${EX[lang].credit[0]} <a href="https://github.com/everkinetic/data" rel="noopener">Everkinetic</a>${EX[lang].credit[1].startsWith(',') ? '' : ' '}${EX[lang].credit[1]} <a href="https://github.com/bryllim/workout-guide" rel="noopener">Workout Guide</a>${EX[lang].credit[2]} <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">${EX[lang].creditLicence}</a>.</p>`;
 
 /** Six other ways to the same muscle: known moves and the same kind of movement first, no tool twice in a row. */
 export function instead(e) {
@@ -215,7 +211,7 @@ export function instead(e) {
   const tools = {};
   for (const o of pool) {
     if (out.length === 6) break;
-    if (o.art === e.art || out.some((x) => x.art === o.art) || (tools[o.equipment] ?? 0) >= 2) continue;
+    if (o.move === e.move || out.some((x) => x.move === o.move) || (tools[o.equipment] ?? 0) >= 2) continue;
     tools[o.equipment] = (tools[o.equipment] ?? 0) + 1;
     out.push(o);
   }
@@ -248,7 +244,7 @@ function page(lang, { slug, title, description, trail, body, campaign, nodes }) 
   const url = pageUrl(lang, slug);
   const base = graph(lang, ui, { url, title, description, trail });
   return shell(lang, ui, {
-    title, description, url, altUrl: pageUrl(other(lang), slug), body: `${body}\n      ${credit(lang)}`,
+    title, description, url, altUrl: pageUrl(other(lang), slug), body,
     after: cta(lang, ui, campaign), styles: ['exercise.css'], scripts: slug ? ['figures.js'] : ['figures.js', 'find.js'],
     source: 'scripts/build-exercises.mjs from content/exercises.json and scripts/exercise-words.mjs',
     graphNodes: [...base, ...nodes(url)],
@@ -283,7 +279,7 @@ function exercisePage(lang, e) {
     slug: e.slug, title, description, trail, body, campaign: e.slug,
     nodes: (u) => [{
       '@type': 'HowTo', '@id': `${u}#howto`, name: t.howH(name), description, inLanguage: lang,
-      image: `${IMG}exercises/${e.art}.svg`,
+      image: `${IMG}exercises/${e.slug}.webp`,
       step: e.steps[lang].map((text, i) => ({ '@type': 'HowToStep', position: i + 1, text })),
     }],
   });
@@ -307,13 +303,13 @@ function groupPage(lang, g) {
   const easy = g.list.filter((e) => e.level === 'Beginner').length;
   const [title, description, text] = lang === 'en'
     ? [
-        fit([`${label}: ${g.list.length} with moving figures | Hadeed`, `${label}: ${g.list.length} step by step | Hadeed`, `${label} | Hadeed`], 60),
-        fit([`${n}: ${names.join(', ')} and more. Each with a moving figure, steps, muscles worked and common mistakes. Free.`, `${label}, ${g.list.length} in all: a moving figure, clear steps, the muscles worked and the common mistakes for each one.`], 160),
+        fit([`${label}: ${g.list.length} with 3D figures | Hadeed`, `${label}: ${g.list.length} step by step | Hadeed`, `${label} | Hadeed`], 60),
+        fit([`${n}: ${names.join(', ')} and more. Each with a 3D figure, steps, muscles worked and common mistakes. Free.`, `${label}, ${g.list.length} in all: a 3D figure, clear steps, the muscles worked and the common mistakes for each one.`], 160),
         g.kind === 'cross' ? `${n}, from the ${names[0]} to the ${list.at(-1).name[lang]}. ${easy ? `${easy} ${easy === 1 ? 'is' : 'are'} fit for beginners.` : 'None of them is a beginner move: learn the basics first.'}` : (g.kind === 'muscle' ? MUSCLES[g.muscle] : GEAR[g.gear])[lang].intro,
       ]
     : [
-        fit([`${label}: ${n} بالرسم المتحرك | حديد`, `${label}: ${n} | حديد`, `${label} | حديد`], 60),
-        fit([`${n}: ${names.join('، ')} وغيرها. لكل تمرين رسم متحرك وخطوات والعضلات العاملة والأخطاء الشائعة. مجانًا.`, `${label}: ${n} مع رسم متحرك وخطوات واضحة والعضلات العاملة والأخطاء الشائعة لكل تمرين.`], 160),
+        fit([`${label}: ${n} بمجسّمات 3D | حديد`, `${label}: ${n} | حديد`, `${label} | حديد`], 60),
+        fit([`${n}: ${names.join('، ')} وغيرها. لكل تمرين مجسّم ثلاثي الأبعاد وخطوات والعضلات العاملة والأخطاء الشائعة. مجانًا.`, `${label}: ${n} مع مجسّم ثلاثي الأبعاد وخطوات واضحة والعضلات العاملة والأخطاء الشائعة لكل تمرين.`], 160),
         g.kind === 'cross' ? `${n}، من ${names[0]} إلى ${list.at(-1).name[lang]}. ${easy ? `منها ${countAr(easy)} للمبتدئين.` : 'ليس بينها تمرين للمبتدئين، فتعلّم الأساسيات أولًا.'}` : (g.kind === 'muscle' ? MUSCLES[g.muscle] : GEAR[g.gear])[lang].intro,
       ];
   const known = list.filter((e) => staple.has(e.id)).slice(0, 6);
@@ -322,7 +318,7 @@ function groupPage(lang, g) {
     : GROUPS.filter((o) => o.kind === 'cross' && (g.kind === 'muscle' ? o.muscle === g.muscle : o.gear === g.gear));
   if (g.gear === 'Bodyweight' && g.kind === 'gear') near.unshift(groupBySlug.get('home'));
   const listing = section(t.allH(lang === 'en' ? label[0].toLowerCase() + label.slice(1) : label), pics(lang, list));
-  const top = hero(lang, { trail: [...trail.slice(0, -1), [label]], h1: label, text, campaign: `list-${g.slug}`, aside: figure(lang, list[0]) });
+  const top = hero(lang, { trail: [...trail.slice(0, -1), [label]], h1: label, text, campaign: `list-${g.slug}`, aside: figure(lang, list.find((e) => !shownInstead(e)) ?? list[0]) });
   // A crossing is already narrow, so its list comes first and its neighbours after. A whole muscle
   // or kind of equipment runs to 160 moves: the known ones and the narrower pages lead there.
   const body = g.kind === 'cross'
@@ -343,7 +339,7 @@ const findWords = (lang, e) => [...new Set([lang === 'ar' ? e.name.en : e.name.a
 // Hidden until find.js runs: with no script the lists below are the way in.
 const find = (lang) => {
   const t = EX[lang];
-  return `      <form class="find" role="search" hidden data-img="${IMG}exercises/t/">
+  return `      <form class="find" role="search" hidden data-img="${IMG}exercises/s/">
         <label for="q">${esc(t.findL)}</label>
         <input id="q" name="q" type="search" placeholder="${esc(t.findP)}" autocomplete="off" enterkeyhint="search" />
         <p class="find-n" role="status" data-some="${esc(t.findSome)}" data-none="${esc(t.findNone)}"></p>
@@ -364,7 +360,7 @@ function hubPage(lang) {
     '      <div class="browse">',
     section(t.byMuscle, groupCards(lang, muscles)),
     section(t.byGear, groupCards(lang, GROUPS.filter((g) => g.kind === 'gear'))),
-    ...muscles.map((g) => section(groupLabel(lang, g), `<ul class="az">${ranked(g.list, lang).map((e) => `<li><a href="${pageUrl(lang, e.slug)}" data-a="${e.art}" data-k="${esc(findWords(lang, e))}"${staple.has(e.id) ? ' data-s' : ''}>${esc(e.name[lang])}</a></li>`).join('')}</ul>`)),
+    ...muscles.map((g) => section(groupLabel(lang, g), `<ul class="az">${ranked(g.list, lang).map((e) => `<li><a href="${pageUrl(lang, e.slug)}" data-k="${esc(findWords(lang, e))}" data-m="${moveOf(e)}"${staple.has(e.id) ? ' data-s' : ''}>${esc(e.name[lang])}</a></li>`).join('')}</ul>`)),
     '      </div>',
     section(ui.moreH, `<p><a href="${featureUrl(lang, 'exercise-library')}">${esc(ui.allFeatures)}</a></p>`),
   ].join('\n\n');

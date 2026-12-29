@@ -1,7 +1,22 @@
-/* The exercise library: the moving figure, the facts beside it, the mistakes, and picture cards. */
-.fig { justify-self: center; width: min(100%, 420px); margin: 0; border: 1px solid var(--line); border-radius: 28px; background: var(--panel); }
-.fig img { display: block; width: 100%; height: auto; padding: 20px; }
-.fig figcaption { padding: 0 22px 18px; font-size: 14px; line-height: 1.6; color: var(--soft); }
+/* The exercise library: the 3D figure, the facts beside it, the mistakes, and picture cards. */
+.fig { justify-self: center; width: 100%; max-width: 560px; margin: 0; }
+.fig figcaption { padding: 14px 4px 0; font-size: 14px; line-height: 1.6; color: var(--soft); }
+/* The figure stands on the same dark panel in both themes: the pictures are lit for it, and
+   go-img/exercises/*.webp have it painted in (_panel in the app's tool/site_exercises.dart). */
+.stage { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 28px; background: radial-gradient(75% 80% at 50% 45%, #3a2419, #1b1411); }
+.stage img { display: block; width: 100%; height: 100%; }
+.fig-3d { position: absolute; inset: 0; width: 100%; height: 100%; background: radial-gradient(75% 80% at 50% 45%, #3a2419, #1b1411); }
+.stage .fig-3d { cursor: grab; touch-action: pan-y; }
+.stage .fig-3d:active { cursor: grabbing; }
+.stage .fig-3d:focus-visible { outline: 3px solid #d9a184; outline-offset: -3px; border-radius: 28px; }
+.fig-hint { position: absolute; inset-inline-start: 14px; bottom: 20px; padding: 0 14px; border-radius: 16px; background: rgba(20, 16, 14, 0.7); font-size: 13px; font-weight: 600; line-height: 32px; color: #d8d0c7; pointer-events: none; transition: opacity 200ms ease; }
+.turned .fig-hint { opacity: 0; }
+.fig-play { position: absolute; inset-inline-end: 14px; bottom: 14px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid rgba(245, 242, 238, 0.16); border-radius: 50%; background: rgba(20, 16, 14, 0.7); color: #f5f2ee; cursor: pointer; transition: transform 160ms var(--ease); }
+.fig-play:active { transform: scale(0.94); }
+.fig-play:focus-visible { outline: 3px solid #d9a184; outline-offset: 2px; border-radius: 50%; }
+.fig-play::before { content: ""; width: 14px; height: 16px; background: currentColor; clip-path: polygon(8% 0, 100% 50%, 8% 100%); }
+.fig-play[data-on]::before { clip-path: polygon(0 0, 36% 0, 36% 100%, 64% 100%, 64% 0, 100% 0, 100% 100%, 0 100%); }
+@media (forced-colors: active) { .fig-play::before { forced-color-adjust: none; background: ButtonText; } }
 .facts { display: flex; flex-wrap: wrap; gap: 20px 48px; margin: 40px 0 0; padding: 24px 0; border-block: 1px solid var(--line); line-height: 1.6; }
 .facts dt { font-size: 14px; color: var(--faint); }
 .facts dd { margin: 2px 0 0; font-weight: 600; }
@@ -11,8 +26,10 @@
 .fix b { display: block; }
 .fix span { color: var(--soft); }
 .cards.pics { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
-.cards.pics a { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; align-items: center; }
-.cards.pics img { display: block; width: 72px; height: 72px; }
+.cards.pics a { position: relative; display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 18px 10px 10px; }
+html[dir="rtl"] .cards.pics a { padding: 10px 10px 10px 18px; }
+.cards.pics img, .cards.pics .fig-3d { display: block; width: 88px; height: 88px; border-radius: 12px; }
+.cards.pics .fig-3d { inset: auto; inset-inline-start: 10px; top: calc(50% - 44px); }
 .cards.pics b, .cards.pics span { overflow-wrap: anywhere; }
 .az { list-style: none; margin: 16px 0 0; padding: 0; columns: 3 240px; column-gap: 28px; }
 .az li { break-inside: avoid; }
@@ -20,13 +37,12 @@
 @media (hover: hover) and (pointer: fine) { .az a:hover { color: var(--gold); text-decoration: underline; } }
 .cards.pics a { transition: transform 160ms var(--ease), border-color 160ms ease; }
 .cards.pics a:active { transform: scale(0.98); }
-.credit { margin-top: 40px; font-size: 14px; color: var(--faint); }
 /* On a phone the figure comes straight after the name: it is what the reader searched for. */
 @media (max-width: 860px) {
   .head.split.ex { gap: 0; }
   .head.split.ex > div { display: contents; }
   .head.split.ex .crumbs, .head.split.ex .title, .head.split.ex .lede, .head.split.ex .find { order: -2; }
-  .head.split.ex .fig { order: -1; width: min(100%, 340px); margin: 24px auto 0; }
+  .head.split.ex .fig { order: -1; margin: 24px auto 0; }
   /* The library itself is not one exercise: there the muscles come next, not a figure. */
   .head.split.ex:has(.find) .fig { display: none; }
   .facts { gap: 16px 32px; }

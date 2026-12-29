@@ -7,7 +7,7 @@
 const AR = /[\u0600-\u06ff]/;
 const LATIN = /[A-Za-z]{3}/;
 // Names stay as they are in either language.
-const NAMES = /^(\S+@\S+\.\w+|Mohamed Gado|Everkinetic|Workout Guide|CC BY-SA 4\.0|Hadeed|PostHog|Anthropic|OpenAI|Google( Play)?|NFC|TRX|App Store|TikTok|LinkedIn|Android|iPhone|iPad|iOS)$/i;
+const NAMES = /^(\S+@\S+\.\w+|Mohamed Gado|Hadeed|PostHog|Anthropic|OpenAI|Google( Play)?|NFC|TRX|App Store|TikTok|LinkedIn|Android|iPhone|iPad|iOS)$/i;
 const count = (re, t) => (t.match(re) ?? []).length;
 const VOID = new Set(['meta', 'link', 'img', 'br', 'hr', 'input', 'source', 'path', 'circle', 'rect', 'line', 'use', 'polyline', 'polygon']);
 

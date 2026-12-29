@@ -1,18 +1,20 @@
 /* The library, shown off: on the install page, the feature index and the exercise feature. A live
    figure beside the heading, a tile per muscle, then links by equipment and to the known moves. */
 .lib { padding-block: 72px 24px; }
-.lib-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: 24px 56px; align-items: center; }
+.lib-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 24px 56px; align-items: center; }
 .lib h2 { font-weight: 600; font-family: var(--display); font-size: clamp(30px, 4vw, 48px); line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance; }
 html[lang="ar"] .lib h2 { font-weight: 750; font-family: var(--arabic); line-height: 1.35; letter-spacing: 0; }
 .lib-head p { margin-top: 14px; font-size: 18px; color: var(--soft); max-width: 54ch; text-wrap: pretty; }
 .lib-go { display: inline-flex; align-items: center; min-height: 48px; margin-top: 24px; padding: 10px 22px; border-radius: 999px; background: var(--gold); color: var(--panel); font-weight: 700; text-decoration: none; transition: transform 160ms var(--ease); }
 .lib-go:active { transform: scale(0.97); }
-.lib-head > a { justify-self: center; width: min(100%, 300px); }
-.lib-head > a img { display: block; width: 100%; height: auto; }
+.lib-head > a { position: relative; justify-self: center; width: min(100%, 400px); }
+.lib-head > a img { display: block; width: 100%; height: auto; border-radius: 24px; }
+.fig-3d { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 24px; background: radial-gradient(75% 80% at 50% 45%, #3a2419, #1b1411); }
 .lib-grid { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; }
-.lib-grid a { display: grid; justify-items: start; align-content: start; gap: 2px; height: 100%; padding: 12px 14px 14px; border-radius: 18px; border: 1px solid var(--line); background: var(--panel); color: inherit; text-decoration: none; transition: transform 160ms var(--ease), border-color 160ms ease; }
+.lib-grid a { position: relative; display: grid; justify-items: start; align-content: start; gap: 2px; height: 100%; padding: 12px 14px 14px; border-radius: 18px; border: 1px solid var(--line); background: var(--panel); color: inherit; text-decoration: none; transition: transform 160ms var(--ease), border-color 160ms ease; }
 .lib-grid a:active { transform: scale(0.98); }
-.lib-grid img { display: block; width: 88px; height: 88px; margin-inline-start: -4px; }
+.lib-grid img, .lib-grid .fig-3d { display: block; width: 88px; height: 88px; margin: 0 0 8px; border-radius: 12px; }
+.lib-grid .fig-3d { inset: auto; inset-inline-start: 14px; top: 12px; }
 .lib-grid b { font-size: 15px; line-height: 1.35; overflow-wrap: anywhere; }
 .lib-grid span { font-size: 13px; color: var(--soft); }
 .lib-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 56px; margin-top: 40px; }
@@ -27,10 +29,11 @@ html[lang="ar"] .lib h2 { font-weight: 750; font-family: var(--arabic); line-hei
 @media (max-width: 620px) {
   .lib-head { grid-template-columns: minmax(0, 1fr); }
   .lib h2 { font-size: clamp(26px, 8vw, 36px); }
-  .lib-head > a { width: min(64%, 240px); }
+  .lib-head > a { width: min(100%, 320px); }
   .lib-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
   .lib-grid a { padding: 8px 10px 12px; }
-  .lib-grid img { width: 72px; height: 72px; }
+  .lib-grid img, .lib-grid .fig-3d { width: 72px; height: 72px; }
+  .lib-grid .fig-3d { top: 8px; inset-inline-start: 10px; }
   .lib-grid b { font-size: 14px; }
 }
 /* Three to a row breaks "Hamstring" in two here. */
