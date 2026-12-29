@@ -2,6 +2,7 @@
 
 | Date | Lesson | The one thing |
 |---|---|---|
+| 2026-12-29 | [Exercise library](2026-12-29-exercise-library.md) | A list named by a promise ("no equipment") is checked against the promise, not the app's category. |
 | 2026-12-28 | [Protein calculator](2026-12-28-protein-calculator.md) | A health number on the site has a source that was opened and is linked on the page. |
 | 2026-12-27 | [Not on Google Play yet](2026-12-27-not-on-google-play-yet.md) | When a store state changes, search the copy for the store name, not only for its badge. |
 | 2026-12-26 | [One Pages build per push](2026-12-26-one-pages-build-per-push.md) | CI for the four app sites lives in masareef-privacy's shared workflows. |

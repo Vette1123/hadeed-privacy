@@ -70,7 +70,7 @@ ${faqHtml(ui, c.faq)}
 
       <section class="sec">
         <h2>${esc(ui.moreH)}</h2>
-${cards([...f.related.map((s) => ({ href: featureUrl(lang, s), title: byslug.get(s)[lang].name, text: byslug.get(s)[lang].lede })), { href: featuresUrl(lang), title: ui.allFeatures, text: ui.hubLede }])}
+${cards([...f.related.map((s) => ({ href: featureUrl(lang, s), title: byslug.get(s)[lang].name, text: byslug.get(s)[lang].lede })), { href: featuresUrl(lang), title: ui.allFeatures, text: ui.hubLede }, { href: `${BASE}/exercises${lang === 'ar' ? '' : '/en'}`, title: ui.exercises, text: ui.exercisesLede }])}
       </section>`;
   return shell(lang, ui, {
     title: c.title, description: c.description, url, altUrl: featureUrl(altLang, f.slug), body,

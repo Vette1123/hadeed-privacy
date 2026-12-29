@@ -1,0 +1,35 @@
+/* The exercise library: the moving figure, the facts beside it, the mistakes, and picture cards. */
+.fig { justify-self: center; width: min(100%, 420px); margin: 0; border: 1px solid var(--line); border-radius: 28px; background: var(--panel); }
+.fig img { display: block; width: 100%; height: auto; padding: 20px; }
+.fig figcaption { padding: 0 22px 18px; font-size: 14px; line-height: 1.6; color: var(--soft); }
+.facts { display: flex; flex-wrap: wrap; gap: 20px 48px; margin: 40px 0 0; padding: 24px 0; border-block: 1px solid var(--line); line-height: 1.6; }
+.facts dt { font-size: 14px; color: var(--faint); }
+.facts dd { margin: 2px 0 0; font-weight: 600; }
+.fix { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.fix li, .how li { text-wrap: pretty; }
+.fix li { padding: 18px 20px; border-radius: 18px; border: 1px solid var(--line); background: var(--panel); line-height: 1.7; }
+.fix b { display: block; }
+.fix span { color: var(--soft); }
+.cards.pics { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.cards.pics a { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; align-items: center; }
+.cards.pics img { display: block; width: 72px; height: 72px; }
+.cards.pics b, .cards.pics span { overflow-wrap: anywhere; }
+.az { list-style: none; margin: 16px 0 0; padding: 0; columns: 3 240px; column-gap: 28px; }
+.az li { break-inside: avoid; }
+.az a { display: block; padding: 8px 0; color: var(--soft); text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .az a:hover { color: var(--gold); text-decoration: underline; } }
+.cards.pics a { transition: transform 160ms var(--ease), border-color 160ms ease; }
+.cards.pics a:active { transform: scale(0.98); }
+.credit { margin-top: 40px; font-size: 14px; color: var(--faint); }
+/* On a phone the figure comes straight after the name: it is what the reader searched for. */
+@media (max-width: 860px) {
+  .head.split.ex { gap: 0; }
+  .head.split.ex > div { display: contents; }
+  .head.split.ex .crumbs, .head.split.ex .title, .head.split.ex .lede { order: -2; }
+  .head.split.ex .fig { order: -1; width: min(100%, 340px); margin: 24px auto 0; }
+  .facts { gap: 16px 32px; }
+}
+
+/* A step is read line by line: past ~70 characters the eye loses the next line. */
+.how { max-width: 68ch; }
+@media (max-width: 560px) { .az { columns: 2 140px; column-gap: 16px; } }
