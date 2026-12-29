@@ -385,14 +385,17 @@ export function buildAll() {
   return new Map([...out].map(([k, v]) => [k, localImages(finish(v), k)]));
 }
 
+/** Pages on disk whose exercise or group is gone: they would stay served for ever, so a build names and drops them. */
+export const orphans = (files) =>
+  LANGS.flatMap((lang) => {
+    const dir = path.join(repo, path.dirname(rel(lang, 'x')));
+    return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.html')).map((f) => `${path.dirname(rel(lang, 'x'))}/${f}`) : [];
+  }).filter((f) => !files.has(f));
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const check = process.argv.includes('--check');
   const files = buildAll();
-  // Pages whose exercise or group is gone would stay served for ever: name them, and drop them.
-  const gone = LANGS.flatMap((lang) => {
-    const dir = path.join(repo, path.dirname(rel(lang, 'x')));
-    return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.html')).map((f) => path.join(path.dirname(rel(lang, 'x')), f)) : [];
-  }).filter((f) => !files.has(f));
+  const gone = orphans(files);
   const portfolio = process.env.PORTFOLIO_REPO ?? path.join(repo, '../portfolio-v1');
   if (fs.existsSync(path.join(portfolio, 'content'))) {
     files.set(path.join(portfolio, 'content/hadeed-exercise-pages.json'), JSON.stringify(exerciseKeys(), null, 2) + '\n');

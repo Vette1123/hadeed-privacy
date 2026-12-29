@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { buildAll, DATA, exerciseKeys, GROUPS, instead, shownInstead } from './build-exercises.mjs';
+import { buildAll, DATA, exerciseKeys, GROUPS, instead, orphans, shownInstead } from './build-exercises.mjs';
 import { countAr, GEAR, gymAr, MUSCLES } from './exercise-words.mjs';
 import { repo } from './site-pages.mjs';
 
@@ -25,6 +25,14 @@ test('no two pages share an address, group or exercise', () => {
   const keys = exerciseKeys();
   assert.equal(new Set(keys).size, keys.length);
   assert.equal(files.size, 2 * (keys.length + 1));
+});
+
+// 29 Dec 2026: the names on disk came with "\\" on Windows, so a build there deleted all 1,024 pages.
+test('a build drops the page of a removed exercise and no other', () => {
+  assert.deepEqual(orphans(files), []);
+  const [slug] = exerciseKeys();
+  const without = new Map([...files].filter(([f]) => f !== `exercises/en/${slug}.html`));
+  assert.deepEqual(orphans(without), [`exercises/en/${slug}.html`]);
 });
 
 test('the hub links every exercise, so none is an orphan', () => {
