@@ -50,5 +50,5 @@ html[lang="ar"] .plan-do :is(button, a) { font-family: var(--arabic); }
   .rise { animation: none; opacity: 1; transform: none; }
   .printed { display: block; margin-top: 8mm; font-size: 10pt; color: #333; }
   /* Last, so no rule above turns one of these back on. */
-  header.top, .sitefoot, .skip, .crumbs, .badges, .testing, .head .meta, .head .fig, .plan-do, .plan-hint, .plan-two > .sec + .sec, .cta, .faq, .fig-3d, .sec:has(.how), .sec:has(+ .faq), .sec:has(+ .printed) { display: none; }
+  header.top, .sitefoot, .skip, .crumbs, .badges, .testing, .head .meta, .head .fig, .plan-do, .plan-hint, .plan-two > .sec + .sec > :not(.facts), .cta, .faq, .fig-3d, .sec:has(.how), .sec:has(+ .faq), .sec:has(+ .printed) { display: none; }
 }
