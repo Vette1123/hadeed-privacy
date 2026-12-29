@@ -1,0 +1,1067 @@
+{
+ "plans": [
+  {
+   "slug": "2-day-full-body-workout",
+   "week": {
+    "2": "fullA",
+    "5": "fullB"
+   },
+   "link": {
+    "ar": "hadeed://routine/1eNq1k7FOwzAQhl-lutmRklag4o3CQMWCqIqEUIYEX12rqRPZMVAqJtqFFymVEB0YeBXnbZBTRIWI2jJE3n6f_-_O_j2FYcQQGVDIkkgCgTugAQEjRQ4URhwIqNTkQqIGejMFGY0RKNhFMbNv9qOYN4pnuyjmxaxxDAS4Sk3m9t_tp102yrJXu7KL4sUugQCLJs6nGRLAB1S3Qn_7CtfCRLYnPFBAQGOugbbIuitXoDDTQAOfgEKdAz3yn8g_1NDpJaSXXZ_451m9kMur-8eLwK8Xwsw4jjFJPJWOIyki6TGMWCIGeb1c5zjyhmnCKjm5cBFp_Zw9LB33VsM1aUvQOvsH7aA6aAlyL1Oodb0XJbXf68b9eiGDfmeIZzVPcqr5yHQ3uWr-hTR_v2yFurHjicnRi5VgHLc1vttzF8n9CC82fAulXWW3UwzL9QW7d7k7",
+    "en": "hadeed://routine/1eNq1kl1LwzAYhf_KONcptBvKzJ1TxOGNOCaI9CJd3mVhWVryodbhf5duwyErq16U3B3yPk8-zhYrIYkkOCojLBjewDOGaHUAx1qBwZUxaEse_HULKzYEjrtozGBSynpwDQblyliBYxaEC-QGB5QUdTM0zBnog9xC-wNEN77ajmuVOTB4Ch58xPZHaDY4qjx4ljI48gH8Kv1i_0jzJt9JZtXLTfpQ9St5en7_fMzSfiUyboqCjElcuRFWC5tIEtLoZejX2xDXyao0stUTdNOH0c_s5Y745zTfm05aNels1UV7qwyppHLkfb-vYn06mxbzfiXL-WRF9z3f5NardZweSzQ8lQx_f2NLesQpEwMlhdNS0bmDdzO7TE39kyKqM5ZxG64zzHfrG2rRkSc"
+   }
+  },
+  {
+   "slug": "3-day-full-body-workout",
+   "week": {
+    "1": "fullA",
+    "3": "fullB",
+    "5": "fullA"
+   },
+   "link": {
+    "ar": "hadeed://routine/1eNq1k7FOwzAQhl-lutmRklag4o3CQMWCqIqEUIYEX12rqRPZDlAqJtqFFymVEB0YeBXnbZBTRIWI2jJE3n6f_-_O_j2FYcQQGVDIkkgCgTugAYFcCgMURhwIqDQ3QqIGejMFGY0RKNhFMbNv9qOYN4pnuyjmxaxxDAS4SvPM7b_bT7tslGWvdmUXxYtdAgEWTZxPQA5CAviA6lbob2fhmpjI9oQHCghoNBpoi6z7cgUKMw008Ako1Abokf9E_qGGTi8hvez6xD_P6oVcXt0_XgR-vRCWj-MYk8RT6TiSIpIew4glYmDq5TrHkTdME1bJMcKFpPVz9rB03FsN16QtUevsH7VWddAS5F6mUOt6L0pqv9eN-_VCBv3OEM9qnuRU81He3eSq-RfS_P2yFerGjie5QS9WgnHc1vhuz10k9yO8OOdbKO0qu51iWK4v6f-5mQ",
+    "en": "hadeed://routine/1eNq1kl1LwzAYhf_KONcptBvKzJ1TxOGNOCaI9CJd3mVhWVryodbhf5duwyErq16U3B3yPk8-zhYrIYkkOCojLBjewDOGaHUAx1qBwZUxaEse_HULKzYEjrtozGBSynpwDQblyliBYxaEC-QGB5QUdTOUsYucgT7ILbQ_YHRjrO24VpkDg6fgwUdsf4hmg6PKg2cpgyMfwK_SL_aPNG_ynWRWvdykD1W_kqfn98_HLO1XIuOmKMiYxJUbYbWwiSQhjV6Gfr0NcZ2sSiNbPUE3jRj9zF7uiH9O873ppFeTzl6N2ltlSCWVI-_7fRXr09m0mPcrWc4nK7rv-Sa3Xq3j9Fii4alk-PsbW9IjTpkYKCmclorOHbyb2WVq6p8UUZ2xjNtwnWG-W99qJZGF"
+   }
+  },
+  {
+   "slug": "3-day-push-pull-legs",
+   "week": {
+    "1": "pushA",
+    "3": "pullA",
+    "5": "legsA"
+   },
+   "link": {
+    "ar": "hadeed://routine/1eNq1lMtOwkAUhl-FnPWQ0HIJdgfWS42JotYghsVAT0uhltppESQuTHwTNy40xrgwbn2K8jam3EpiKQVpumn-dM43M-c7HUKLKogKCGAZ1AQCPRA4Aq6pOyBARwMCdtd1dBMZCNdDMOkNggDe--jR-06VgIBmd10riH6-Ut6n9-a9jN-evQ_vdfQEBBQ68CtwdQLYR7ups2lF3YfvSSgVL1UgwNBhIOTIZD_-BzZaDIQiARuZAwKXzzyQf6d1Px-jS4U7p-Eez9HZP2guM1_JL9SLFQcck2XOpYYci7MTWm9pGkBEpnVcyYmC8LOFhcVyq9MAkq2phq6Wk4XwUv_spMLNIfwmkPqk4EzaiZfrS5sNl9Yoi-39_lGEtIVQETdOg9vB2qC8m23Hmhc-dAbWTAO0KpdbeMiS9VilTUxbrmFEYfKh_V-dLkiWPzgdiFexzlII3fXSNIAwQ-zJJXmrJk8V3cDlfLjLt9ULWjPjuVwM9XPNNLifuwrfzFXFiCZswVoDtbRlI0vYW4bUQSXt05qubST7iyx271uyVIvo2caQVegWNTXd1MYHtanOMJkR8p9f173Bgg",
+    "en": "hadeed://routine/1eNq1lNtugkAQhl_FzPWaCKix3Gnpgcak2pbG0nix6nDQLVKW9VDT5-p9n6xBq5gUEayEC5I_zHy7s9-yAoeOEEeggs-oBwRmoEoEhOeGoMLEBgLBVISuhxzU1xV49A1BhY7gTqkJBOxgKvxt8P1V6gjGoncbbQ4ERnQZ1Ul9ArjAYOjy3z5uhLzSUW88W0CAY8hBrZLNKqIPAvQ5qA0CAfIQVKlW-ST_TvtRvkY36_NwINo7tPIHLVV2lfJev0xxzPF45VEfGJk4F4n9DqYxROP2ROhhGkTeFtb32x1PY4hiWsy1WsVCZH3xcN-VdhD5FEh_03CnKmM5VFWSVWUtbXy9uEtRtZ6o38lpPBM0l61LZZzplsiJ5udMY7RltBy85cXaa9Ehln3BWBqmlnjqx9M9tWo3naX2kmkv9cRVH0xjCGfazGga5_Q30jOHv7Vkf997T9T0svnbSHQyZxrPZN6Vh9WeljL4M5jK0C77AfKCXeVIQxyVI9pQBKzYn2Fj-uEYuplyZidDjqEd6tmuZ683GlCXYzHXJnp-ABPvmQY"
+   }
+  },
+  {
+   "slug": "4-day-upper-lower-split",
+   "week": {
+    "1": "upperA",
+    "2": "lowerA",
+    "4": "upperB",
+    "5": "lowerB"
+   },
+   "link": {
+    "ar": "hadeed://routine/1eNq9lc1u00AUhV-luusZyU5oab1LyIKKH0VEKYIqQnbmxh4yGY_mp2moWFTKAvUtWLWVEEiwQLyJ_TbIKW1TYZJGMMgb68z4fNdzj-6cQBYzRAYRKBFLIHAEUUjASW4hgnEKBHTuLJdoIDo8ARlPECIozst58an4WnzcWrz-KOflh_JsqwUEUp07Ve35XHwvLq_WL4ovxXl5VlwCARbPKq9wQACPUQ-5-eXNqzJ66tWj4IkCAgatgahJriqrNmhUBqIwIKDRWIj2gvdkA3VQ6QvIi4Ppu24Y-IW0dqY2cU_9Qkb9doaPjV_I8-Sg23n28gbS-B3SuP5wZ9luWb21a74eCT5q_63dwvAPefxWnpbzzfLYqM_jTO7O0lD7PWDmJkmCQlCdT2LJY0kZxkzwkfXLFTMuUyowpUOnxSrW-oas67pu7L3tPuytgmzX2q1XbyGV45hmuWC1HMurtDSDu473Vldn7noGtu-fuQf1mZMm6O0nfb-9zyXSWE_oUvamXogEFOo3hjOEyGqHNxV0TDp2-9Zv7KacIU01V1TElionBMun0u_RGtE56rf6_2pe6lwhtZoPUVHlTHbnBzwOzw2CvF0f5GqyKI3G8_2UcUVtpp3xPS4xpXhsURqeS7-xNRhbZP9pNFeXDU1cuoKyW2e3Vhwsnp_N7nRd",
+    "en": "hadeed://routine/1eNq9lV9v0zAUxb9KdZ9tKWnZ2PzW0gcmBqqoMgSoQk59m5i6tuU_y8rEd59SytaKqBliRnk7is_Pvj46voeaC0QBDKziGgjcAssJRC0DMFhXQMCZGKRGD-zrPWi-QWBQWItuMDFiOxgDgcqZaIHBPHAX0A32XoJv21X5ggDeoVtKv3eRLXBuP7_J3lkg4DF4YCPyaw_tDw6tB5ZnBBz6AOwy-0n-Ql20-g7y8ab5McuztJDxeRPKeJ0WsiomNb71aSEfypvZ9P2nR8jwT8jw98LzQ7tD9clu9GWl5Gryr3Y7w33yrk3z_OQNu5O31RfbKndpRynipixRKerMhmvJNRXIhZKrkJartlJXVGFFl9GpU6z-0ffdrxtefp-9np-CnHXa9atPkNZxTWujRCcnyDYXo-zY8dnqcboOem3Sm65X3enSPptflUXaWzYaKXcbepCyJgmRgEX3zUuBwIKL-LiDqa_W8SqkDVgjBdLKSUsVD9RGpYRpdNrRejW9LcbFS3WgMxZpcHKJltro66MDvGwh9kf2rDuybVtYhz7x61JLS0Ptok9dgVhRvAuovTQ6bUA98oDiP9Vt-4DQMlYnKBdddr3iYvc9AG3iGeU"
+   }
+  },
+  {
+   "slug": "5-day-workout-split",
+   "week": {
+    "1": "pushA",
+    "2": "pullA",
+    "3": "legsA",
+    "5": "upperB",
+    "6": "lowerB"
+   },
+   "link": {
+    "ar": "hadeed://routine/1eNq9ls2O0lAUx1-FnHWbQBka7G4QP2pMdFTMiCHmQg_tnSltvR8DOHExCQvjWxgXuhhjdBZmtj5F-zamZaCMFihICZvmH3p-vb2_c27PwSEWogUGBC7xQIEzMCoKSI8KMODUBgWYLwX1kIPx-hw8MkAwIPweXYTXpUNQwGa-DNLo969SeBV-C78mV5_DH-FlNAEFLDKOK1Q6CuAIWY_ym4o0ht8z0ay_7IMCHAUH40CZPk_8B4YBB6OuAEMuwKjUyu-V_047cZ6gD_Wh6MrHc3T1H3SlPL9TW6iXK045Hi8_N7utXJw7mfWWpimkye1TaYpVEG12o75Ybn2aQqrtvkv7jWIhmjl69uSoModo20A604Izaadebi6tli2t22ie3B89WiGtnini1mn6drA9btytnuTqFy2zBzZMU3S_1XDwIS_W4z7poRpI112FqWXu__p0QbLag6fj5qtca9Ezn3ppmkK42zxrHbZ2avKNolu4XM12-e3xC9L28rlcz_RzwzR9P8MjrXdw3FyxCTuw1kVbDRjygr3lSARaakzrSeYWOyLr_junZbZX7NnWkHVoh3g29exkoYxQjsW00C3nv0ST8DL8GX4qJZfX0ST6EH0sNTZugVp2C-zlgPY9VAkbqJYcdLvouirzh4UQFQiQveHUQjAEk7jfT4QhtVC1GQ1Ul4hkkFv-0Cu493YzZ2flmB-gKhjtYaAGkju3FrCLGf6Xz1fRRTTZymd9yefJfkaeQwNVOExyUSwnXg6OBHqc-l6x9u51iltILLUr7Tznn5510C0LO8nvD8YPhPg",
+    "en": "hadeed://routine/1eNq9ll1v2jAUhv8KOtexBKFELHdk7CNTpdFtmTomNBlySNwax_NHgVb7XbvfL5tCB2FagMAIykWkV_F5YufxcZ4gpTFiDD5ITgU48AB-ywErmAEf7hNwQGXWMIEa_K9PIOgMwYeB1WmjBw4kKrNyHfz62RhYzvP7NSYaHIjpMh_XGjmAC1QTpv_UYTnyVYhh9_MUHNBoNPhXzvNb5A8olBr8rgMKtQG_1Wn-cP47HeX5Ct3z5mZsrzfo9j_oVnMz0t2qVykuOEI3P4bjqBLnRWm9nWkB6evk3oZmH8RdD_S2yx1OC0h7OOVsGtQLccPFh_c3rQ3EPQUyei64UZXzI1R1y1XlQf_u9eLdHlW9Uv1OTos1weEyeNm-q7RL3FLzj0wL9DQKUnyr67V3SidIpOV8H6ZT-tUPp1tqdd4Mlv0vlebilb71zrSAaN5_iHrROf3N9TzC33a5v99vP9GhqOZvt9TJI9NiTeY37uTqtr9n4c9gKseESIW6Zlc1UoMxyWkTq3i9zbCbPaZRONzzzU6GHEKnVCRMJKuJKso01rNttj2PpETVCLJ42Qgq294pt_0ip24mkFA1I7GdjcfIOVHZvBaiAxLVN81iBN8oi5c99-csRpIoJgmnZtWn42wuat5m52mj63Iqk0iMYhOURFqd_jWBc7TobH68ut6OH43LNLKUSWJSZbWpl5NPBxcGhWaZqFfUi_bmGGlMxjapcqp5ZcfXrnC0un4DMeEvmg"
+   }
+  },
+  {
+   "slug": "6-day-push-pull-legs",
+   "week": {
+    "1": "pushA",
+    "2": "pullA",
+    "3": "legsA",
+    "4": "pushB",
+    "5": "pullB",
+    "6": "legsB"
+   },
+   "link": {
+    "ar": "hadeed://routine/1eNrFlstu00AUhl-lOmtbSpwLiXdJU1pDBbRpoA2qkGOf2NNMxtMZu4lbsUDiTdiwACHEArHlKdy3QUmaOgg3cdIOlTfWL_v8c_nO5Qp820V0wQRObQYaXIBZ1CBiJAQTBh5oIIIoJAwlmG-vgNlDBBOSb9cfkl9bDdDAE0HEU-n3z63kR_I1-Tx9-5R8T75cfwQNXDueRCieaoBjFA6RNxHJxHzHQqv2ug8aSAwlmGVttp7JBwK5BLOmgUAZglmsFN5r91ZPJ_rUulEdhb1o_9a69I91sXD7p7EQL5ec-jBZaFu9Ti6fema8O9XUpCW9QWSFy0yM-Y_VxXCr1dSk1O1T0m-qNTGs8eHLg-KtibGJyeks4BzaGZfrQ2tkQ0ubrbOn42dLoK1mgrixmp4OduPmduksV74YmTmwpppa9ztNH_ekWo77toM6jyhdZlPJvP_V6gJkld1Xcesk116qmau-U01NJG1ddBqdByX5BtENWC5ls3x-fGR3WT6Wa5l8rqmm5zM6MJzycWvJJTwAtRQ9nQuUirmVaIfo6hM3JxJUbYmsBZd-x-ouubONTVZZ-zbzCPOmGxU2kagmhf5ifoZ3c23iy9nED4567b26_xgjR5ufbBeec-UjR_3N0fCJe64WeY6O7qIzUMt6jsHm_u1ABBz1UBAHuc4j6bvBiKnZVsZYsj7YlWywCbXLL7rtJQuvZJbnHOpC0SYu6p4gXKd2OO3Uqw7r_qQFDHVbDHU3GvZ6SKkugpESRw04ineSuAhmKCL832PJTkOWxvt1tSaEOZQwTE9zVcN6oDI-H13W572azfvlbuFS1iqPMbr4hOuhLyIZKq_lI5sOph03Yh6qzbNJU8dxiEySgKkt6zSeTxHqx6WYGtZJHKvJqsnzB55ajRU",
+    "en": "hadeed://routine/1eNrFlt9u2jAUh1-lOteJBOHPIHdQujZbtbWlbC1TNZnkkLgYx7XjQqj2XLvfk22hK2FqCqGtV3GB9FPiz3Y-H587iEiAGIALghEOFtyCW7VAc5qAC5MQLJCxTihHBe63O-BkiuDCiVbRXgcsCGWsxUPw6-feiWYs-z_GUIEFAUmz96pXFuAcpU_V33Fohjzw0Gt9GYMFChMFbt26n0X2gEShwG1ZIFEl4FYblR_Wi9OrLF-iO81ZMtLHK3TtEbpaWb3prI1XKs45XFX63mhQitMuHO_JNIf0VDjRXrIJ4jy82FwfbnuaQ2rDMaPjrlmI483PPp9WVxDnOZCr-wFXqjK2g6pOsaqs27t-P_-wQdVmoX7PTvM9wWHa3a9dlzolTqH5O6Y5ejzoRnikzNo7Jj7aQjO2CdMo_Orb0zW1Gocnae-y1FqahbN-Ms0hivVuB53Ba_qb6bmDv7Vif28uzsmQl_O3Vejkjmm-J7NTx69f9DZs_CuYyjC0hURl2FWFJMHAzmi-lsxsMWzFi2jgDTd8s2dDtqEjwkPKw-VCJaEKzRybf-v0H627pT2vF3s-OR_1j9rRW7QUfXG5X_kojLcU7a_n03fBjVnRBfp2gP7ErOElGpeXF34ZC7QTSX0UttAqCuIZN7OsR21HeZ0bxTpTRuqfhv0N020UluIS6VqBpgHaoaTCZiRZ3sTbtujlfsUcbSKndqCnoxEyZst4ZoRogUD5XdEAwU2kxv_ddhx0VG1-3DYLodxnlGO-m9sup9cp2cvWpLzjzWLHF4eVhWo13qI1iaiwk0hqlRiv2jPCJssbVfMQzZ6t7NLGeYJc0ZibLeAsfegSzLdDKXO8yzQ1c5Ky329Yzjwd"
+   }
+  },
+  {
+   "slug": "home-workout-plan-no-equipment",
+   "week": {
+    "1": "noneA",
+    "3": "noneB",
+    "5": "noneC"
+   },
+   "link": {
+    "ar": "hadeed://routine/1eNq9lMtKAzEUhl-lnHUCtrWi2XkDBUE3IiJFps0xDRMzQzKxirhTF_ogI2667ptk3kamKvUSp7Uybv8Z_v9cvpxrGEQckQODVEUaCFwAaxJwWmbAIBZAwCQukxotsJNr0NE5AgP_VNz6vFHc-bEf-dw_N9aBgDCJSydf_bh48KPi0ecNPy7uGz4vbot7n_tR8QAEeHRV2jW7BPASTV_aN3tZVrJyfHi2c7AHBCxmFlibvBZX_mAwtcCaLQIGbQZsbemG_ELtlvokZHd5sHUU9ytCVkJuM8VpglAuQ9ozkgustxeDF2gsUquTIY20QFWVtxR0nq1O80rHmA4SxYM5mSwZaX9xnFvtvib9SNrGAqS1w6QNIxVLLahyunJHq6HhzBQ_DEzGSFNnB9SlFTGdkONMcRpjpRYKqUJB54RvwcYIpGhOreQILDMOpxW4FM355JDUyB_HiNOeEzVsrBq9zQXQ64TRW9tudbb3L2uETuq-knoe7v6a9D9bH0ZKUSuzem7Oe0pPGk55Iuocl-RIAze09a2fVrDyT-r3t1hC_AJ2bqII",
+    "en": "hadeed://routine/1eNq9lFlLAzEUhf_KcJ8T6GKLzZtLQUHUFxGRImlzmwmTyYxZulD87zKtUrWxHZXx9TBzzl2-3BWkXCAKYFBqboDADFibQDDKA4NMAgFbBK8MOmCPKzA8R2BwXST4HFSZo_HJCRCQtgglMDiZ82UytUWe-BQTucyBgODL6uf2iAAu0E6UezNTVW7_4W56cXsFBBx6B6xLNqVUH1gsHbB2h4BF54ENWi_kB-qo0tchl0fp-X022RPSj7kdFLcJUgePdGyVkNhsLxZnaB1SZ4o55Uai3pfXijofVrd5lWNG00KLaI5XFRHdL4611dEmKcbVaT2uunGu5lxnykiqg9m7kePYKA6KH8ajMqRlcCkN5Z6YXszxoLiNccpIjVSjpDVR-2VjBEq0T04JBOZtwG0FoUSbr49Eg7QJ5IKOg2xgY9-CdlYPtF4ctMGw0xveLBpETJmJVqYOZX9N-p8dz7nW1CnfzD15TxkrK6goZJPjUgJp5D52dvrpRCv_pO6-vArZVwT2YNQ"
+   }
+  },
+  {
+   "slug": "dumbbell-workout-plan",
+   "week": {
+    "1": "dumbbellA",
+    "3": "dumbbellB",
+    "5": "dumbbellC"
+   },
+   "link": {
+    "ar": "hadeed://routine/1eNq9k81uEzEURl8lumtbmumQNvUuJUgUFcSmdIEi5IlvZ6w4nsE_TULFrnRRHiTdZd038bwNGgqkwChN007l3SfrO7728TnkXCAKYFAqroHAGbCYgNfSAYNxBgRM4Z3UaIF9PAfNJwgMwrL6Fq6ri04fCGSm8GUdXoeb6iosq-9h0Qk31WUnLKqL6jIswrK6AgKCz-uWeEgAZ2hG0v5qlfUB5ro3z2IDBCw6Cywht2eqNxgsLbAeAYPWAduPvpKNw2Ed_yQcvsgHJ-PRGsJuU9m94Ypw8CZ6_aV71OIMwk_SFJWipphwLbmmArlQ8tS1CK3rxjQvlGiEOFlLkUR_F26cDm9J_6p1sIVaSbNapzNqSyUdtZ89d3QqXU5_X6Rt8d76u1OX-jZ1KDRSbib0jhbTp8cRKNF8slIgMGc8_m9jprxDmhopMlzDj6Mm1gbpauJ36Yf3g7cnfyA720Du_CfkgqY-a-GNGq1-uYXV3Waro6QXt6iW1CMlNdLS25z6skVSvNfde0ZpX_VtMjvaX6fpTqNB96ermQY2G_tDt07Th9RZNTg77h8_1vp6_QA3659d",
+    "en": "hadeed://routine/1eNq9k11PgzAUhv_Kcq7bBMTp7B0TEzVqvFEvzGLKegbNSsF-uKHxvxv8mkay4QeGuzfwPj2Hpw-Qc4EogEGluAYCd8BCAl5LBwzmGRAwpXdSowV2_QCaFwgMEl-kKSplBzEQyEzpK2AQL3g9mJmyGLgcB1ldAAHB6-bLcEIAl2im0r42yQZa61GdhQYIWHQWWEReztG8YLCywEYEDFoHbC94JJ3DSRM_E4628-RqPl1D2Gkr2xiuCOPj4PB-eNLjDOJ129SUBdeSayqQCyVnrkdoUzenealEK8TJRoQo-FzYOZ28kL7oNO6mU9Su02xJbaWko_bWc0cX0uX0bXm2x13FOwuX-j4VKDVSbgr6QYXF3-MIVGhurBQIzBmPXw3MlHdIUyNFhmv4YdDG6pCuJj5LL8-T06t3yNZPIB_uEHJBU5_18I_aTd7vZvKw3eQgGoU96iT1VEmNtPI2p77qkRTuDnf_UdSD2EbLk711am61WrM5Xc2U2Gzuj9w6Nb9TZ1VydxFf_Nb05nkC3z9taw"
+   }
+  },
+  {
+   "slug": "resistance-band-workout-plan",
+   "week": {
+    "1": "bandA",
+    "3": "bandB",
+    "5": "bandC"
+   },
+   "link": {
+    "ar": "hadeed://routine/1eNq1lE1OwzAQha9SzdqWEgqUeMfPhhOwQBFy6yGxahLjHwpC7BALOAaLskGsuYlzG5SCQGpDC1W9fbLmzbz5PLdQcoEogIFWvAICV8BSAr6SDhiMCyBgau9khRbY6S1U_AKBQXgOr-ElTJv73j4QKEztdSu_hPfmMbw1T2HaC-_NQ6990jyEaXhrHoGA4DdtnTQngNdoRtJ-1ZVtC0NeCRTUXnrugIBFZ4H1yWdr7SuD2gJLtwgYtA5YltyRf6h5q8-cjrfLo5PxaInJble1leKPw9cspp4smyTp7Hm1uuBTKO-QDo0UBcaNrq04pmWtRKePky0g_bkR_qzmn06LmB2sgVm_G7M0SdIlGe11hbFSzAloNGdWCgTmjMfvwJIsG2zebh4AxR3VXilRT6q4xKU7aT8uYkm2u_ftsLWOw0I8ArmgQ19EWMQvwB6uAezO0rtYSk1dabx1cRcsq5GSFVLtbUm9jszujFrKNTeRb_7PR0HDFZ1wNY6bY5INBhvGWHOl6nOqDVobBeX87gNRmKiu",
+    "en": "hadeed://routine/1eNq1lMtuwjAQRX8lmrUtJVAe8Q7aTb-giyqqDB4SC-O4fjRFiH-vAghUiIBWeHuVzPHMHHsDFReIAhgYxTUQ-AKWEQhaemCwLIGArYOXGh2w9w1ovkJgMOVauGQCBEpbBwMMJg1fJwtbrxJfYVKuV0BA8HX7V1YQwG-0c-kOVWQLnHEtUFD3GbgHAg69A9Yn-4O0X1k0DljWI2DReWB5uiV_SIs235Fen6qXt-X8CmTYVe1meCIcerF1c62TtPPMt9MLTqmCRzqzUpQYd3RtxSWtaiU6OV62OvTPWrg7LfakX1JN75Oq3y1VlqbZlYmMu1q_GRYEDNoPJwUC8zbgcTxpno8ejztft-KemqCUqBsd169skPXjCpXmw_GR0PsP4WI8Armgs1BGWMSlns_36Tm4-uZV0lBf2eB83HVKPVdSIzXBVTSYyKbuHKXccBv5PT9dC7Rc0YarZdw5pvlo9GBpDVeqXlBj0bko4hbbHwPEbNg"
+   }
+  }
+ ],
+ "days": {
+  "fullA": {
+   "name": {
+    "ar": "الجسم كامل A",
+    "en": "Full Body A"
+   },
+   "minutes": 35,
+   "moves": [
+    {
+     "id": "yn8yg1r",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "SpYC0Kp",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "RVwzP10",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "dumbbell-romanian-deadlift",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "plank-hold",
+     "sets": 3,
+     "sec": 30,
+     "rest": 60
+    }
+   ]
+  },
+  "fullB": {
+   "name": {
+    "ar": "الجسم كامل B",
+    "en": "Full Body B"
+   },
+   "minutes": 40,
+   "moves": [
+    {
+     "id": "leg-press",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "ns0SIbU",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "fUBheHs",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "DsgkuIt",
+     "sets": 2,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "glute-bridge",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "dead-bug",
+     "sets": 3,
+     "reps": 8,
+     "rest": 60
+    }
+   ]
+  },
+  "pushA": {
+   "name": {
+    "ar": "دفع A",
+    "en": "Push A"
+   },
+   "minutes": 45,
+   "moves": [
+    {
+     "id": "EIeI8Vf",
+     "sets": 4,
+     "reps": 8,
+     "rest": 150
+    },
+    {
+     "id": "A6wtbuL",
+     "sets": 3,
+     "reps": 10,
+     "rest": 120
+    },
+    {
+     "id": "ns0SIbU",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "DsgkuIt",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "3ZflifB",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "2IxROQ1",
+     "sets": 2,
+     "reps": 12,
+     "rest": 60
+    }
+   ]
+  },
+  "pullA": {
+   "name": {
+    "ar": "سحب A",
+    "en": "Pull A"
+   },
+   "minutes": 50,
+   "moves": [
+    {
+     "id": "lBDjFxJ",
+     "sets": 4,
+     "reps": 6,
+     "rest": 150
+    },
+    {
+     "id": "eZyBC3j",
+     "sets": 4,
+     "reps": 8,
+     "rest": 120
+    },
+    {
+     "id": "fUBheHs",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "face-pull",
+     "sets": 3,
+     "reps": 15,
+     "rest": 60
+    },
+    {
+     "id": "25GPyDY",
+     "sets": 3,
+     "reps": 10,
+     "rest": 60
+    },
+    {
+     "id": "slDvUAU",
+     "sets": 2,
+     "reps": 12,
+     "rest": 60
+    }
+   ]
+  },
+  "legsA": {
+   "name": {
+    "ar": "أرجل A",
+    "en": "Legs A"
+   },
+   "minutes": 50,
+   "moves": [
+    {
+     "id": "qXTaZnJ",
+     "sets": 4,
+     "reps": 6,
+     "rest": 180
+    },
+    {
+     "id": "wQ2c4XD",
+     "sets": 3,
+     "reps": 8,
+     "rest": 120
+    },
+    {
+     "id": "leg-press",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "seated-leg-curl",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "8ozhUIZ",
+     "sets": 4,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "hanging-leg-raise",
+     "sets": 3,
+     "reps": 10,
+     "rest": 60
+    }
+   ]
+  },
+  "upperA": {
+   "name": {
+    "ar": "الجزء العلوي A",
+    "en": "Upper Body A"
+   },
+   "minutes": 40,
+   "moves": [
+    {
+     "id": "SpYC0Kp",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "RVwzP10",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "A6wtbuL",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "fUBheHs",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "NbVPDMW",
+     "sets": 2,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "3ZflifB",
+     "sets": 2,
+     "reps": 12,
+     "rest": 60
+    }
+   ]
+  },
+  "lowerA": {
+   "name": {
+    "ar": "الجزء السفلي A",
+    "en": "Lower Body A"
+   },
+   "minutes": 35,
+   "moves": [
+    {
+     "id": "yn8yg1r",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "dumbbell-romanian-deadlift",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "lying-leg-curl",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "r29jP7S",
+     "sets": 3,
+     "reps": 15,
+     "rest": 60
+    },
+    {
+     "id": "plank-hold",
+     "sets": 3,
+     "sec": 30,
+     "rest": 60
+    }
+   ]
+  },
+  "upperB": {
+   "name": {
+    "ar": "الجزء العلوي B",
+    "en": "Upper Body B"
+   },
+   "minutes": 35,
+   "moves": [
+    {
+     "id": "ns0SIbU",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "one-arm-dumbbell-row",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "DsgkuIt",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "wide-grip-lat-pulldown",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "slDvUAU",
+     "sets": 2,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "rope-tricep-pushdown",
+     "sets": 2,
+     "reps": 12,
+     "rest": 60
+    }
+   ]
+  },
+  "lowerB": {
+   "name": {
+    "ar": "الجزء السفلي B",
+    "en": "Lower Body B"
+   },
+   "minutes": 35,
+   "moves": [
+    {
+     "id": "leg-press",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "hip-thrust",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "leg-extension",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "seated-leg-curl",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "dead-bug",
+     "sets": 3,
+     "reps": 8,
+     "rest": 60
+    }
+   ]
+  },
+  "pushB": {
+   "name": {
+    "ar": "دفع B",
+    "en": "Push B"
+   },
+   "minutes": 45,
+   "moves": [
+    {
+     "id": "kTbSH9h",
+     "sets": 4,
+     "reps": 8,
+     "rest": 150
+    },
+    {
+     "id": "SpYC0Kp",
+     "sets": 3,
+     "reps": 10,
+     "rest": 120
+    },
+    {
+     "id": "9WTm7dq",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "pec-deck",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "DsgkuIt",
+     "sets": 3,
+     "reps": 15,
+     "rest": 60
+    },
+    {
+     "id": "rope-tricep-pushdown",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    }
+   ]
+  },
+  "pullB": {
+   "name": {
+    "ar": "سحب B",
+    "en": "Pull B"
+   },
+   "minutes": 45,
+   "moves": [
+    {
+     "id": "ila4NZS",
+     "sets": 3,
+     "reps": 5,
+     "rest": 180
+    },
+    {
+     "id": "wide-grip-lat-pulldown",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "one-arm-dumbbell-row",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "face-pull",
+     "sets": 3,
+     "reps": 15,
+     "rest": 60
+    },
+    {
+     "id": "EAs3xL9",
+     "sets": 3,
+     "reps": 15,
+     "rest": 60
+    },
+    {
+     "id": "incline-dumbbell-curl",
+     "sets": 3,
+     "reps": 10,
+     "rest": 60
+    }
+   ]
+  },
+  "legsB": {
+   "name": {
+    "ar": "أرجل B",
+    "en": "Legs B"
+   },
+   "minutes": 50,
+   "moves": [
+    {
+     "id": "zG0zs85",
+     "sets": 4,
+     "reps": 6,
+     "rest": 180
+    },
+    {
+     "id": "hip-thrust",
+     "sets": 3,
+     "reps": 10,
+     "rest": 120
+    },
+    {
+     "id": "walking-lunge",
+     "sets": 3,
+     "reps": 10,
+     "rest": 90
+    },
+    {
+     "id": "leg-extension",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "lying-leg-curl",
+     "sets": 3,
+     "reps": 12,
+     "rest": 60
+    },
+    {
+     "id": "yl2IYyy",
+     "sets": 3,
+     "reps": 15,
+     "rest": 60
+    }
+   ]
+  },
+  "noneA": {
+   "name": {
+    "ar": "بلا معدات A",
+    "en": "No equipment A"
+   },
+   "minutes": 35,
+   "moves": [
+    {
+     "id": "6YUfHPL",
+     "sets": 3,
+     "reps": 12,
+     "to": 20,
+     "rest": 90
+    },
+    {
+     "id": "I4hDWkc",
+     "sets": 3,
+     "reps": 6,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "glute-bridge",
+     "sets": 3,
+     "reps": 12,
+     "to": 20,
+     "rest": 90
+    },
+    {
+     "id": "reverse-snow-angel",
+     "sets": 3,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "plank-hold",
+     "sets": 3,
+     "sec": 30,
+     "rest": 90
+    }
+   ]
+  },
+  "noneB": {
+   "name": {
+    "ar": "بلا معدات B",
+    "en": "No equipment B"
+   },
+   "minutes": 40,
+   "moves": [
+    {
+     "id": "walking-lunge",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "pike-push-up",
+     "sets": 3,
+     "reps": 5,
+     "to": 10,
+     "rest": 90
+    },
+    {
+     "id": "single-leg-glute-bridge",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "superman",
+     "sets": 3,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "dead-bug",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    }
+   ]
+  },
+  "noneC": {
+   "name": {
+    "ar": "بلا معدات C",
+    "en": "No equipment C"
+   },
+   "minutes": 40,
+   "moves": [
+    {
+     "id": "9E25EOx",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "incline-push-up",
+     "sets": 3,
+     "reps": 8,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "superman",
+     "sets": 3,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "wall-sit",
+     "sets": 3,
+     "sec": 30,
+     "rest": 90
+    },
+    {
+     "id": "bird-dog",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "side-plank-hold",
+     "sets": 2,
+     "sec": 20,
+     "rest": 90
+    }
+   ]
+  },
+  "dumbbellA": {
+   "name": {
+    "ar": "دمبل A",
+    "en": "Dumbbells A"
+   },
+   "minutes": 35,
+   "moves": [
+    {
+     "id": "yn8yg1r",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "I4hDWkc",
+     "sets": 3,
+     "reps": 6,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "BJ0Hz5L",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "dumbbell-romanian-deadlift",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "plank-hold",
+     "sets": 3,
+     "sec": 30,
+     "rest": 90
+    }
+   ]
+  },
+  "dumbbellB": {
+   "name": {
+    "ar": "دمبل B",
+    "en": "Dumbbells B"
+   },
+   "minutes": 40,
+   "moves": [
+    {
+     "id": "fx-split-squat-with-dumbbells",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "A6wtbuL",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "one-arm-dumbbell-row",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "dumbbell-glute-bridge",
+     "sets": 3,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "NbVPDMW",
+     "sets": 2,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "dead-bug",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    }
+   ]
+  },
+  "dumbbellC": {
+   "name": {
+    "ar": "دمبل C",
+    "en": "Dumbbells C"
+   },
+   "minutes": 40,
+   "moves": [
+    {
+     "id": "0381",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "incline-push-up",
+     "sets": 3,
+     "reps": 8,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "1757",
+     "sets": 3,
+     "reps": 8,
+     "to": 10,
+     "rest": 90
+    },
+    {
+     "id": "EAs3xL9",
+     "sets": 3,
+     "reps": 12,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "DsgkuIt",
+     "sets": 2,
+     "reps": 12,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "slDvUAU",
+     "sets": 2,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    }
+   ]
+  },
+  "bandA": {
+   "name": {
+    "ar": "أحبال A",
+    "en": "Bands A"
+   },
+   "minutes": 35,
+   "moves": [
+    {
+     "id": "banded-squat",
+     "sets": 3,
+     "reps": 12,
+     "to": 20,
+     "rest": 90
+    },
+    {
+     "id": "I4hDWkc",
+     "sets": 3,
+     "reps": 6,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "banded-row",
+     "sets": 3,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "banded-glute-bridge",
+     "sets": 3,
+     "reps": 12,
+     "to": 20,
+     "rest": 90
+    },
+    {
+     "id": "plank-hold",
+     "sets": 3,
+     "sec": 30,
+     "rest": 90
+    }
+   ]
+  },
+  "bandB": {
+   "name": {
+    "ar": "أحبال B",
+    "en": "Bands B"
+   },
+   "minutes": 40,
+   "moves": [
+    {
+     "id": "1001",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "0997",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    },
+    {
+     "id": "banded-lat-pulldown",
+     "sets": 3,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "1513",
+     "sets": 3,
+     "reps": 12,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "0968",
+     "sets": 2,
+     "reps": 12,
+     "to": 20,
+     "rest": 90
+    },
+    {
+     "id": "banded-dead-bug",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    }
+   ]
+  },
+  "bandC": {
+   "name": {
+    "ar": "أحبال C",
+    "en": "Bands C"
+   },
+   "minutes": 40,
+   "moves": [
+    {
+     "id": "banded-hip-thrust",
+     "sets": 3,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "incline-push-up",
+     "sets": 3,
+     "reps": 8,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "band-pull-apart",
+     "sets": 3,
+     "reps": 12,
+     "to": 20,
+     "rest": 90
+    },
+    {
+     "id": "banded-lateral-walk",
+     "sets": 3,
+     "reps": 10,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "0977",
+     "sets": 2,
+     "reps": 12,
+     "to": 15,
+     "rest": 90
+    },
+    {
+     "id": "banded-pallof-press",
+     "sets": 3,
+     "reps": 8,
+     "to": 12,
+     "rest": 90
+    }
+   ]
+  }
+ }
+}

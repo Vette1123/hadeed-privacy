@@ -4,6 +4,7 @@
 //   features/<slug>.html        Arabic (the default, x-default)   -> /features/<slug>
 //   features/en/<slug>.html     English                           -> /features/en/<slug>
 //   features/index.html, features/en/index.html   the two hubs
+//   features/workout-plans.html and one page per plan, both languages (scripts/plan-pages.mjs)
 //
 //   node scripts/build-features.mjs           write the pages
 //   node scripts/build-features.mjs --check   exit 1 naming pages that are stale
@@ -14,6 +15,9 @@ import { applyPartials, css, localImages, SITE } from './partials.mjs';
 import { FEATURES, UI } from './features-data.mjs';
 import { WIDGETS } from './calculators.mjs';
 import { showcase } from './build-exercises.mjs';
+import { HUB as PLANS_HUB, planPages, planSlugs } from './plan-pages.mjs';
+import { WEEKS } from './plan-data.mjs';
+import { PLAN_UI, PLANS } from './plan-words.mjs';
 import { BASE, cards, crumbs, cta, esc, faqHtml, featureUrl, featuresUrl, graph, shell, shot, stores } from './components.mjs';
 
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -34,6 +38,8 @@ function head(lang, ui, { trail, h1, lede, campaign, shotFile, shotAlt }) {
         </div>${shotFile ? `\n        ${shot(shotFile, shotAlt)}` : ''}
       </div>`;
 }
+
+const plansCard = (lang) => ({ href: featureUrl(lang, PLANS_HUB), title: PLAN_UI[lang].hub, text: PLAN_UI[lang].hubLede });
 
 function featurePage(lang, f) {
   const ui = UI[lang];
@@ -71,7 +77,7 @@ ${f.slug === 'exercise-library' ? `${showcase(lang)}\n\n` : ''}${faqHtml(ui, c.f
 
       <section class="sec">
         <h2>${esc(ui.moreH)}</h2>
-${cards([...f.related.map((s) => ({ href: featureUrl(lang, s), title: byslug.get(s)[lang].name, text: byslug.get(s)[lang].lede })), { href: featuresUrl(lang), title: ui.allFeatures, text: ui.hubLede }, { href: `${BASE}/exercises${lang === 'ar' ? '' : '/en'}`, title: ui.exercises, text: ui.exercisesLede }])}
+${cards([...f.related.map((s) => ({ href: featureUrl(lang, s), title: byslug.get(s)[lang].name, text: byslug.get(s)[lang].lede })), plansCard(lang), { href: featuresUrl(lang), title: ui.allFeatures, text: ui.hubLede }, { href: `${BASE}/exercises${lang === 'ar' ? '' : '/en'}`, title: ui.exercises, text: ui.exercisesLede }])}
       </section>`;
   return shell(lang, ui, {
     title: c.title, description: c.description, url, altUrl: featureUrl(altLang, f.slug), body,
@@ -100,6 +106,11 @@ ${showcase(lang)}
       <section class="sec">
         <h2>${esc(ui.features)}</h2>
 ${cards(FEATURES.map((f) => ({ href: featureUrl(lang, f.slug), title: f[lang].name, text: f[lang].lede })))}
+      </section>
+
+      <section class="sec">
+        <h2>${esc(PLAN_UI[lang].hub)}</h2>
+${cards([...WEEKS.map((p) => ({ href: featureUrl(lang, p.slug), title: PLANS[p.slug][lang].name, text: PLANS[p.slug][lang].lede })), plansCard(lang)])}
       </section>`;
   return shell(lang, ui, {
     title: ui.hubTitle, description: ui.hubDescription, url, altUrl: featuresUrl(altLang), body,
@@ -114,6 +125,7 @@ export function buildAll() {
     out.set(lang === 'ar' ? 'features/index.html' : 'features/en/index.html', hubPage(lang));
     for (const f of FEATURES) out.set(rel(lang, f.slug), featurePage(lang, f));
   }
+  for (const [file, html] of planPages()) out.set(file, html);
   const finish = (html) => applyPartials(html, { require: SITE }).replace(/<style>([\s\S]*?)<\/style>/g, (_, s) => `<style>${css(s)}</style>`);
   // localImages: images load from whichever host served the page (partials.mjs says why).
   return new Map([...out].map(([k, v]) => [k, localImages(finish(v), k)]));
@@ -121,7 +133,7 @@ export function buildAll() {
 
 /** The slugs, in page order, as the portfolio's content/hadeed-feature-pages.json. */
 export function featureKeysJson() {
-  return JSON.stringify(FEATURES.map((f) => f.slug), null, 2) + '\n';
+  return JSON.stringify([...FEATURES.map((f) => f.slug), ...planSlugs()], null, 2) + '\n';
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
