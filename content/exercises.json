@@ -539,6 +539,36 @@
     ]
    ]
   },
+  "hinge-hinge0-hinge2-general2": {
+   "ar": [
+    [
+     "استدارة أسفل الظهر",
+     "ادفع الورك للخلف وحافظ على ظهرك مستقيماً من الرأس حتى الورك."
+    ],
+    [
+     "الميل للخلف في الأعلى",
+     "أنهِ الحركة بشدّ الأرداف، واقفًا بطول مستقيم."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Rounding the lower back",
+     "Push your hips back and keep your back flat from head to hips."
+    ],
+    [
+     "Leaning back at the top",
+     "Finish by squeezing your glutes, standing tall and straight."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
   "bridge": {
    "ar": [
     [
@@ -629,19 +659,19 @@
     ]
    ]
   },
-  "legMachine-legMachine0-legMachine2-general2": {
+  "legMachine-legMachine0-general2-general1": {
    "ar": [
     [
      "تأرجح الوزن بالزخم",
      "ارفع في ثانيتين وانزل في ثلاث."
     ],
     [
-     "الوركان يرتفعان عن المقعد",
-     "أمسك المقبضين وأبقِ وركيك للأسفل."
-    ],
-    [
      "حبس النفس",
      "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
     ]
    ],
    "en": [
@@ -650,8 +680,38 @@
      "Lift in two seconds and lower in three."
     ],
     [
-     "Hips lifting off the seat",
-     "Hold the handles and keep your hips down."
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
+    ]
+   ]
+  },
+  "legMachine-plank1-general1-general2": {
+   "ar": [
+    [
+     "الوركان مرتفعان للأعلى",
+     "اخفض وركيك حتى يصبح جسمك خطًا واحدًا مستقيمًا."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Hips piked up high",
+     "Lower your hips until your body is one straight line."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
     ],
     [
      "Holding your breath",
@@ -891,6 +951,58 @@
     ]
    ]
   },
+  "general-plank0-plank1-plank2": {
+   "ar": [
+    [
+     "الوركان يهبطان للأسفل",
+     "شدّ أردافك واسحب سرّتك للداخل."
+    ],
+    [
+     "الوركان مرتفعان للأعلى",
+     "اخفض وركيك حتى يصبح جسمك خطًا واحدًا مستقيمًا."
+    ],
+    [
+     "حبس النفس",
+     "تنفّس ببطء طوال الوقت."
+    ]
+   ],
+   "en": [
+    [
+     "Hips sagging down",
+     "Squeeze your glutes and pull your belly button in."
+    ],
+    [
+     "Hips piked up high",
+     "Lower your hips until your body is one straight line."
+    ],
+    [
+     "Holding your breath",
+     "Breathe slowly the whole time."
+    ]
+   ]
+  },
+  "general-press2-plank2": {
+   "ar": [
+    [
+     "الكتفان يرتفعان نحو الأذنين",
+     "اضغط لوحي كتفيك للخلف وللأسفل قبل أن تبدأ."
+    ],
+    [
+     "حبس النفس",
+     "تنفّس ببطء طوال الوقت."
+    ]
+   ],
+   "en": [
+    [
+     "Shoulders shrug up toward the ears",
+     "Squeeze your shoulder blades back and down before you start."
+    ],
+    [
+     "Holding your breath",
+     "Breathe slowly the whole time."
+    ]
+   ]
+  },
   "general": {
    "ar": [
     [
@@ -948,6 +1060,28 @@
     [
      "Holding your breath",
      "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "general-bridge0-plank2": {
+   "ar": [
+    [
+     "تقويس أسفل الظهر في الأعلى",
+     "اخفض أضلاعك وارفع بالأرداف لا بالظهر."
+    ],
+    [
+     "حبس النفس",
+     "تنفّس ببطء طوال الوقت."
+    ]
+   ],
+   "en": [
+    [
+     "Arching the lower back at the top",
+     "Tuck your ribs down and lift with your glutes, not your back."
+    ],
+    [
+     "Holding your breath",
+     "Breathe slowly the whole time."
     ]
    ]
   },
@@ -1205,6 +1339,28 @@
     ]
    ]
   },
+  "core-core1-plank2": {
+   "ar": [
+    [
+     "أسفل الظهر يرتفع عن الأرض",
+     "اضغط أسفل ظهرك على الأرض وتحرك ببطء."
+    ],
+    [
+     "حبس النفس",
+     "تنفّس ببطء طوال الوقت."
+    ]
+   ],
+   "en": [
+    [
+     "Lower back lifting off the floor",
+     "Press your lower back into the floor and move slowly."
+    ],
+    [
+     "Holding your breath",
+     "Breathe slowly the whole time."
+    ]
+   ]
+  },
   "jump": {
    "ar": [
     [
@@ -1385,6 +1541,36 @@
     ]
    ]
   },
+  "legMachine-plank0-general1-general2": {
+   "ar": [
+    [
+     "الوركان يهبطان للأسفل",
+     "شدّ أردافك واسحب سرّتك للداخل."
+    ],
+    [
+     "الاستعجال في التكرارات",
+     "تحكم في الوزن صعودًا ونزولًا؛ انزل ببطء."
+    ],
+    [
+     "حبس النفس",
+     "ازفر في الجزء الصعب، واشهق في الجزء السهل."
+    ]
+   ],
+   "en": [
+    [
+     "Hips sagging down",
+     "Squeeze your glutes and pull your belly button in."
+    ],
+    [
+     "Rushing the reps",
+     "Control the weight both ways; lower slowly."
+    ],
+    [
+     "Holding your breath",
+     "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
   "pulldown-raise0-general1-general2": {
    "ar": [
     [
@@ -1412,6 +1598,28 @@
     [
      "Holding your breath",
      "Breathe out on the hard part, in on the easy part."
+    ]
+   ]
+  },
+  "general-overhead0-plank2": {
+   "ar": [
+    [
+     "الميل للخلف لدفع الوزن",
+     "شدّ أردافك وبطنك ليبقى ظهرك مستقيمًا."
+    ],
+    [
+     "حبس النفس",
+     "تنفّس ببطء طوال الوقت."
+    ]
+   ],
+   "en": [
+    [
+     "Leaning back to push the weight up",
+     "Squeeze your glutes and stomach so your back stays straight."
+    ],
+    [
+     "Holding your breath",
+     "Breathe slowly the whole time."
     ]
    ]
   },
@@ -2862,7 +3070,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [
     "Good Morning (Barbell)"
    ],
@@ -2930,7 +3138,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [
     "Cable Pull Through",
     "Pull Through"
@@ -3032,7 +3240,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-legMachine0-general2-general1",
    "aka": [],
    "name": {
     "ar": "تمديد الأرجل بشريط المقاومة",
@@ -3066,7 +3274,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-plank1-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق عكسي بمساعدة الكابل",
@@ -3979,7 +4187,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-plank0-plank1-plank2",
    "aka": [],
    "name": {
     "ar": "الرافعة الخلفية",
@@ -4013,7 +4221,7 @@
    ],
    "equipment": "Weighted",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "فرط التمديد المرجّح (على كرة التوازن)",
@@ -5177,7 +5385,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-press2-plank2",
    "aka": [],
    "name": {
     "ar": "تعلق نشط",
@@ -5483,7 +5691,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general-bridge0-general1-general2",
+   "tips": "general-bridge0-plank2",
    "aka": [],
    "name": {
     "ar": "ثبات سوبرمان",
@@ -9908,7 +10116,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "core-core1-core2-general2",
+   "tips": "core-core1-plank2",
    "aka": [],
    "name": {
     "ar": "ثبات الجسم المجوف",
@@ -10245,7 +10453,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-press2-plank2",
    "aka": [],
    "name": {
     "ar": "ثبات جلسة إل",
@@ -14783,7 +14991,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "جود مورنينج بركبتين مثنيتين على جهاز سميث",
@@ -16952,7 +17160,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "legPress",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "رفع ربلة الساق في وضع السكوات على جهاز ضغط الأرجل بالرافعة",
@@ -18410,7 +18618,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Intermediate",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-legMachine0-general2-general1",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة مستلقيًا بالدمبل",
@@ -18440,7 +18648,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-plank1-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق عكسي بمساعدة ذاتية",
@@ -18545,7 +18753,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-legMachine0-general2-general1",
    "aka": [],
    "name": {
     "ar": "كيرل ساق واحدة واقفًا",
@@ -18754,7 +18962,7 @@
    ],
    "equipment": "Other",
    "level": "Intermediate",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-plank0-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة على كرة التوازن",
@@ -18856,7 +19064,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "أرجحة الكيتل بيل",
@@ -19671,7 +19879,7 @@
    ],
    "equipment": "Rings",
    "level": "Intermediate",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-plank0-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة على الحلقات",
@@ -19739,7 +19947,7 @@
    ],
    "equipment": "Rings",
    "level": "Advanced",
-   "tips": "general",
+   "tips": "general-press2-plank2",
    "aka": [],
    "name": {
     "ar": "جلسة إل على الحلقات",
@@ -19773,7 +19981,7 @@
    ],
    "equipment": "Rings",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-press2-plank2",
    "aka": [],
    "name": {
     "ar": "ثبات الارتكاز على الحلقات",
@@ -19913,7 +20121,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-press2-plank2",
    "aka": [
     "Bar Hang",
     "Hang"
@@ -20386,7 +20594,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Advanced",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-plank1-general1-general2",
    "aka": [
     "Nordic Curl",
     "Nordic Ham Curl"
@@ -20986,7 +21194,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "general",
+   "tips": "general-overhead0-plank2",
    "aka": [
     "Handstand Hold",
     "Wall Handstand"
@@ -21285,7 +21493,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [
     "Good Morning (Bodyweight)",
     "Hands Behind Head Good Morning"
@@ -21354,7 +21562,7 @@
    ],
    "equipment": "Clubbell",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "أرجحة الهراوة",
@@ -21643,7 +21851,7 @@
    ],
    "equipment": "Macebell",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "أرجحة الماسبيل",
@@ -22344,7 +22552,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على كرة التمرين",
@@ -23340,7 +23548,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "سحب بين الساقين بشريط المقاومة",
@@ -25086,7 +25294,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "جود مورنينج جالسًا بالبار",
@@ -25589,7 +25797,7 @@
    ],
    "equipment": "Barbell",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "جود مورنينج بساقين صلبتين بالبار",
@@ -36567,7 +36775,7 @@
    ],
    "equipment": "Dumbbell",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "سحب بين الساقين بوقفة سومو بالدمبل",
@@ -37135,7 +37343,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على كرة التمرين مع مد الذراعين",
@@ -37167,7 +37375,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على كرة التمرين واليدان خلف الرأس",
@@ -37201,7 +37409,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على كرة التمرين مع الدوران",
@@ -37550,7 +37758,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-plank0-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة بركلة قطرية على رجل واحدة على كرة التمرين",
@@ -39691,7 +39899,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [
     "Hyperextension (On Bench)"
    ],
@@ -40030,7 +40238,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-plank1-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق عكسي (بإسناد المقعد)",
@@ -40064,7 +40272,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "legMachine",
+   "tips": "legMachine-plank1-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق عكسي (على آلة العقلة بالكابل)",
@@ -42144,7 +42352,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general",
+   "tips": "general-press2-plank2",
    "aka": [],
    "name": {
     "ar": "جلسة إل على الأرض",
@@ -42491,7 +42699,7 @@
    ],
    "equipment": "Machine",
    "level": "Advanced",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "تمديد الظهر على آلة الرافعة",
@@ -42519,13 +42727,13 @@
   {
    "id": "0574",
    "slug": "lever-bent-over-row",
-   "move": "barbell-row",
+   "move": "t-bar-row@machine",
    "primary": "back",
    "secondary": [
     "biceps",
     "forearm"
    ],
-   "equipment": "Barbell",
+   "equipment": "Machine",
    "level": "Intermediate",
    "tips": "row",
    "aka": [],
@@ -42535,18 +42743,18 @@
    },
    "steps": {
     "ar": [
-     "قف وقدماك بعرض الكتفين وركبتاك مثنيتان قليلاً.",
-     "أمسك البار بقبضة علوية ويداك أوسع قليلاً من عرض الكتفين.",
-     "مِل للأمام من الوركين مع إبقاء ظهرك مستقيماً وصدرك مرفوعاً.",
-     "اسحب البار نحو أسفل صدرك، وضمّ لوحي كتفيك.",
-     "توقف لحظة في الأعلى، ثم أنزل البار ببطء إلى وضع البداية."
+     "ضع الأوزان على جهاز التجديف وقف على منصته وصدرك على المسند وقدماك بعرض الكتفين.",
+     "أمسك المقبضين وراحتاك للأسفل ودع ذراعيك تمتدان.",
+     "اسحب المقبضين نحو أسفل صدرك مع دفع مرفقيك إلى الخلف.",
+     "اضغط لوحي كتفيك معًا لحظة في الأعلى.",
+     "أنزل المقبضين ببطء حتى تمتد ذراعاك من جديد."
     ],
     "en": [
-     "Stand with your feet shoulder-width apart and knees slightly bent.",
-     "Hold the barbell with an overhand grip, hands slightly wider than shoulder-width apart.",
-     "Bend forward at the hips, keeping your back straight and chest up.",
-     "Pull the barbell towards your lower chest, squeezing your shoulder blades together.",
-     "Pause for a moment at the top, then slowly lower the barbell back to the starting position."
+     "Load the row machine and stand on its platform with your chest on the pad and your feet shoulder-width apart.",
+     "Take both handles with your palms facing down and let your arms straighten.",
+     "Pull the handles towards your lower chest, driving your elbows back.",
+     "Squeeze your shoulder blades together for a moment at the top.",
+     "Lower the handles slowly until your arms are straight again."
     ]
    }
   },
@@ -43210,13 +43418,13 @@
   {
    "id": "0589",
    "slug": "lever-one-arm-bent-over-row",
-   "move": "barbell-row@one",
+   "move": "t-bar-row@machine-one",
    "primary": "back",
    "secondary": [
     "biceps",
     "forearm"
    ],
-   "equipment": "Barbell",
+   "equipment": "Machine",
    "level": "Intermediate",
    "tips": "row",
    "aka": [],
@@ -43226,20 +43434,18 @@
    },
    "steps": {
     "ar": [
-     "قف وقدماك بعرض الكتفين وركبتاك مثنيتان قليلاً، وأمسك باراً بيد واحدة بقبضة علوية.",
-     "مِل للأمام من الوركين، مع إبقاء ظهرك مستقيماً ورأسك مرفوعاً.",
-     "دع البار يتدلى أمامك وذراعك العاملة ممدودة تماماً.",
-     "اسحب البار نحو صدرك مع إبقاء مرفقك قريباً من جسمك.",
-     "اضغط لوح كتفك نحو العمود الفقري في أعلى الحركة.",
-     "أنزل البار إلى وضع البداية."
+     "ضع الأوزان على جهاز التجديف وقف على منصته وصدرك على المسند.",
+     "أمسك مقبضًا واحدًا وراحتك للأسفل وأسند يدك الأخرى على المسند.",
+     "اسحب المقبض نحو أسفل صدرك مع إبقاء مرفقك قريبًا من جسمك وصدرك على المسند.",
+     "اضغط لوح كتفك نحو العمود الفقري لحظة في الأعلى.",
+     "أنزل المقبض ببطء حتى تمتد ذراعك. أكمل المجموعة ثم بدّل الذراع."
     ],
     "en": [
-     "Stand with your feet shoulder-width apart, knees slightly bent, and hold a barbell in one hand with an overhand grip.",
-     "Bend forward at the hips, keeping your back straight and your head up.",
-     "Let the barbell hang in front of you with your working arm fully extended.",
-     "Pull the barbell up towards your chest, keeping your elbow close to your body.",
-     "Squeeze your shoulder blade towards your spine at the top of the movement.",
-     "Lower the barbell back down to the starting position."
+     "Load the row machine and stand on its platform with your chest on the pad.",
+     "Take one handle with your palm facing down and rest the other hand on the pad.",
+     "Pull the handle towards your lower chest, keeping your elbow close to your body and your chest on the pad.",
+     "Squeeze your shoulder blade towards your spine for a moment at the top.",
+     "Lower the handle slowly until your arm is straight. Finish the set, then change arms."
     ]
    }
   },
@@ -43866,7 +44072,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "جود مورنينج جالسًا على آلة الرافعة",
@@ -47501,7 +47707,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-plank1-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل ساق عكسي بمساعدة ذاتية (على الأرض)",
@@ -48044,7 +48250,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "stretch",
+   "tips": "bridge",
    "aka": [],
    "name": {
     "ar": "جسر بساق واحدة والأخرى ممدودة",
@@ -48462,7 +48668,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "legPress",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط ربلة الساق على جهاز ضغط الأرجل بالزلاجة",
@@ -48675,7 +48881,7 @@
    ],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "legPress",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط ربلة الساق على رجل واحدة على جهاز الأرجل بالزلاجة",
@@ -52242,7 +52448,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-plank0-general1-general2",
    "aka": [],
    "name": {
     "ar": "كيرل الساقين على الكرة",
@@ -52276,7 +52482,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "جود مورنينج بشريط المقاومة",
@@ -52306,7 +52512,7 @@
    ],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "جود مورنينج بشريط المقاومة (سحب بين الساقين)",
@@ -53469,7 +53675,7 @@
    "secondary": [
     "biceps"
    ],
-   "equipment": "Other",
+   "equipment": "Bodyweight",
    "level": "Intermediate",
    "tips": "row",
    "aka": [],
@@ -54308,7 +54514,7 @@
    "secondary": [],
    "equipment": "Machine",
    "level": "Beginner",
-   "tips": "legPress",
+   "tips": "calf-calf0-calf1-general2",
    "aka": [],
    "name": {
     "ar": "ضغط ربلة الساق على جهاز ضغط الأرجل",
@@ -57340,7 +57546,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "جود مورنينج من المسامير",
@@ -57698,7 +57904,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "جود مورنينج بالبار المعلق",
@@ -58037,7 +58243,7 @@
    ],
    "equipment": "Other",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "فرط التمديد (تمديد الظهر)",
@@ -58071,7 +58277,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "فرط التمديد دون مقعد مخصص",
@@ -61366,7 +61572,7 @@
    ],
    "equipment": "Kettlebell",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "أرجحة بذراع واحدة بالكيتل بيل",
@@ -62627,7 +62833,7 @@
    ],
    "equipment": "Cable",
    "level": "Beginner",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "سحب بين الساقين",
@@ -63245,7 +63451,7 @@
   {
    "id": "fx-reverse-band-sumo-deadlift",
    "slug": "reverse-band-sumo-deadlift",
-   "move": "sumo-deadlift",
+   "move": "sumo-deadlift@reverse-band",
    "primary": "hamstrings",
    "secondary": [
     "glutes",
@@ -64047,7 +64253,7 @@
    "secondary": [],
    "equipment": "Band",
    "level": "Beginner",
-   "tips": "legMachine-legMachine0-legMachine2-general2",
+   "tips": "legMachine-legMachine0-general2-general1",
    "aka": [],
    "name": {
     "ar": "كيرل أوتار الركبة جالسًا بشريط المقاومة",
@@ -64424,7 +64630,7 @@
    ],
    "equipment": "Barbell",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "جود مورنينج جالسًا",
@@ -68468,7 +68674,7 @@
   {
    "id": "fx-sumo-deadlift-with-bands",
    "slug": "sumo-deadlift-with-bands",
-   "move": "sumo-deadlift",
+   "move": "sumo-deadlift@bands",
    "primary": "hamstrings",
    "secondary": [
     "quads",
@@ -69491,7 +69697,7 @@
    ],
    "equipment": "Weighted",
    "level": "Intermediate",
-   "tips": "hinge",
+   "tips": "hinge-hinge0-hinge2-general2",
    "aka": [],
    "name": {
     "ar": "فرط التمديد بكرة الأثقال",

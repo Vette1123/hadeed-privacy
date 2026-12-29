@@ -147,7 +147,7 @@ export const GEAR = {
   },
   Bodyweight: {
     slug: 'bodyweight',
-    en: { label: 'Bodyweight exercises', mod: 'with bodyweight', intro: 'Your own weight is the load, on the floor, on a bar or on a bench. To make a move harder, slow it down, pause at the bottom, or use one arm or one leg. For moves that need nothing but floor, open the home page below.' },
+    en: { label: 'Bodyweight exercises', mod: 'with bodyweight', intro: 'Your own weight is the load, on the floor, on a bar or on a bench. To make a move harder, slow it down, pause at the bottom, or use one arm or one leg. For moves that need nothing but floor, open the home exercises below.' },
     ar: { label: 'تمارين بوزن الجسم', mod: 'بوزن الجسم', intro: 'وزنك هو الحمل، على الأرض أو على عارضة أو على مقعد. لتصعيب التمرين أبطئ الحركة، أو توقف في الأسفل، أو استخدم ذراعًا واحدة أو ساقًا واحدة. وللتمارين التي لا تحتاج إلا إلى الأرض افتح صفحة تمارين البيت بالأسفل.' },
   },
   Band: {

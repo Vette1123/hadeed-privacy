@@ -190,10 +190,12 @@ test('search: the move people mean comes first, in both languages and however it
   for (let i = 0; i < plurals.length; i += 2) assert.ok(plurals[i].length > 5 && plurals[i].join() === plurals[i + 1].join(), `plural ${i / 2}: ${plurals[i].length} and ${plurals[i + 1].length}`);
   assert.ok(dead.slice(0, 3).some((s) => /deadlift/.test(s)));
   // 'آلة' lost its first two letters as if they were the article, and found every word that begins with 'ه'.
-  const gear = (list) => new Set(list.slice(0, 40).map((s) => byId.get(s).equipment));
+  const onMachine = (list) => list.filter((s) => byId.get(s).equipment === 'Machine').length / list.length;
   const [machine, cable, cable2] = first('ar', ['آلة', 'كيبل', 'كابل']);
-  assert.ok(machine.length > 50 && gear(machine).has('Machine') && !gear(machine).has('Barbell'), [...gear(machine)].join());
+  assert.ok(machine.length > 50 && onMachine(machine) > 0.95, `${machine.length} found, ${onMachine(machine)} of them on a machine`);
   assert.ok(cable.length > 50 && cable.join() === cable2.join());
+  const [hand, handBare] = first('ar', ['اليد', 'يد']);
+  assert.ok(hand.length && hand.join() === handBare.join());
   const [lats, flies, fly] = first('en', ['lats', 'flies', 'fly']);
   assert.ok(lats.length > 50 && lats.slice(0, 20).every((s) => byId.get(s).primary === 'back'), 'lats means the back, not a lateral raise');
   assert.ok(flies.length > 20 && flies.join() === fly.join());

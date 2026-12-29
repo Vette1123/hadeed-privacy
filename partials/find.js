@@ -9,7 +9,7 @@ var libraryFind = (function () {
       .split(/[^\p{L}\p{N}]+/u).filter(Boolean)
       .map(function (w) {
         // The article only where a word is left behind it: آلة (machine) is not "the" and a letter.
-        w = w.replace(/^[بو]?ال(?=\p{L}{3}|$)/u, '').replace(/^كيبل/, 'كابل');
+        w = w.replace(/^[بو]?ال(?=\p{L}{2}|$)/u, '').replace(/^كيبل/, 'كابل');
         return w === 'ups' ? 'up' : w === 'lats' ? w : w.length > 3 ? w.replace(/ies$/, 'y').replace(/(ch|sh|ss|x|y)es$/, '$1').replace(/([^s])s$/, '$1') : w;
       })
       .filter(Boolean);
