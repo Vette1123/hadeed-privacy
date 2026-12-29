@@ -45,7 +45,7 @@ export function strays(html) {
     if (!t || stack.some((x) => /^btn-(en|ar)$/.test(x.id))) return; // the language switch names each language in itself
     // An Arabic page may name an app or a gym word in Latin letters; a line that is mostly Latin is English.
     const bare = t.replace(/^[^\p{L}]+|[^\p{L}\d]+$/gu, '');
-    const wrong = lang() === 'ar' ? LATIN.test(t) && !NAMES.test(bare) && (!AR.test(t) || (count(/[A-Za-z]/g, t) > 24 && count(/[A-Za-z]/g, t) > 2 * count(/[\u0600-\u06ff]/g, t))) : AR.test(t);
+    const wrong = lang() === 'ar' ? LATIN.test(t) && !NAMES.test(t) && !NAMES.test(bare) && (!AR.test(t) || (count(/[A-Za-z]/g, t) > 24 && count(/[A-Za-z]/g, t) > 2 * count(/[\u0600-\u06ff]/g, t))) : AR.test(t);
     if (wrong) found.add(`${where}: ${t.slice(0, 80)}`);
   };
   const body = html.replace(/<!doctype[^>]*>/i, '').replace(/<!--[\s\S]*?-->/g, '').replace(/<(script|style|code)\b[\s\S]*?<\/\1>/g, '');
