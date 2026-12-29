@@ -7,7 +7,7 @@
     if (asked || !img) return;
     asked = true;
     var s = document.createElement('script');
-    s.src = img.src.replace(/exercises\/.*$/, 'exercises/3d/figure.js?v=ebb036bf');
+    s.src = img.src.replace(/exercises\/.*$/, 'exercises/3d/figure.js?v=7eb403a0');
     document.head.append(s);
   }
   var big = document.querySelector('[data-figure]');

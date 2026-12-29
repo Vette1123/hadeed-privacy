@@ -10,13 +10,20 @@ import { countAr, GEAR, gymAr, MUSCLES } from './exercise-words.mjs';
 import { repo } from './site-pages.mjs';
 
 const files = buildAll();
+const cache = new Map();
+/** The movements in one file of the figure's. */
+const moves = (base) => {
+  if (!cache.has(base)) cache.set(base, JSON.parse(fs.readFileSync(path.join(repo, `go-img/exercises/3d/m/${base}.json`), 'utf8')));
+  return cache.get(base);
+};
 const home = GROUPS.find((g) => g.slug === 'home').list;
 
 test('every exercise has its words in both languages, its picture, its small one and its movement', () => {
   for (const e of DATA.exercises) {
     assert.equal(e.steps.ar.length, e.steps.en.length, `${e.slug}: steps`);
     assert.ok(/[؀-ۿ]/.test(e.name.ar), `${e.slug}: Arabic name is not Arabic`);
-    for (const f of [`${e.slug}.webp`, `s/${e.slug}.webp`, `3d/m/${e.move.replace('@', '--')}.json`]) assert.ok(fs.existsSync(path.join(repo, 'go-img/exercises', f)), `${e.slug}: ${f}`);
+    for (const f of [`${e.slug}.webp`, `s/${e.slug}.webp`, `3d/m/${e.move.split('@')[0]}.json`]) assert.ok(fs.existsSync(path.join(repo, 'go-img/exercises', f)), `${e.slug}: ${f}`);
+    assert.ok(e.move in moves(e.move.split('@')[0]), `${e.slug}: no ${e.move}`);
     assert.ok(MUSCLES[e.primary] && e.secondary.every((m) => MUSCLES[m]), `${e.slug}: muscle with no words`);
     assert.equal(DATA.tips[e.tips].ar.length, DATA.tips[e.tips].en.length);
   }
@@ -25,7 +32,7 @@ test('every exercise has its words in both languages, its picture, its small one
 test('no two pages share an address, group or exercise', () => {
   const keys = exerciseKeys();
   assert.equal(new Set(keys).size, keys.length);
-  assert.equal(files.size, 2 * (keys.length + 1));
+  assert.equal(files.size, 2 * (keys.length + 1) + 2, 'and a search file for each language');
 });
 
 // 29 Dec 2026: the names on disk came with "\\" on Windows, so a build there deleted all 1,024 pages.
@@ -36,10 +43,11 @@ test('a build drops the page of a removed exercise and no other', () => {
   assert.deepEqual(orphans(without), [`exercises/en/${slug}.html`]);
 });
 
-test('the hub links every exercise, so none is an orphan', () => {
+test('the hub links every muscle, and the muscle every exercise, so none is an orphan', () => {
   for (const [hub, root] of [['exercises/index.html', '/exercises/'], ['exercises/en/index.html', '/exercises/en/']]) {
     const html = files.get(hub);
-    for (const e of DATA.exercises) assert.ok(html.includes(`${root}${e.slug}"`), `${hub}: ${e.slug}`);
+    assert.ok(html.length < 200_000, `${hub}: ${html.length}, a phone waits for it`);
+    for (const e of DATA.exercises) assert.ok(files.get(hub.replace('index', e.primary)).includes(`${root}${e.slug}"`), `${hub}: ${e.slug}`);
     for (const g of GROUPS.filter((x) => x.kind !== 'cross')) assert.ok(html.includes(`${root}${g.slug}"`), `${hub}: ${g.slug}`);
   }
 });
@@ -66,11 +74,11 @@ test('a page whose figure shows another move names that move', () => {
   for (const [move, list] of shared) assert.ok(list.filter((e) => !shownInstead(e)).length <= 1, `${move}: two owners`);
   const of = (slug) => DATA.exercises.find((e) => e.slug === slug).move;
   assert.equal(of('power-clean'), 'clean@barbell');
-  assert.equal(of('squat-jerk'), 'jerk@barbell');
-  const html = files.get('exercises/en/barbell-wide-bench-press.html');
-  assert.match(html, /<figcaption>The figure shows the <a href="[^"]*\/barbell-bench-press">Barbell Bench Press<\/a>/);
-  assert.match(html, /alt="Barbell Bench Press: a 3D figure/);
-  assert.ok(!files.get('exercises/en/barbell-bench-press.html').includes('<figcaption>'));
+  assert.equal(of('squat-jerk'), 'jerk@squat');
+  const html = files.get('exercises/en/barbell-high-bar-squat.html');
+  assert.match(html, /<figcaption>The figure shows the <a href="[^"]*\/barbell-full-squat">Barbell Full Squat<\/a>/);
+  assert.match(html, /alt="Barbell Full Squat: a 3D figure/);
+  assert.ok(!files.get('exercises/en/barbell-full-squat.html').includes('<figcaption>'));
 });
 
 // The viewer needs all of it: without the words its button has no name, without the movement nothing moves.
@@ -111,9 +119,9 @@ test('a group page shows a figure of its own, and search results can move', () =
     if (!/<ul class="cards pics">/.test(html) || /data-how|<ol/.test(html)) continue;
     assert.doesNotMatch(html, /<figcaption>/, f);
   }
-  const hub = files.get('exercises/en/index.html');
-  assert.match(hub, /data-m="squat\|glutes\|hamstrings,calves"/);
-  assert.match(fs.readFileSync(path.join(repo, 'partials/find.js'), 'utf8'), /dataset\.move = e\.a\.dataset\.m/);
+  const squat = JSON.parse(files.get('go-img/exercises/find.en.json')).moves.find(([slug]) => slug === 'barbell-full-squat');
+  assert.match(squat[3], /^squat\|/);
+  assert.match(fs.readFileSync(path.join(repo, 'partials/find.js'), 'utf8'), /dataset\.move = e\.move/);
 });
 
 test('Arabic counts agree with their noun', () => {
@@ -139,15 +147,22 @@ test('group words exist for every muscle and tool, in both languages', () => {
   for (const g of [...Object.values(MUSCLES), ...Object.values(GEAR)]) for (const l of ['ar', 'en']) assert.ok(g[l].label && g[l].intro.length > 80);
 });
 
-// The search box on the hub, run on the built page's own links.
+// The site keeps the search file a day: the page asks for the one it was built with.
+test('the hub asks for the search file that is there', () => {
+  for (const [hub, lang] of [['exercises/index.html', 'ar'], ['exercises/en/index.html', 'en']]) {
+    const asked = files.get(hub).match(/data-list="[^"]*\/exercises\/(find\.\w+\.json)\?v=(\w+)"/);
+    assert.equal(asked[1], `find.${lang}.json`);
+    assert.equal(asked[2], createHash('sha256').update(files.get(`go-img/exercises/find.${lang}.json`).trim()).digest('hex').slice(0, 8));
+  }
+});
+
+// The search box on the hub, run on the file it reads.
 test('search: the move people mean comes first, in both languages and however it is spelled', async () => {
   const vm = await import('node:vm');
   const ctx = { document: { querySelector: () => null } };
   vm.runInNewContext(fs.readFileSync(new URL('../partials/find.js', import.meta.url), 'utf8'), ctx);
-  const un = (s) => s.replaceAll('&quot;', '"').replaceAll('&amp;', '&');
   const first = (lang, q) => {
-    const html = buildAll().get(lang === 'ar' ? 'exercises/index.html' : 'exercises/en/index.html');
-    const list = [...html.matchAll(/<a href="[^"]*\/([\w-]+)" data-k="([^"]*)" data-m="[^"]*"( data-s)?>([^<]*)<\/a>/g)].map(([, slug, more, known, name]) => Object.assign(ctx.libraryFind.entry(un(name), un(more), !!known), { slug }));
+    const list = ctx.libraryFind.entries(JSON.parse(files.get(`go-img/exercises/find.${lang}.json`)));
     assert.equal(list.length, DATA.exercises.length);
     return (Array.isArray(q) ? q : [q]).map((x) => [...ctx.libraryFind.search(list, x)].map((e) => e.slug));
   };

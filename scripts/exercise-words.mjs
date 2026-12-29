@@ -13,19 +13,21 @@ export function countAr(n) {
   if (rest >= 11) return `${n} تمرينًا`;
   return `${n} تمرين`;
 }
-export const countEn = (n) => `${n} ${n === 1 ? 'exercise' : 'exercises'}`;
+const many = (n) => n.toLocaleString('en-US');
+export const countEn = (n) => `${many(n)} ${n === 1 ? 'exercise' : 'exercises'}`;
 
 export const EX = {
   en: {
     library: 'Exercises',
-    showH: (n) => `${n} exercises, shown and explained`,
-    showP: 'Each one has its own page: a 3D figure that moves through the rep and turns under your finger, the steps, and the muscles it works. Free to read here, nothing to install. The app has more than 2,100.',
-    showAll: (n) => `See all ${n} exercises`, showGear: 'By equipment', showKnown: 'The best-known moves', showFigure: 'A 3D figure doing a barbell squat',
-    findL: 'Find an exercise', findP: 'Bench press, back, plank…', findSome: '{n} found', findNone: 'No exercise has that name. Try a shorter word, or pick a muscle below.',
-    hubTitle: (n) => `${n} Gym Exercises With 3D Figures | Hadeed`,
-    hubDescription: (n) => `${n} gym and home exercises, each with a 3D figure, clear steps, the muscles it works and the mistakes to avoid. Browse by muscle or equipment.`,
+    showH: (n) => `${many(n)} exercises, shown and explained`,
+    showP: 'Each one has its own page: a 3D figure that moves through the rep and turns under your finger, the steps, and the muscles it works. Free to read here, nothing to install. In the app you log your sets on them.',
+    showAll: (n) => `See all ${many(n)} exercises`, showGear: 'By equipment', showKnown: 'The best-known moves', showFigure: 'A 3D figure doing a barbell squat',
+    findL: 'Find an exercise', findP: 'Bench press, back, plank…', findSome: '{n} found', findMany: '{n} found, the first {m} shown. Add a word to narrow it down.', findNone: 'No exercise has that name. Try a shorter word, or pick a muscle below.', findLost: 'The search did not load. Check your connection, or pick a muscle below.',
+    seeAll: (n, label) => `See all ${many(n)} ${label[0].toLowerCase()}${label.slice(1)}`,
+    hubTitle: (n) => `${many(n)} Gym Exercises With 3D Figures | Hadeed`,
+    hubDescription: (n) => `${many(n)} gym and home exercises, each with a 3D figure, clear steps, the muscles it works and the mistakes to avoid. Browse by muscle or equipment.`,
     hubH1: 'Gym exercises, shown and explained',
-    hubLede: (n) => `${n} exercises with a 3D figure that moves through the rep, the steps in order, the muscles worked and the mistakes beginners make. Pick a muscle, or pick what you have to train with.`,
+    hubLede: (n) => `${many(n)} exercises with a 3D figure that moves through the rep, the steps in order, the muscles worked and the mistakes beginners make. Pick a muscle, or pick what you have to train with.`,
     byMuscle: 'By muscle', byGear: 'By equipment', all: 'All exercises', startWith: 'Start with these', startText: 'The moves most programmes are built from.',
     narrow: 'Narrow it down', primary: 'Main muscle', secondary: 'Also works', gear: 'Equipment', level: 'Level', aka: 'Also called',
     howH: (name) => `How to do the ${name}`, mistakesH: 'Common mistakes', insteadH: 'Same muscle, other ways to train it', browseH: 'Keep browsing', more: 'See them all',
@@ -38,9 +40,10 @@ export const EX = {
   ar: {
     library: 'التمارين',
     showH: (n) => `${countAr(n)} بمجسّمات 3D والشرح`,
-    showP: 'لكل تمرين صفحة: مجسّم ثلاثي الأبعاد يؤدي الحركة وتديره بإصبعك، والخطوات، والعضلات العاملة. اقرأها هنا مجانًا دون تثبيت أي شيء، وفي التطبيق أكثر من 2100 تمرين.',
+    showP: 'لكل تمرين صفحة: مجسّم ثلاثي الأبعاد يؤدي الحركة وتديره بإصبعك، والخطوات، والعضلات العاملة. اقرأها هنا مجانًا دون تثبيت أي شيء، وفي التطبيق تسجّل مجموعاتك عليها.',
     showAll: () => 'شاهد كل التمارين', showGear: 'حسب الأداة', showKnown: 'أشهر التمارين', showFigure: 'مجسّم ثلاثي الأبعاد يؤدي السكوات بالبار',
-    findL: 'ابحث عن تمرين', findP: 'بنش، ظهر، بلانك…', findSome: 'عدد النتائج: {n}', findNone: 'لا يوجد تمرين بهذا الاسم. جرّب كلمة أقصر، أو اختر عضلة من القائمة أدناه.',
+    findL: 'ابحث عن تمرين', findP: 'بنش، ظهر، بلانك…', findSome: 'عدد النتائج: {n}', findMany: 'عدد النتائج: {n}، وهذه أول {m}. أضف كلمة لتضييق البحث.', findNone: 'لا يوجد تمرين بهذا الاسم. جرّب كلمة أقصر، أو اختر عضلة من القائمة أدناه.', findLost: 'لم يُحمَّل البحث. تحقق من اتصالك، أو اختر عضلة من القائمة أدناه.',
+    seeAll: (n, label) => `شاهد كل ${label} (${n})`,
     hubTitle: (n) => `${countAr(n)} للجيم والبيت بمجسّمات 3D | حديد`,
     hubDescription: (n) => `${countAr(n)} للجيم والبيت، لكل منها مجسّم ثلاثي الأبعاد وخطوات واضحة والعضلات العاملة والأخطاء الشائعة. تصفحها حسب العضلة أو الأداة.`,
     hubH1: 'تمارين الجيم بمجسّمات 3D والشرح',

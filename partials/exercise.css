@@ -50,6 +50,8 @@ html[dir="rtl"] .cards.pics a { padding: 10px 10px 10px 18px; }
 
 /* A step is read line by line: past ~70 characters the eye loses the next line. */
 .how { max-width: 68ch; }
+.az-all { margin-top: 8px; }
+.az-all a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 @media (max-width: 560px) { .az { columns: 2 140px; column-gap: 16px; } }
 /* The search box on the hub: with a word in it the page is its results, right under the box. */
 .find { margin-top: 28px; }

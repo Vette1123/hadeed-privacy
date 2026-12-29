@@ -2,6 +2,7 @@
 
 | Date | Lesson | The one thing |
 |---|---|---|
+| 2026-12-29 | [Every exercise has a page](2026-12-29-every-exercise-a-page.md) | A list that was fine with 578 entries is not with 2,038: show the known ones, link the rest, search from an index. |
 | 2026-12-29 | [The library in 3D](2026-12-29-figures-in-3d.md) | A picture that changes its look changes its address: the site caches pictures for a day. |
 | 2026-12-29 | [Exercise library](2026-12-29-exercise-library.md) | A list named by a promise ("no equipment") is checked against the promise, not the app's category. |
 | 2026-12-28 | [Protein calculator](2026-12-28-protein-calculator.md) | A health number on the site has a source that was opened and is linked on the page. |
