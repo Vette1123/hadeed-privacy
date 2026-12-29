@@ -14,3 +14,4 @@
 | 2026-12-01 | [The Person entity carries no gaming handle](2026-12-01-one-person-entity.md) | Pages that share an @id are one entity: their sameAs lists add up. |
 | 2026-12-06 | [Feature pages: depth for "Crawled, not indexed"](2026-12-06-feature-pages-depth.md) | Count words inside `<main>`; a clean, thin page needs content, and a test now holds the floor. |
 | 2026-12-28 | [Links on the narrowest phones](2026-12-28-links-on-the-narrowest-phones.md) | A tap target gets its height from padding, not only `min-height`. Measure both languages: the longer one is not the same in every app. |
+| 2026-12-29 | [One page, one language](2026-12-29-one-page-one-language.md) | The way to the other language is the switch, never a link in a list; new pages ship with their way in. |

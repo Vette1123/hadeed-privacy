@@ -77,7 +77,7 @@ export function graph(lang, ui, { url, title, description, trail, faq = null }) 
 
 // The whole page. `alt` is the same page in the other language: <html data-alt> swaps to it
 // (partials/lang-pick.js), and hreflang names both so each answers its own searcher.
-export function shell(lang, ui, { title, description, url, altUrl, body, after = '', graphNodes, styles = [], source = 'scripts/build-features.mjs from scripts/features-data.mjs' }) {
+export function shell(lang, ui, { title, description, url, altUrl, body, after = '', graphNodes, styles = [], scripts = [], source = 'scripts/build-features.mjs from scripts/features-data.mjs' }) {
   const arUrl = lang === 'ar' ? url : altUrl;
   const enUrl = lang === 'en' ? url : altUrl;
   const footer = lang === 'ar' ? 'footer.ar.html' : 'footer.en.html';
@@ -131,7 +131,7 @@ ${after}
     <!--partial:${footer}--><!--/partial:${footer}-->
     <!--partial:lang.js--><!--/partial:lang.js-->
     <!--partial:header.js--><!--/partial:header.js-->
-    <!--partial:switch.js--><!--/partial:switch.js-->
+    <!--partial:switch.js--><!--/partial:switch.js-->${scripts.map((n) => `\n    <!--partial:${n}--><!--/partial:${n}-->`).join('')}
   </body>
 </html>
 `;

@@ -14,7 +14,7 @@ const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const bilingual = [...SITE, 'lang.css', 'doc.css', 'footer.en.html', 'footer.ar.html'];
 const PAGES = {
   'index.html': bilingual,
-  '404.html': [...SITE, 'footer.en.html'],
+  '404.html': [...SITE, 'lang.css', 'footer.en.html', 'footer.ar.html'],
 };
 
 const build = (html, require) =>

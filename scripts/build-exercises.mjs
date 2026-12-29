@@ -154,15 +154,51 @@ const pics = (lang, list, text = (e) => `${DATA.equipment[e.equipment][lang]} ·
   `<ul class="cards pics">${list.map((e) => `<li><a href="${pageUrl(lang, e.slug)}"><img src="${IMG}exercises/t/${e.art}.webp" width="72" height="72" alt="" loading="lazy" decoding="async" /><span><b>${esc(e.name[lang])}</b><span>${esc(text(e))}</span></span></a></li>`).join('')}</ul>`;
 
 /** One picture per card, never the same figure twice in a row of groups that share their best-known move. */
-function groupCards(lang, groups) {
+function pictures(groups) {
   const used = new Set();
-  const pic = (g) => {
+  return groups.map((g) => {
     const list = ranked(g.list, 'en');
     const e = list.find((o) => !used.has(o.art)) ?? list[0];
     used.add(e.art);
     return e.art;
-  };
-  return `<ul class="cards pics">${groups.map((g) => `<li><a href="${pageUrl(lang, g.slug)}"><img src="${IMG}exercises/t/${pic(g)}.webp" width="72" height="72" alt="" loading="lazy" decoding="async" /><span><b>${esc(groupLabel(lang, g))}</b><span>${esc(count[lang](g.list.length))}</span></span></a></li>`).join('')}</ul>`;
+  });
+}
+
+function groupCards(lang, groups) {
+  const arts = pictures(groups);
+  return `<ul class="cards pics">${groups.map((g, i) => `<li><a href="${pageUrl(lang, g.slug)}"><img src="${IMG}exercises/t/${arts[i]}.webp" width="72" height="72" alt="" loading="lazy" decoding="async" /><span><b>${esc(groupLabel(lang, g))}</b><span>${esc(count[lang](g.list.length))}</span></span></a></li>`).join('')}</ul>`;
+}
+
+// The moves people ask for by name, across the body.
+const KNOWN = ['barbell-bench-press', 'barbell-full-squat', 'barbell-deadlift', 'pull-up', 'push-up', 'barbell-curl', 'dumbbell-lateral-raise', 'leg-press', 'cable-pulldown', 'plank'];
+
+/** The library, shown off on the pages people reach first: install, the feature index, the exercise feature. Styles: library.css. */
+export function showcase(lang) {
+  const t = EX[lang];
+  const known = KNOWN.map((slug) => {
+    const e = ALL.find((x) => x.slug === slug);
+    if (!e) throw new Error(`showcase: no exercise ${slug}`);
+    return e;
+  });
+  const tile = (href, art, title, small) => `<li><a href="${href}"><img src="${IMG}exercises/t/${art}.webp" width="88" height="88" alt="" loading="lazy" decoding="async" /><b>${esc(title)}</b><span>${esc(small)}</span></a></li>`;
+  const muscles = GROUPS.filter((g) => g.kind === 'muscle');
+  const arts = pictures(muscles);
+  const squat = known[1];
+  return `      <section class="lib" id="exercises">
+        <div class="lib-head">
+          <div>
+            <h2>${esc(t.showH(ALL.length))}</h2>
+            <p>${esc(t.showP)}</p>
+            <a class="lib-go" href="${root(lang)}" data-place="library">${esc(t.showAll(ALL.length))}</a>
+          </div>
+          <a href="${pageUrl(lang, squat.slug)}" data-place="library"><img src="${IMG}exercises/${squat.art}.svg" width="300" height="300" alt="${esc(t.showFigure)}" loading="lazy" decoding="async" /></a>
+        </div>
+        <ul class="lib-grid">${muscles.map((g, i) => tile(pageUrl(lang, g.slug), arts[i], groupLabel(lang, g), count[lang](g.list.length))).join('')}${tile(root(lang), 'kettlebell-swing', t.all, count[lang](ALL.length))}</ul>
+        <div class="lib-rows">
+          <div><h3>${esc(t.showGear)}</h3><ul>${GROUPS.filter((g) => g.kind === 'gear').map((g) => `<li><a href="${pageUrl(lang, g.slug)}">${esc(groupLabel(lang, g))}</a></li>`).join('')}</ul></div>
+          <div><h3>${esc(t.showKnown)}</h3><ul>${known.map((e) => `<li><a href="${pageUrl(lang, e.slug)}">${esc(e.name[lang])}</a></li>`).join('')}</ul></div>
+        </div>
+      </section>`;
 }
 
 const credit = (lang) =>
@@ -189,13 +225,13 @@ export function instead(e) {
 
 const groupsOf = (e) => GROUPS.filter((g) => g.list.includes(e));
 
-function hero(lang, { trail, h1, text, campaign, aside = '' }) {
+function hero(lang, { trail, h1, text, campaign, aside = '', extra = '' }) {
   const ui = UI[lang];
   return `      <div class="head${aside ? ' split ex' : ''}">
         <div>
           ${crumbs(ui, trail)}
           <h1 class="title rise">${esc(h1)}</h1>
-          <p class="lede rise d1">${esc(text)}</p>
+          <p class="lede rise d1">${esc(text)}</p>${extra ? `\n${extra}` : ''}
           ${stores(lang, ui, campaign, 'hero', 'exercise_page')}
           <p class="meta">${esc(ui.ctaMeta)}</p>
         </div>${aside ? `\n        ${aside}` : ''}
@@ -213,7 +249,7 @@ function page(lang, { slug, title, description, trail, body, campaign, nodes }) 
   const base = graph(lang, ui, { url, title, description, trail });
   return shell(lang, ui, {
     title, description, url, altUrl: pageUrl(other(lang), slug), body: `${body}\n      ${credit(lang)}`,
-    after: cta(lang, ui, campaign), styles: ['exercise.css'],
+    after: cta(lang, ui, campaign), styles: ['exercise.css'], scripts: slug ? ['figures.js'] : ['figures.js', 'find.js'],
     source: 'scripts/build-exercises.mjs from content/exercises.json and scripts/exercise-words.mjs',
     graphNodes: [...base, ...nodes(url)],
   });
@@ -301,6 +337,19 @@ function groupPage(lang, g) {
   return page(lang, { slug: g.slug, title, description, trail, body: body.join('\n\n'), campaign: `list-${g.slug}`, nodes: itemList(lang, list) });
 }
 
+/** What else a search finds a move by: its name in the other language, and what people call it. */
+const findWords = (lang, e) => [...new Set([lang === 'ar' ? e.name.en : e.name.ar, ...e.aka, ...gymAr(e.name.en, e.name.ar), DATA.muscles[e.primary].en, DATA.muscles[e.primary].ar, mid('en', e.primary), mid('ar', e.primary), DATA.equipment[e.equipment].en, DATA.equipment[e.equipment].ar])].join(', ');
+
+// Hidden until find.js runs: with no script the lists below are the way in.
+const find = (lang) => {
+  const t = EX[lang];
+  return `      <form class="find" role="search" hidden data-img="${IMG}exercises/t/">
+        <label for="q">${esc(t.findL)}</label>
+        <input id="q" name="q" type="search" placeholder="${esc(t.findP)}" autocomplete="off" enterkeyhint="search" />
+        <p class="find-n" role="status" data-some="${esc(t.findSome)}" data-none="${esc(t.findNone)}"></p>
+      </form>`;
+};
+
 function hubPage(lang) {
   const t = EX[lang];
   const ui = UI[lang];
@@ -310,10 +359,13 @@ function hubPage(lang) {
   const description = t.hubDescription(n);
   const trail = [[ui.brand, BASE], [t.library, root(lang)]];
   const body = [
-    hero(lang, { trail: [trail[0], [t.library]], h1: t.hubH1, text: t.hubLede(n), campaign: 'library', aside: figure(lang, ALL.find((e) => e.slug === 'barbell-bench-press')) }),
+    hero(lang, { trail: [trail[0], [t.library]], h1: t.hubH1, text: t.hubLede(n), campaign: 'library', extra: find(lang), aside: figure(lang, ALL.find((e) => e.slug === 'barbell-bench-press')) }),
+    '      <ul class="cards pics found"></ul>',
+    '      <div class="browse">',
     section(t.byMuscle, groupCards(lang, muscles)),
     section(t.byGear, groupCards(lang, GROUPS.filter((g) => g.kind === 'gear'))),
-    ...muscles.map((g) => section(groupLabel(lang, g), `<ul class="az">${ranked(g.list, lang).map((e) => `<li><a href="${pageUrl(lang, e.slug)}">${esc(e.name[lang])}</a></li>`).join('')}</ul>`)),
+    ...muscles.map((g) => section(groupLabel(lang, g), `<ul class="az">${ranked(g.list, lang).map((e) => `<li><a href="${pageUrl(lang, e.slug)}" data-a="${e.art}" data-k="${esc(findWords(lang, e))}"${staple.has(e.id) ? ' data-s' : ''}>${esc(e.name[lang])}</a></li>`).join('')}</ul>`)),
+    '      </div>',
     section(ui.moreH, `<p><a href="${featureUrl(lang, 'exercise-library')}">${esc(ui.allFeatures)}</a></p>`),
   ].join('\n\n');
   return page(lang, { slug: '', title, description, trail, body, campaign: 'library', nodes: itemList(lang, ALL) });

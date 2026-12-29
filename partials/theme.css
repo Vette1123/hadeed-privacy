@@ -279,7 +279,9 @@ html[lang="ar"] .cta h2 { font-weight: 750; font-family: var(--arabic); letter-s
 .topnav a[aria-current]::before { content: ""; flex: none; width: 6px; height: 6px; margin-inline-end: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 18%, transparent); }
 @media (max-width: 720px) { .top-in { flex-wrap: wrap; } .topnav { order: 3; width: 100%; justify-content: space-between; } .topnav a { flex: 1; justify-content: center; } }
 /* On the narrowest phones the last English link ran past the bar. */
-@media (max-width: 360px) { .topnav a { padding-inline: 8px; font-size: 13px; } }
+/* Four words on a phone: less air, and the filled pill alone marks the page (the dot costs 14px). */
+@media (max-width: 480px) { .topnav a { padding-inline: 7px; } .topnav a[aria-current]::before { display: none; } }
+@media (max-width: 360px) { .topnav a { padding-inline: 4px; font-size: 13px; } .top-in { column-gap: 6px; } .top-in .switch button { padding-inline: 7px; } .top-in .brand { gap: 8px; } .tools { gap: 6px; } }
 
 /* Touch targets: 44px where a thumb is the pointer (a phone, or any coarse pointer). */
 @media (max-width: 720px), (pointer: coarse) { .topnav a { min-height: 44px; } .sitefoot li a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 11px; } .foot a { display: inline-flex; align-items: center; min-height: 44px; } }
