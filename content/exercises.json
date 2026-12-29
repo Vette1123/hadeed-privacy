@@ -981,6 +981,20 @@
     ]
    ]
   },
+  "general-plank2": {
+   "ar": [
+    [
+     "حبس النفس",
+     "تنفّس ببطء طوال الوقت."
+    ]
+   ],
+   "en": [
+    [
+     "Holding your breath",
+     "Breathe slowly the whole time."
+    ]
+   ]
+  },
   "general-press2-plank2": {
    "ar": [
     [
@@ -20121,7 +20135,7 @@
    ],
    "equipment": "Bodyweight",
    "level": "Beginner",
-   "tips": "general-press2-plank2",
+   "tips": "general-plank2",
    "aka": [
     "Bar Hang",
     "Hang"
