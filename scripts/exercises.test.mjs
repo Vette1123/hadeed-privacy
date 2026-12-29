@@ -95,3 +95,40 @@ test('gym names: the word people type, never one the name already has', () => {
 test('group words exist for every muscle and tool, in both languages', () => {
   for (const g of [...Object.values(MUSCLES), ...Object.values(GEAR)]) for (const l of ['ar', 'en']) assert.ok(g[l].label && g[l].intro.length > 80);
 });
+
+// The search box on the hub, run on the built page's own links.
+test('search: the move people mean comes first, in both languages and however it is spelled', async () => {
+  const vm = await import('node:vm');
+  const ctx = { document: { querySelector: () => null } };
+  vm.runInNewContext(fs.readFileSync(new URL('../partials/find.js', import.meta.url), 'utf8'), ctx);
+  const un = (s) => s.replaceAll('&quot;', '"').replaceAll('&amp;', '&');
+  const first = (lang, q) => {
+    const html = buildAll().get(lang === 'ar' ? 'exercises/index.html' : 'exercises/en/index.html');
+    const list = [...html.matchAll(/<a href="[^"]*\/([\w-]+)" data-a="[^"]*" data-k="([^"]*)"( data-s)?>([^<]*)<\/a>/g)].map(([, slug, more, known, name]) => Object.assign(ctx.libraryFind.entry(un(name), un(more), !!known), { slug }));
+    assert.equal(list.length, DATA.exercises.length);
+    return (Array.isArray(q) ? q : [q]).map((x) => [...ctx.libraryFind.search(list, x)].map((e) => e.slug));
+  };
+  const [bench, press, ups, pushup, pull, none, chest, abs] = first('en', ['bench', 'Bench Press', 'pull ups', 'pushup', 'pull-up', 'zzzz', 'chest', 'abs']);
+  assert.equal(bench[0], 'barbell-bench-press');
+  assert.equal(press[0], 'barbell-bench-press');
+  assert.equal(ups[0], 'pull-up');
+  assert.equal(pull[0], 'pull-up');
+  assert.equal(pushup[0], 'push-up');
+  assert.ok(pushup.length > 10, 'one word for two finds every push-up');
+  assert.deepEqual(none, []);
+  assert.ok(chest.length >= 45);
+  const byId = new Map(DATA.exercises.map((e) => [e.slug, e]));
+  assert.ok(abs.length >= 40 && abs.filter((s) => byId.get(s).primary !== 'abdomen').length <= 3, 'abs means abs, not abductors');
+  const [banch, banchEn, aqla, aqla2, back, dead] = first('ar', ['بنش', 'bench press', 'عقلة', 'عقله', 'الظهر', 'ديد ليفت']);
+  assert.equal(banch[0], 'barbell-bench-press');
+  assert.equal(banchEn[0], 'barbell-bench-press');
+  assert.equal(aqla[0], 'pull-up');
+  assert.deepEqual(aqla, aqla2);
+  assert.ok(back.length >= 61);
+  // The article is optional, and so is the plural: 'ظهر' found 8 moves and 'الظهر' 67, 'crunches' none.
+  const pairs = first('ar', ['ظهر', 'الظهر', 'صدر', 'الصدر', 'بطن', 'البطن', 'بار', 'بالبار']);
+  for (let i = 0; i < pairs.length; i += 2) assert.ok(pairs[i].length > 20 && pairs[i].join() === pairs[i + 1].join(), `pair ${i / 2}: ${pairs[i].length} and ${pairs[i + 1].length}`);
+  const plurals = first('en', ['crunch', 'crunches', 'bench press', 'bench presses', 'fly', 'flyes', 'raise', 'raises', 'squat', 'squats', 'lunge', 'lunges']);
+  for (let i = 0; i < plurals.length; i += 2) assert.ok(plurals[i].length > 5 && plurals[i].join() === plurals[i + 1].join(), `plural ${i / 2}: ${plurals[i].length} and ${plurals[i + 1].length}`);
+  assert.ok(dead.slice(0, 3).some((s) => /deadlift/.test(s)));
+});

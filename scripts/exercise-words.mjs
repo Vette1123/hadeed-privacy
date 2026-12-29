@@ -18,6 +18,10 @@ export const countEn = (n) => `${n} ${n === 1 ? 'exercise' : 'exercises'}`;
 export const EX = {
   en: {
     library: 'Exercises',
+    showH: (n) => `${n} exercises, shown and explained`,
+    showP: 'Each one has its own page: a figure that moves through the rep, the steps, and the muscles it works. Free to read here, nothing to install. The app has more than 2,100.',
+    showAll: (n) => `See all ${n} exercises`, showGear: 'By equipment', showKnown: 'The best-known moves', showFigure: 'A figure doing a barbell squat',
+    findL: 'Find an exercise', findP: 'Bench press, back, plank…', findSome: '{n} found', findNone: 'No exercise has that name. Try a shorter word, or pick a muscle below.',
     hubTitle: (n) => `${n} Gym Exercises With Moving Figures | Hadeed`,
     hubDescription: (n) => `${n} gym and home exercises, each with a moving figure, clear steps, the muscles it works and the mistakes to avoid. Browse by muscle or equipment.`,
     hubH1: 'Gym exercises, shown and explained',
@@ -33,6 +37,10 @@ export const EX = {
   },
   ar: {
     library: 'التمارين',
+    showH: (n) => `${countAr(n)} بالرسم المتحرك والشرح`,
+    showP: 'لكل تمرين صفحة: رسم يتحرك خلال التكرار، والخطوات، والعضلات العاملة. اقرأها هنا مجانًا دون تثبيت أي شيء، وفي التطبيق أكثر من 2100 تمرين.',
+    showAll: () => 'شاهد كل التمارين', showGear: 'حسب الأداة', showKnown: 'أشهر التمارين', showFigure: 'رسم متحرك يؤدي السكوات بالبار',
+    findL: 'ابحث عن تمرين', findP: 'بنش، ظهر، بلانك…', findSome: 'عدد النتائج: {n}', findNone: 'لا يوجد تمرين بهذا الاسم. جرّب كلمة أقصر، أو اختر عضلة من القائمة أدناه.',
     hubTitle: (n) => `${countAr(n)} للجيم والبيت بالصور المتحركة | حديد`,
     hubDescription: (n) => `${countAr(n)} للجيم والبيت، لكل منها رسم متحرك وخطوات واضحة والعضلات العاملة والأخطاء الشائعة. تصفحها حسب العضلة أو الأداة.`,
     hubH1: 'تمارين الجيم بالرسم المتحرك والشرح',

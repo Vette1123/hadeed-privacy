@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import { applyPartials, css, localImages, SITE } from './partials.mjs';
 import { FEATURES, UI } from './features-data.mjs';
 import { WIDGETS } from './calculators.mjs';
+import { showcase } from './build-exercises.mjs';
 import { BASE, cards, crumbs, cta, esc, faqHtml, featureUrl, featuresUrl, graph, shell, shot, stores } from './components.mjs';
 
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -66,7 +67,7 @@ ${c.sections.map(([h, p]) => `      <section class="sec">
         <p>${esc(c.offline.p)}</p>
       </section>
 
-${faqHtml(ui, c.faq)}
+${f.slug === 'exercise-library' ? `${showcase(lang)}\n\n` : ''}${faqHtml(ui, c.faq)}
 
       <section class="sec">
         <h2>${esc(ui.moreH)}</h2>
@@ -74,10 +75,13 @@ ${cards([...f.related.map((s) => ({ href: featureUrl(lang, s), title: byslug.get
       </section>`;
   return shell(lang, ui, {
     title: c.title, description: c.description, url, altUrl: featureUrl(altLang, f.slug), body,
-    after: cta(lang, ui, `feature-${f.slug}`),
+    after: cta(lang, ui, `feature-${f.slug}`), ...(f.slug === 'exercise-library' ? LIBRARY : {}),
     graphNodes: graph(lang, ui, { url, title: c.title, description: c.description, trail, faq: c.faq }),
   });
 }
+
+// What a page that shows the exercise library off has to carry.
+const LIBRARY = { styles: ['library.css'], scripts: ['figures.js'] };
 
 function hubPage(lang) {
   const ui = UI[lang];
@@ -91,13 +95,15 @@ function hubPage(lang) {
 ${ui.hubIntro.map((p) => `        <p>${esc(p)}</p>`).join('\n')}
       </section>
 
+${showcase(lang)}
+
       <section class="sec">
         <h2>${esc(ui.features)}</h2>
 ${cards(FEATURES.map((f) => ({ href: featureUrl(lang, f.slug), title: f[lang].name, text: f[lang].lede })))}
       </section>`;
   return shell(lang, ui, {
     title: ui.hubTitle, description: ui.hubDescription, url, altUrl: featuresUrl(altLang), body,
-    after: cta(lang, ui, 'feature-index'),
+    after: cta(lang, ui, 'feature-index'), ...LIBRARY,
     graphNodes: graph(lang, ui, { url, title: ui.hubTitle, description: ui.hubDescription, trail }),
   });
 }

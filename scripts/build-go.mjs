@@ -7,6 +7,7 @@ import { fileURLToPath } from 'url'
 import { applyPartials, css, SITE } from './partials.mjs'
 import { APP_SAME_AS, PERSON_SAME_AS } from './social.mjs'
 import { joinButton, testingNote } from './testing.mjs'
+import { showcase } from './build-exercises.mjs'
 // The repo from this file, never the shell's folder: `.` read go.copy.json from wherever it ran
 // (ENOENT from any other cwd, 17 Nov).
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -143,6 +144,7 @@ function page(l) {
     HOW_H: esc(lead[2]),
     HOW_P: esc(lead[3]),
     HOW: t.how.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join(''),
+    LIBRARY: showcase(l),
     FEATS: feats,
     MORE_H: esc(t.moreH),
     MORE_P: esc(t.moreP),

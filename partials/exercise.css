@@ -25,11 +25,25 @@
 @media (max-width: 860px) {
   .head.split.ex { gap: 0; }
   .head.split.ex > div { display: contents; }
-  .head.split.ex .crumbs, .head.split.ex .title, .head.split.ex .lede { order: -2; }
+  .head.split.ex .crumbs, .head.split.ex .title, .head.split.ex .lede, .head.split.ex .find { order: -2; }
   .head.split.ex .fig { order: -1; width: min(100%, 340px); margin: 24px auto 0; }
+  /* The library itself is not one exercise: there the muscles come next, not a figure. */
+  .head.split.ex:has(.find) .fig { display: none; }
   .facts { gap: 16px 32px; }
 }
 
 /* A step is read line by line: past ~70 characters the eye loses the next line. */
 .how { max-width: 68ch; }
 @media (max-width: 560px) { .az { columns: 2 140px; column-gap: 16px; } }
+/* The search box on the hub: with a word in it the page is its results, right under the box. */
+.find { margin-top: 28px; }
+.find label { display: block; font-weight: 600; }
+.find input { display: block; width: min(100%, 460px); min-height: 56px; margin-top: 10px; padding: 12px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: 500 18px/1.4 var(--ui); }
+html[lang="ar"] .find input { font-family: var(--arabic); }
+.find input::placeholder { color: var(--faint); opacity: 1; }
+.find input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 999px; }
+.find-n { margin-top: 12px; color: var(--soft); font-size: 15px; }
+.found { margin-top: 0; }
+.finding .found { margin-top: 18px; }
+.finding .browse, .finding .find ~ *, .finding .head .fig { display: none; }
+.finding .head { padding-bottom: 0; }

@@ -113,10 +113,12 @@ test('audit: touch targets reach 44px (language pills, nav, footer, brand)', () 
   assert.match(touch, /\.sitefoot li a \{[^}]*padding-block: 11px/);
 });
 
-// 28 Dec: the English links ran 2px past their bar on a 320px screen.
+// 28 Dec: the English links ran 2px past their bar on a 320px screen. 29 Dec: a fourth link (Exercises)
+// ran 37px past it at 375px, so phones drop the dot and most of the padding.
 test('the header links get smaller on the narrowest phones, after the rule that sets their size', () => {
-  const small = theme.indexOf('@media (max-width: 360px) { .topnav a { padding-inline: 8px; font-size: 13px; } }');
+  const small = theme.indexOf('@media (max-width: 360px) { .topnav a { padding-inline: 4px; font-size: 13px; }');
   assert.ok(small > theme.indexOf('.topnav a { display: inline-flex'), 'no rule for 360px and under, or it comes too early to win');
+  assert.match(theme, /@media \(max-width: 480px\) \{ \.topnav a \{ padding-inline: 7px; \} \.topnav a\[aria-current\]::before \{ display: none; \} \}/);
 });
 
 test('audit: language pills, brand and prose links answer hover and press', () => {
@@ -192,6 +194,7 @@ test('lang-pick: a language chosen on any page carries to the install page and b
   assert.deepEqual(await runPick({ served: 'ar', alt: 'go', nav: 'en-US' }), { lang: 'ar', replaced: null }, 'the Arabic link stays Arabic');
   assert.deepEqual(await runPick({ served: 'en', stored: { 'hadeed-privacy-lang': 'ar' } }), { lang: 'ar', replaced: null }, 'a two-language page flips in place');
   assert.equal((await runPick({ served: 'en', stored: { 'hadeed-privacy-lang': 'ar' }, hash: '#en-4' })).lang, 'en', 'a section link wins');
+  for (const hash of ['#ar', '#delete-ar', '#ar-coach']) assert.equal((await runPick({ served: 'ar', nav: 'en-US', hash })).lang, 'ar', `${hash} from an Arabic page opens the Arabic policy`);
 });
 
 // 6 Nov: on a phone the header wraps to two rows, and the hero glow and grid (which start 120-140px
