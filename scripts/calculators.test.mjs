@@ -48,6 +48,9 @@ test('a decimal comma is a decimal, and text that is not a number is never count
   assert.equal(readNumber('12,5'), 12.5);
   assert.equal(readNumber('١٢٫٥'), 12.5);
   assert.equal(readNumber('1,234'), 1234);
+  // Nobody groups thousands after a zero: this is half a kilo, not 500.
+  assert.equal(readNumber('0,500'), 0.5);
+  assert.equal(readNumber('٠٬٥٠٠'), 0.5);
   assert.equal(readNumber('1,00,000'), 100000);
   for (const bad of ['12k', '-5', 'abc', '1.2.3', '1.234,50', '1,2345']) assert.ok(Number.isNaN(readNumber(bad)), bad);
 });

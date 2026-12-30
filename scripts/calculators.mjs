@@ -43,8 +43,8 @@ export function dailyProtein(kg, f) {
 
 /** Browser. A typed number, Arabic or English digits: "1,234.5" and "12,5" both work. 0 when empty, NaN when it is not a number. */
 export function readNumber(s) {
-  s = s.replace(/[٠-٩]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.indexOf(d); }).replace(/٫/g, '.').replace(/[٬\s]/g, '').replace(/،/g, ',');
-  if (/^\d+,\d{1,2}$/.test(s)) s = s.replace(',', '.');
+  s = s.replace(/[٠-٩]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.indexOf(d); }).replace(/٫/g, '.').replace(/\s/g, '').replace(/[٬،]/g, ',');
+  if (/^(\d+,\d{1,2}|0+,\d+)$/.test(s)) s = s.replace(',', '.');
   else if (/^\d{1,3}(,\d{2,3})*,\d{3}(\.\d*)?$/.test(s)) s = s.replace(/,/g, '');
   return /^\d*\.?\d*$/.test(s) ? parseFloat(s) || 0 : NaN;
 }

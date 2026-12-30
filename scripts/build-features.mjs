@@ -18,6 +18,7 @@ import { showcase } from './build-exercises.mjs';
 import { HUB as PLANS_HUB, planPages, planSlugs } from './plan-pages.mjs';
 import { WEEKS } from './plan-data.mjs';
 import { PLAN_UI, PLANS } from './plan-words.mjs';
+import { ramadanCard } from './ramadan-page.mjs';
 import { BASE, cards, crumbs, cta, esc, faqHtml, featureUrl, featuresUrl, graph, shell, shot, stores } from './components.mjs';
 
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -77,7 +78,7 @@ ${f.slug === 'exercise-library' ? `${showcase(lang)}\n\n` : ''}${faqHtml(ui, c.f
 
       <section class="sec">
         <h2>${esc(ui.moreH)}</h2>
-${cards([...f.related.map((s) => ({ href: featureUrl(lang, s), title: byslug.get(s)[lang].name, text: byslug.get(s)[lang].lede })), plansCard(lang), { href: featuresUrl(lang), title: ui.allFeatures, text: ui.hubLede }, { href: `${BASE}/exercises${lang === 'ar' ? '' : '/en'}`, title: ui.exercises, text: ui.exercisesLede }])}
+${cards([...f.related.map((s) => ({ href: featureUrl(lang, s), title: byslug.get(s)[lang].name, text: byslug.get(s)[lang].lede })), plansCard(lang), ...(['protein-calculator', 'calorie-calculator'].includes(f.slug) ? [ramadanCard(lang)] : []), { href: featuresUrl(lang), title: ui.allFeatures, text: ui.hubLede }, { href: `${BASE}/exercises${lang === 'ar' ? '' : '/en'}`, title: ui.exercises, text: ui.exercisesLede }])}
       </section>`;
   return shell(lang, ui, {
     title: c.title, description: c.description, url, altUrl: featureUrl(altLang, f.slug), body,
@@ -110,7 +111,7 @@ ${cards(FEATURES.map((f) => ({ href: featureUrl(lang, f.slug), title: f[lang].na
 
       <section class="sec">
         <h2>${esc(PLAN_UI[lang].hub)}</h2>
-${cards([...WEEKS.map((p) => ({ href: featureUrl(lang, p.slug), title: PLANS[p.slug][lang].name, text: PLANS[p.slug][lang].lede })), plansCard(lang)])}
+${cards([...WEEKS.map((p) => ({ href: featureUrl(lang, p.slug), title: PLANS[p.slug][lang].name, text: PLANS[p.slug][lang].lede })), ramadanCard(lang), plansCard(lang)])}
       </section>`;
   return shell(lang, ui, {
     title: ui.hubTitle, description: ui.hubDescription, url, altUrl: featuresUrl(altLang), body,

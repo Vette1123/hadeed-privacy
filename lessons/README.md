@@ -2,6 +2,7 @@
 
 | Date | Lesson | The one thing |
 |---|---|---|
+| 2026-12-31 | [Ramadan workout plan 2027](2026-12-31-ramadan-workout-plan.md) | Two studies by the same authors on the same number of men are one line of evidence. The page expires: rebuild for 2028. |
 | 2026-12-30 | [Search and filters on every list](2026-12-30-search-and-filters-on-every-list.md) | A data file read by a page that may already be open only gains fields at the end; run the published script on the new file. |
 | 2026-12-29 | [Every exercise has a page](2026-12-29-every-exercise-a-page.md) | A list that was fine with 578 entries is not with 2,038: show the known ones, link the rest, search from an index. |
 | 2026-12-29 | [The library in 3D](2026-12-29-figures-in-3d.md) | A picture that changes its look changes its address: the site caches pictures for a day. |

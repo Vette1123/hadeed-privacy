@@ -12,9 +12,13 @@ import { MUSCLES } from './exercise-words.mjs';
 import { FEATURES, UI } from './features-data.mjs';
 import { PLAN_UI, PLANS } from './plan-words.mjs';
 import { DAYS, WEEKS } from './plan-data.mjs';
+import { RAMADAN, ramadanCard, ramadanPage } from './ramadan-page.mjs';
 
 export const HUB = 'workout-plans';
-export const planSlugs = () => [HUB, ...WEEKS.map((p) => p.slug)];
+export const planSlugs = () => [HUB, ...WEEKS.map((p) => p.slug), RAMADAN];
+
+/** The plan pages that link to the Ramadan page: the ones its week and its reader come from. */
+const FOR_RAMADAN = ['3-day-full-body-workout', '2-day-full-body-workout'];
 
 const byId = new Map(DATA.exercises.map((e) => [e.id, e]));
 const exercise = (id) => {
@@ -98,6 +102,7 @@ ${section(t.whoH, `${c.who.map((p) => `<p>${esc(p)}</p>`).join('\n        ')}
         <p>${esc(armsHelp ? `${t.setsText} ${t.armsText}` : t.setsText)}</p>`),
     section(t.onH, `<ul class="how">${t.on.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`),
     `      ${faqHtml({ faqH: t.faqH }, [...c.faq, ...t.faq])}`,
+    ...(FOR_RAMADAN.includes(plan.slug) ? [section(ramadanCard(lang).title, cards([ramadanCard(lang)]))] : []),
     section(t.otherH, planCards(lang, WEEKS.filter((p) => p !== plan).sort((a, b) => (PLANS[b.slug].place === place) - (PLANS[a.slug].place === place)))),
     `      <p class="printed">${esc(t.printed)}</p>`,
   ].join('\n\n');
@@ -120,6 +125,7 @@ function hubPage(lang) {
     hero(lang, { trail: [trail[0], [t.hub]], h1: t.hubH1, text: t.hubLede, campaign: HUB, medium: 'plan_page', aside: figure(lang, figureOf('3-day-full-body-workout')) }),
     section(t.gymH, at('gym')),
     section(t.homeH, at('home')),
+    section(ramadanCard(lang).title, cards([ramadanCard(lang)])),
     section(t.pickH, t.pick.map((p) => `<p>${esc(p)}</p>`).join('\n        ')),
     section(t.onH, `<ul class="how">${t.on.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`),
     section(ui.moreH, cards([
@@ -140,6 +146,7 @@ export function planPages() {
   for (const lang of ['ar', 'en']) {
     out.set(rel(lang, HUB), hubPage(lang));
     for (const p of WEEKS) out.set(rel(lang, p.slug), planPage(lang, p));
+    out.set(rel(lang, RAMADAN), ramadanPage(lang));
   }
   return out;
 }
