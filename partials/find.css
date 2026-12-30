@@ -1,0 +1,39 @@
+/* The search box and its filters: with one in use the page is the results, right under them. */
+@media (scripting: none) { .find { display: none; } }
+.find { margin-top: 28px; }
+.find label { display: block; font-weight: 600; }
+.find input { display: block; width: min(100%, 526px); min-height: 56px; margin-top: 10px; padding: 12px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: 500 18px/1.4 var(--ui); }
+html[lang="ar"] .find input { font-family: var(--arabic); }
+.find input::placeholder { color: var(--faint); opacity: 1; }
+.find input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 999px; }
+/* The system's own pickers: a phone opens the one its owner knows. 16px, or an iPhone zooms the page in. */
+.find-by { display: grid; grid-template-columns: repeat(3, minmax(0, 170px)) auto; justify-content: start; align-items: center; gap: 8px; margin-top: 10px; }
+.find select { width: 100%; min-height: 48px; padding: 8px 34px 8px 18px; border-radius: 999px; border: 1px solid var(--line); appearance: none; background: linear-gradient(45deg, transparent 50%, currentColor 50%) right 22px center / 5px 5px no-repeat, linear-gradient(-45deg, transparent 50%, currentColor 50%) right 17px center / 5px 5px no-repeat, var(--panel); color: var(--ink); font: 500 16px/1.4 var(--ui); text-overflow: ellipsis; cursor: pointer; transition: border-color 160ms ease; }
+html[lang="ar"] .find select { padding: 8px 18px 8px 34px; background-position: left 17px center, left 22px center, 0 0; font-family: var(--arabic); }
+.find select:has(option:checked:not([value=""])) { border-color: var(--gold); color: var(--gold); font-weight: 600; }
+.find option { background: var(--panel); color: var(--ink); font-weight: 400; }
+.find-clear, .found-more { min-height: 48px; padding: 8px 18px; border: 0; border-radius: 999px; background: none; color: var(--gold); font: 600 16px/1.4 var(--ui); cursor: pointer; transition: transform 160ms var(--ease); }
+.found-more { display: block; min-width: 220px; margin: 20px auto 0; border: 1px solid var(--line); background: var(--panel); }
+.find-clear[hidden], .found-more[hidden] { display: none; }
+html[lang="ar"] :is(.find-clear, .found-more) { font-family: var(--arabic); }
+:is(.find-clear, .found-more):active { transform: scale(0.97); }
+:is(.find select, .find-clear, .found-more):focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 999px; }
+@media (hover: hover) and (pointer: fine) { .find select:hover, .found-more:hover { border-color: var(--gold); } }
+/* Two and two where three and the button do not fit: a phone, and beside the figure on a small laptop. The button has the fourth place, so nothing moves when it comes. */
+@media (max-width: 660px), (min-width: 861px) and (max-width: 1120px) {
+  .find-by { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 526px; }
+  .find select { padding-inline: 14px 26px; background-position: right 17px center, right 12px center, 0 0; }
+  html[lang="ar"] .find select { padding-inline: 14px 26px; background-position: left 12px center, left 17px center, 0 0; }
+  .find-clear { justify-self: start; }
+}
+/* The narrowest phones: "Any equipment" needs the row to itself. */
+@media (max-width: 360px) { .find select:is([name="muscle"], [name="gear"]) { grid-column: 1 / -1; } }
+.find-n { margin-top: 12px; color: var(--soft); font-size: 15px; }
+.found { margin-top: 0; }
+.finding .found { margin-top: 18px; }
+/* Opened with a search in the address: the room the answers will take, or the foot of the page jumps when they land. */
+.finding .found:empty { min-height: 100vh; }
+.finding .browse, .finding .find ~ *, .finding .head .fig { display: none; }
+.finding .head { padding-bottom: 0; }
+/* A list is not one exercise: on a phone the search and the moves come first, not a figure. */
+@media (max-width: 860px) { .head.split.ex .find { order: -2; } .head.split.ex .fig { display: none; } }

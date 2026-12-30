@@ -5,6 +5,7 @@
    go-img/exercises/*.webp have it painted in (_panel in the app's tool/site_exercises.dart). */
 .stage { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 28px; background: radial-gradient(75% 80% at 50% 45%, #3a2419, #1b1411); }
 .stage img { display: block; width: 100%; height: 100%; }
+.stage picture { display: contents; }
 .fig-3d { position: absolute; inset: 0; width: 100%; height: 100%; background: radial-gradient(75% 80% at 50% 45%, #3a2419, #1b1411); }
 .stage .fig-3d { cursor: grab; touch-action: pan-y; }
 .stage .fig-3d:active { cursor: grabbing; }
@@ -28,6 +29,10 @@
 .cards.pics { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 .cards.pics a { position: relative; display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 18px 10px 10px; }
 html[dir="rtl"] .cards.pics a { padding: 10px 10px 10px 18px; }
+/* Hundreds of cards on a page: the ones off the screen are not laid out until they come near (a slow phone shows its first text 0.3 s sooner).
+   That clips what is drawn outside a card, so the focus ring sits inside. */
+@media screen { .cards.pics li { content-visibility: auto; contain-intrinsic-size: auto 110px; } }
+.cards.pics a:focus-visible { outline-offset: -3px; border-radius: 16px; }
 .cards.pics img, .cards.pics .fig-3d { display: block; width: 88px; height: 88px; border-radius: 12px; }
 .cards.pics .fig-3d { inset: auto; inset-inline-start: 10px; top: calc(50% - 44px); }
 .cards.pics b, .cards.pics span { overflow-wrap: anywhere; }
@@ -41,10 +46,8 @@ html[dir="rtl"] .cards.pics a { padding: 10px 10px 10px 18px; }
 @media (max-width: 860px) {
   .head.split.ex { gap: 0; }
   .head.split.ex > div { display: contents; }
-  .head.split.ex .crumbs, .head.split.ex .title, .head.split.ex .lede, .head.split.ex .find { order: -2; }
+  .head.split.ex .crumbs, .head.split.ex .title, .head.split.ex .lede { order: -2; }
   .head.split.ex .fig { order: -1; margin: 24px auto 0; }
-  /* The library itself is not one exercise: there the muscles come next, not a figure. */
-  .head.split.ex:has(.find) .fig { display: none; }
   .facts { gap: 16px 32px; }
 }
 
@@ -53,15 +56,3 @@ html[dir="rtl"] .cards.pics a { padding: 10px 10px 10px 18px; }
 .az-all { margin-top: 8px; }
 .az-all a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 @media (max-width: 560px) { .az { columns: 2 140px; column-gap: 16px; } }
-/* The search box on the hub: with a word in it the page is its results, right under the box. */
-.find { margin-top: 28px; }
-.find label { display: block; font-weight: 600; }
-.find input { display: block; width: min(100%, 460px); min-height: 56px; margin-top: 10px; padding: 12px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: 500 18px/1.4 var(--ui); }
-html[lang="ar"] .find input { font-family: var(--arabic); }
-.find input::placeholder { color: var(--faint); opacity: 1; }
-.find input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 999px; }
-.find-n { margin-top: 12px; color: var(--soft); font-size: 15px; }
-.found { margin-top: 0; }
-.finding .found { margin-top: 18px; }
-.finding .browse, .finding .find ~ *, .finding .head .fig { display: none; }
-.finding .head { padding-bottom: 0; }

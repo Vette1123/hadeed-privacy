@@ -1,5 +1,6 @@
 // node --test scripts/exercises.test.mjs
 // The library is a thousand pages from one data file, so a mistake is never on one page only.
+import vm from 'node:vm';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -148,23 +149,186 @@ test('group words exist for every muscle and tool, in both languages', () => {
 });
 
 // The site keeps the search file a day: the page asks for the one it was built with.
-test('the hub asks for the search file that is there', () => {
-  for (const [hub, lang] of [['exercises/index.html', 'ar'], ['exercises/en/index.html', 'en']]) {
-    const asked = files.get(hub).match(/data-list="[^"]*\/exercises\/(find\.\w+\.json)\?v=(\w+)"/);
+test('every page with a search asks for the search file that is there', () => {
+  for (const [page, lang] of [['exercises/index.html', 'ar'], ['exercises/en/index.html', 'en'], ['exercises/chest.html', 'ar'], ['exercises/en/chest-dumbbell.html', 'en']]) {
+    const asked = files.get(page).match(/data-list="[^"]*\/exercises\/(find\.\w+\.json)\?v=(\w+)"/);
     assert.equal(asked[1], `find.${lang}.json`);
     assert.equal(asked[2], createHash('sha256').update(files.get(`go-img/exercises/find.${lang}.json`).trim()).digest('hex').slice(0, 8));
   }
 });
 
-// The search box on the hub, run on the file it reads.
+// partials/find.js, run on the file it reads.
+const ctx = { document: { querySelector: () => null } };
+vm.runInNewContext(fs.readFileSync(new URL('../partials/find.js', import.meta.url), 'utf8'), ctx);
+const { libraryFind } = ctx;
+const found = (lang) => libraryFind.entries(JSON.parse(files.get(`go-img/exercises/find.${lang}.json`)));
+
+test('filters: each picks what its page lists, together they narrow, and they work with a word', () => {
+  const pick = (lang, by, q = '') => [...libraryFind.search(libraryFind.pick(found(lang), by), q)].map((e) => e.slug);
+  const sorted = (list) => [...list].sort().join();
+  for (const lang of ['ar', 'en']) {
+    // The page of a group starts on its own filters, so they must find the very moves it lists.
+    for (const g of GROUPS) {
+      const html = files.get(lang === 'ar' ? `exercises/${g.slug}.html` : `exercises/en/${g.slug}.html`);
+      const on = Object.fromEntries([...html.matchAll(/<select name="(\w+)"[\s\S]*?<option value="(\w*)" selected>/g)].map((m) => [m[1], m[2]]));
+      assert.deepEqual(Object.keys(on), ['muscle', 'gear', 'level'], g.slug);
+      assert.equal(sorted(pick(lang, on)), sorted(g.list.map((e) => e.slug)), `${lang} ${g.slug}`);
+    }
+    const chest = pick(lang, { muscle: 'chest', gear: 'dumbbell', level: 'beginner' });
+    const want = DATA.exercises.filter((e) => e.primary === 'chest' && e.equipment === 'Dumbbell' && e.level === 'Beginner');
+    assert.equal(sorted(chest), sorted(want.map((e) => e.slug)));
+    assert.ok(chest.length > 5);
+    assert.equal(pick(lang, {}).length, DATA.exercises.length, 'nothing picked is everything');
+    // Every filter on offer finds something, and every move answers to one of each.
+    const html = files.get(lang === 'ar' ? 'exercises/index.html' : 'exercises/en/index.html');
+    for (const [, name, options] of html.matchAll(/<select name="(\w+)"[^>]*>([\s\S]*?)<\/select>/g)) {
+      const values = [...options.matchAll(/value="(\w+)"/g)].map((m) => m[1]);
+      for (const v of values) assert.ok(pick(lang, { [name]: v }).length, `${name}=${v} finds nothing`);
+      for (const e of found(lang)) assert.ok(values.includes(e[name]), `${e.slug}: no ${name} option ${e[name]}`);
+    }
+  }
+  // The well-known moves first, in the app's own order.
+  assert.deepEqual(pick('en', { gear: 'dumbbell' }, 'bench press').slice(0, 2), ['dumbbell-incline-bench-press', 'dumbbell-bench-press']);
+  assert.ok(pick('en', { gear: 'dumbbell' }, 'bench press').every((s) => DATA.exercises.find((e) => e.slug === s).equipment === 'Dumbbell'));
+  assert.deepEqual(pick('en', { muscle: 'calves', gear: 'macebell' }), []);
+});
+
+/** The search of a page, run without a browser: just the parts of the document that find.js touches. */
+async function open(page, search = '', net = {}) {
+  const html = files.get(page);
+  const lang = page.includes('/en/') ? 'en' : 'ar';
+  // Descriptors, not a spread: a spread would read a select's value once and keep it.
+  const el = (more = {}) => Object.defineProperties({
+    hidden: true, dataset: {}, on: {}, children: [], textContent: '',
+    addEventListener(name, run) { this.on[name] = run; },
+    append(...c) { this.children.push(...c); },
+    replaceChildren() { this.children = []; },
+    querySelector: () => el(),
+    focus() {}, blur() {},
+  }, Object.getOwnPropertyDescriptors(more));
+  const data = (tag) => Object.fromEntries([...tag.matchAll(/data-(\w+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
+  const picks = [...html.matchAll(/<select name="(\w+)"[^>]*>([\s\S]*?)<\/select>/g)].map(([, name, inner]) => {
+    const options = [...inner.matchAll(/<option value="(\w*)"( selected)?>([^<]*)/g)].map((m) => ({ value: m[1], on: !!m[2], text: m[3] }));
+    let at = options.findIndex((o) => o.on);
+    return el({
+      name, options,
+      get value() { return options[at]?.value ?? ''; },
+      set value(v) { at = options.findIndex((o) => o.value === v); },
+      get selectedIndex() { return at; },
+      querySelector: (q) => (q === '[selected]' ? options.find((o) => o.on) : options.find((o) => q === `[value="${o.value}"]`)),
+    });
+  });
+  const input = el({ name: 'q', value: '' }), clear = el(), out = el(), more = el();
+  const note = el({ dataset: data(html.match(/<p class="find-n"[^>]*>/)[0]) });
+  const box = el({ dataset: data(html.match(/<form class="find"[^>]*>/)[0]), querySelectorAll: () => picks, querySelector: (q) => ({ input, '.find-n': note, '.find-clear': clear })[q] });
+  const root = new Set();
+  const url = `https://www.mohamedgado.com/projects/hadeed/${page.replace('.html', '')}${search}`;
+  const location = { href: url, search };
+  const window = {
+    document: { querySelector: (q) => ({ '.find': box, '.found': out, '.found-more': more })[q], createElement: () => el(), documentElement: { lang, classList: { add: (c) => root.add(c), toggle: (c, on) => (on ? root.add(c) : root.delete(c)) } } },
+    location, history: { state: null, replaceState: (_, __, to) => (location.href = to) }, URL, URLSearchParams,
+    Image: function () { return el(); },
+    fetch: async () => (await net.gate, net.lost ? { ok: false, status: 500 } : { ok: true, json: async () => JSON.parse(files.get(`go-img/exercises/find.${lang}.json`)) }),
+  };
+  vm.runInNewContext(fs.readFileSync(new URL('../partials/find.js', import.meta.url), 'utf8'), window);
+  const settle = () => new Promise((r) => setTimeout(r, 0));
+  await settle();
+  const pick = Object.fromEntries(picks.map((s) => [s.name, s]));
+  return {
+    note, clear, out, more, input, pick, finding: () => root.has('finding'), query: () => new URL(location.href).search,
+    type: async (text) => { input.value = text; input.on.input(); await settle(); },
+    set: async (name, v) => { pick[name].value = v; pick[name].on.change(); await settle(); },
+    press: async (b) => { b.on.click(); await settle(); },
+    send: async () => { box.on.submit({ preventDefault() {} }); await settle(); },
+    settle,
+  };
+}
+
+test('the page: filters answer, keep the address, and Clear goes back to the page as it was', async () => {
+  const p = await open('exercises/en/chest.html');
+  assert.equal(p.note.textContent, '');
+  assert.ok(p.clear.hidden && p.more.hidden && !p.finding(), 'nothing is asked yet');
+  await p.set('gear', 'dumbbell');
+  const chest = DATA.exercises.filter((e) => e.primary === 'chest');
+  assert.equal(p.note.textContent, `${chest.filter((e) => e.equipment === 'Dumbbell').length} found`);
+  assert.ok(!p.clear.hidden && p.finding());
+  assert.equal(p.query(), '?gear=dumbbell');
+  await p.type('press');
+  assert.equal(p.query(), '?gear=dumbbell&q=press');
+  await p.press(p.clear);
+  assert.deepEqual([p.input.value, p.pick.gear.value, p.query()], ['', '', '']);
+  await p.set('level', 'beginner');
+  assert.equal(p.out.children.length, 60);
+  assert.ok(!p.more.hidden);
+  await p.press(p.more);
+  assert.equal(p.out.children.length, 120);
+  await p.press(p.clear);
+  assert.equal(p.query(), '');
+  assert.equal(p.pick.muscle.value, 'chest');
+  assert.ok(p.clear.hidden && p.more.hidden && !p.finding() && !p.out.children.length);
+});
+
+test('the page: a word with no match under its filters is looked up in the whole library', async () => {
+  const p = await open('exercises/en/chest.html');
+  await p.type('squat');
+  assert.match(p.note.textContent, /^No match with these filters\. \d+ found in the whole library\.$/);
+  assert.ok(p.out.children.length > 20 && p.finding());
+  await p.type('xyzzy');
+  assert.equal(p.note.textContent, 'No exercise has that name. Try a shorter word.');
+  await p.type('');
+  await p.set('gear', 'macebell');
+  assert.equal(p.note.textContent, 'No exercise fits all of these filters. Change one of them.');
+  assert.ok(!p.finding(), 'the lists stay');
+});
+
+test('the page: an address with a search opens on its answers, a made-up one on the page, a lost index says so', async () => {
+  const p = await open('exercises/index.html', '?muscle=biceps&gear=dumbbell&level=beginner&q=curl');
+  assert.ok(p.finding() && p.out.children.length > 20);
+  assert.equal(p.input.value, 'curl');
+  assert.match(p.note.textContent, /^عدد النتائج: \d+$/);
+  await p.type('');
+  for (const s of ['muscle', 'gear']) await p.set(s, '');
+  assert.match(p.note.textContent, /: \d{4}$|: \d{3}$/, 'no comma in Arabic, as in the counts on the page');
+  const typed = await open('exercises/en/index.html', '?muscle=nose&gear=%3Cb%3E&level=9');
+  assert.ok(typed.clear.hidden && !typed.finding());
+  assert.equal(typed.query(), '');
+  const net = { lost: true };
+  const lost = await open('exercises/en/chest.html', '?gear=dumbbell', net);
+  assert.match(lost.note.textContent, /did not load/);
+  assert.ok(!lost.finding(), 'the lists come back');
+  net.lost = false;
+  await lost.send();
+  assert.match(lost.note.textContent, /^\d+ found$/, 'the Search key tries again');
+  let arrive;
+  const slow = await open('exercises/en/chest.html', '?gear=dumbbell', { gate: new Promise((r) => (arrive = r)) });
+  assert.ok(slow.finding(), 'the lists do not flash by first');
+  assert.equal(slow.note.textContent, 'Searching…');
+  arrive();
+  await slow.settle();
+  assert.match(slow.note.textContent, /^\d+ found$/);
+});
+
+test('only a page that lists moves carries the search', () => {
+  assert.doesNotMatch(files.get('exercises/en/barbell-bench-press.html'), /libraryFind|class="find|\.find-by/);
+  for (const page of ['exercises/en/index.html', 'exercises/en/chest.html', 'exercises/home.html']) {
+    const html = files.get(page);
+    for (const part of [/<form class="find"/, /<ul class="cards pics found"><\/ul>/, /class="found-more" hidden/, /<div class="browse">/, /libraryFind = /, /\.find-by\{/]) assert.match(html, part, page);
+  }
+});
+
+test('a phone never downloads the figure it does not show: only the page of one exercise gives it one', () => {
+  for (const [page, html] of files) {
+    if (!page.endsWith('.html') || !html.includes('class="fig"')) continue;
+    assert.equal(/<picture><source media="\(max-width: 860px\)" srcset="data:/.test(html), html.includes('<form class="find"'), page);
+  }
+  assert.match(files.get('exercises/en/chest.html'), /max-width: ?860px\)\{[^@]*\.head\.split\.ex \.fig\{display: ?none/);
+});
+
 test('search: the move people mean comes first, in both languages and however it is spelled', async () => {
-  const vm = await import('node:vm');
-  const ctx = { document: { querySelector: () => null } };
-  vm.runInNewContext(fs.readFileSync(new URL('../partials/find.js', import.meta.url), 'utf8'), ctx);
   const first = (lang, q) => {
-    const list = ctx.libraryFind.entries(JSON.parse(files.get(`go-img/exercises/find.${lang}.json`)));
+    const list = found(lang);
     assert.equal(list.length, DATA.exercises.length);
-    return (Array.isArray(q) ? q : [q]).map((x) => [...ctx.libraryFind.search(list, x)].map((e) => e.slug));
+    return (Array.isArray(q) ? q : [q]).map((x) => [...libraryFind.search(list, x)].map((e) => e.slug));
   };
   const [bench, press, ups, pushup, pull, none, chest, abs] = first('en', ['bench', 'Bench Press', 'pull ups', 'pushup', 'pull-up', 'zzzz', 'chest', 'abs']);
   assert.equal(bench[0], 'barbell-bench-press');
@@ -199,4 +363,10 @@ test('search: the move people mean comes first, in both languages and however it
   const [lats, flies, fly] = first('en', ['lats', 'flies', 'fly']);
   assert.ok(lats.length > 50 && lats.slice(0, 20).every((s) => byId.get(s).primary === 'back'), 'lats means the back, not a lateral raise');
   assert.ok(flies.length > 20 && flies.join() === fly.join());
+});
+
+test('cards off the screen are skipped, which clips them: the focus ring is inside', () => {
+  const html = files.get('exercises/en/bodyweight.html');
+  assert.match(html, /\.cards\.pics li\{content-visibility: auto;contain-intrinsic-size: auto \d+px\}/);
+  assert.match(html, /\.cards\.pics a:focus-visible\{outline-offset: -\dpx/);
 });

@@ -40,9 +40,10 @@ const atHome = (e) => e.equipment === 'Bodyweight' && !NEEDS.test(`${e.name.en} 
 const inGear = (key) => (key === 'Home' ? atHome : (e) => e.equipment === key);
 
 const staple = new Map(Object.values(DATA.staples).flatMap((ids) => ids.map((id, i) => [id, i])));
+const byName = { ar: new Intl.Collator('ar'), en: new Intl.Collator('en') };
 /** The well-known moves first, in the app's own order, then the rest by name. */
 const ranked = (list, lang) =>
-  [...list].sort((a, b) => (staple.get(a.id) ?? 99) - (staple.get(b.id) ?? 99) || a.name[lang].localeCompare(b.name[lang], lang));
+  [...list].sort((a, b) => (staple.get(a.id) ?? 99) - (staple.get(b.id) ?? 99) || byName[lang].compare(a.name[lang], b.name[lang]));
 
 /** Every page that lists exercises. `parents` are the wider groups a crossing sits between. */
 export const GROUPS = [
@@ -142,12 +143,15 @@ export function shownInstead(e) {
 const moveOf = (e) => `${e.move}|${e.primary}|${e.secondary.join(',')}`;
 const moves = (e) => `data-move="${moveOf(e)}"`;
 
-export const figure = (lang, e) => {
+// On the page of a list a phone shows no figure (find.css), so it is not to fetch one either.
+const NOT_ON_PHONES = '<source media="(max-width: 860px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />';
+export const figure = (lang, e, { list = false } = {}) => {
   const t = EX[lang];
   const o = shownInstead(e);
   const name = o ? (o.name ?? o)[lang] : e.name[lang];
   const link = o?.slug ? `<a href="${pageUrl(lang, o.slug)}">${esc(o.name[lang])}</a>` : esc(name);
-  return `<figure class="fig"><div class="stage" data-figure data-pause="${esc(t.pause)}" data-play="${esc(t.play)}" data-hint="${esc(t.turn)}"><img src="${IMG}exercises/${e.slug}.webp" width="1200" height="900" alt="${esc(t.figureAlt(name))}" ${moves(e)} fetchpriority="high" decoding="async" /></div>${o ? `<figcaption>${t.shows(link, esc(e.name[lang]))}</figcaption>` : ''}</figure>`;
+  const img = `<img src="${IMG}exercises/${e.slug}.webp" width="1200" height="900" alt="${esc(t.figureAlt(name))}" ${moves(e)} fetchpriority="high" decoding="async" />`;
+  return `<figure class="fig"><div class="stage" data-figure data-pause="${esc(t.pause)}" data-play="${esc(t.play)}" data-hint="${esc(t.turn)}">${list ? `<picture>${NOT_ON_PHONES}${img}</picture>` : img}</div>${o ? `<figcaption>${t.shows(link, esc(e.name[lang]))}</figcaption>` : ''}</figure>`;
 };
 
 export const thumb = (e, size = 88) => `<img src="${IMG}exercises/s/${e.slug}.webp" width="${size}" height="${size}" alt="" ${moves(e)} loading="lazy" decoding="async" />`;
@@ -212,7 +216,10 @@ export function instead(e) {
     (staple.has(o.id) ? 3 : 0) + (movement(o) === movement(e) && movement(e) !== 'general' ? 3 : 0) + (o.equipment !== e.equipment ? 2 : 0) + (o.level === e.level ? 1 : 0);
   // The slug pair breaks ties, so neighbours do not all send the reader to the same six.
   const tie = (o) => [...`${e.slug}${o.slug}`].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
-  const pool = ALL.filter((o) => o.primary === e.primary && o.id !== e.id).sort((a, b) => score(b) - score(a) || tie(a) - tie(b));
+  const pool = ALL.filter((o) => o.primary === e.primary && o.id !== e.id)
+    .map((o) => ({ o, score: score(o), tie: tie(o) }))
+    .sort((a, b) => b.score - a.score || a.tie - b.tie)
+    .map((x) => x.o);
   const out = [];
   const tools = {};
   for (const o of pool) {
@@ -249,9 +256,10 @@ function page(lang, { slug, title, description, trail, body, campaign, nodes }) 
   const ui = UI[lang];
   const url = pageUrl(lang, slug);
   const base = graph(lang, ui, { url, title, description, trail });
+  const finds = body.includes('class="find"');
   return shell(lang, ui, {
     title, description, url, altUrl: pageUrl(other(lang), slug), body,
-    after: cta(lang, ui, campaign), styles: ['exercise.css'], scripts: slug ? ['figures.js'] : ['figures.js', 'find.js'],
+    after: cta(lang, ui, campaign), styles: ['exercise.css', ...(finds ? ['find.css'] : [])], scripts: ['figures.js', ...(finds ? ['find.js'] : [])],
     source: 'scripts/build-exercises.mjs from content/exercises.json and scripts/exercise-words.mjs',
     graphNodes: [...base, ...nodes(url)],
   });
@@ -326,41 +334,71 @@ function groupPage(lang, g) {
     : GROUPS.filter((o) => o.kind === 'cross' && (g.kind === 'muscle' ? o.muscle === g.muscle : o.gear === g.gear));
   if (g.gear === 'Bodyweight' && g.kind === 'gear') near.unshift(groupBySlug.get('home'));
   const listing = section(t.allH(lang === 'en' ? label[0].toLowerCase() + label.slice(1) : label), pics(lang, list));
-  const top = hero(lang, { trail: [...trail.slice(0, -1), [label]], h1: label, text, campaign: `list-${g.slug}`, aside: figure(lang, list.find((e) => !shownInstead(e)) ?? list[0]) });
+  const top = hero(lang, { trail: [...trail.slice(0, -1), [label]], h1: label, text, campaign: `list-${g.slug}`, extra: find(lang, g), aside: figure(lang, list.find((e) => !shownInstead(e)) ?? list[0], { list: true }) });
   // A crossing is already narrow, so its list comes first and its neighbours after. A whole muscle
   // or kind of equipment runs to 160 moves: the known ones and the narrower pages lead there.
-  const body = g.kind === 'cross'
-    ? [top, listing, section(t.browseH, groupCards(lang, near))]
+  const rest = g.kind === 'cross'
+    ? [listing, section(t.browseH, groupCards(lang, near))]
     : [
-        top,
         ...(known.length > 2 && g.list.length > 12 ? [section(t.startWith, `<p>${esc(t.startText)}</p>${pics(lang, known)}`)] : []),
         ...(near.length ? [section(t.narrow, groupCards(lang, near))] : []),
         listing,
         section(t.browseH, groupCards(lang, GROUPS.filter((o) => o.kind === g.kind && o !== g))),
       ];
-  return page(lang, { slug: g.slug, title, description, trail, body: body.join('\n\n'), campaign: `list-${g.slug}`, nodes: itemList(lang, list) });
+  return page(lang, { slug: g.slug, title, description, trail, body: `${top}\n\n${browse(lang, rest)}`, campaign: `list-${g.slug}`, nodes: itemList(lang, list) });
 }
 
 /** What else a search finds a move by: its name in the other language, and what people call it. */
 const findWords = (lang, e) => [...new Set([lang === 'ar' ? e.name.en : e.name.ar, ...e.aka, ...gymAr(e.name.en, e.name.ar)])].join(', ');
+
+// The filters' values, and what the address says: ?muscle=chest&gear=dumbbell&level=beginner.
+const value = (key) => key.toLowerCase();
+const LEVELS = ['Beginner', 'Intermediate', 'Advanced'];
+// The kind with the most moves first, and what fits no other kind last.
+const GEAR_PICKS = Object.keys(DATA.equipment)
+  .map((key) => [key, key === 'Other' ? 0 : ALL.filter(inGear(key)).length])
+  .sort((a, b) => b[1] - a[1])
+  .map(([key]) => key);
 
 /** What the search box reads (partials/find.js), one file for each language. Two thousand moves on the page itself made it 1.2 MB. */
 const findFile = (lang) => `go-img/exercises/find.${lang}.json`;
 const findIndex = Object.fromEntries(LANGS.map((lang) => [lang, JSON.stringify({
   muscles: Object.fromEntries(Object.keys(MUSCLES).map((m) => [m, [groupLabel(lang, groupBySlug.get(m)), [DATA.muscles[m].en, DATA.muscles[m].ar, mid('en', m), mid('ar', m), ...(m === 'back' ? ['lats', 'لاتس'] : [])].join(', ')]])),
   gear: Object.fromEntries(Object.entries(DATA.equipment).map(([g, words]) => [g, `${words.en}, ${words.ar}`])),
-  moves: ranked(ALL, lang).map((e) => [e.slug, e.name[lang], findWords(lang, e), moveOf(e), e.equipment, ...(staple.has(e.id) ? [1] : [])]),
+  levels: LEVELS.map(value),
+  moves: ranked(ALL, lang).map((e) => {
+    const row = [e.slug, e.name[lang], findWords(lang, e), moveOf(e), e.equipment, Number(staple.has(e.id)), LEVELS.indexOf(e.level), Number(atHome(e))];
+    while (!row.at(-1)) row.pop();
+    return row;
+  }),
 })]));
 
-// Hidden until find.js runs: with no script the lists below are the way in.
-const find = (lang) => {
+/** The search box and its filters. On the page of a group they start on that group. With no script they are hidden (exercise.css): the lists are the way in. */
+const find = (lang, g = {}) => {
+  const pick = (name, label, any, options, on = '') =>
+    `<select name="${name}" aria-label="${esc(label)}">${[['', any], ...options].map(([v, text]) => `<option value="${v}"${v === on ? ' selected' : ''}>${esc(text)}</option>`).join('')}</select>`;
   const t = EX[lang], version = createHash('sha256').update(findIndex[lang]).digest('hex').slice(0, 8);
-  return `      <form class="find" role="search" hidden data-img="${IMG}exercises/s/" data-list="${IMG}exercises/find.${lang}.json?v=${version}" data-root="${root(lang)}/">
+  return `      <form class="find" role="search" autocomplete="off" data-img="${IMG}exercises/s/" data-list="${IMG}exercises/find.${lang}.json?v=${version}" data-root="${root(lang)}/">
         <label for="q">${esc(t.findL)}</label>
         <input id="q" name="q" type="search" placeholder="${esc(t.findP)}" autocomplete="off" enterkeyhint="search" />
-        <p class="find-n" role="status" data-some="${esc(t.findSome)}" data-many="${esc(t.findMany)}" data-none="${esc(t.findNone)}" data-lost="${esc(t.findLost)}"></p>
+        <div class="find-by">
+          ${pick('muscle', t.primary, t.anyMuscle, Object.keys(MUSCLES).map((m) => [m, DATA.muscles[m][lang]]), g.muscle)}
+          ${pick('gear', t.gear, t.anyGear, [['home', t.noGear], ...GEAR_PICKS.map((key) => [value(key), DATA.equipment[key][lang]])], g.gear && value(g.gear))}
+          ${pick('level', t.level, t.anyLevel, LEVELS.map((key) => [value(key), DATA.levels[key][lang]]))}
+          <button type="button" class="find-clear" hidden>${esc(t.findClear)}</button>
+        </div>
+        <p class="find-n" role="status" data-some="${esc(t.findSome)}" data-wide="${esc(t.findWide)}" data-none="${esc(t.findNone)}" data-empty="${esc(t.findEmpty)}" data-wait="${esc(t.findWait)}" data-lost="${esc(t.findLost)}"></p>
       </form>`;
 };
+/** Where the answers go, and the lists they stand in for. */
+const browse = (lang, sections) =>
+  [
+    '      <ul class="cards pics found"></ul>',
+    `      <button type="button" class="found-more" hidden>${esc(EX[lang].findMore)}</button>`,
+    '      <div class="browse">',
+    ...sections,
+    '      </div>',
+  ].join('\n\n');
 
 /** The moves of a muscle most people look for: the ones programmes are built from, then the ones that have a name in the gym. */
 const KNOWN_MAX = 18;
@@ -378,14 +416,13 @@ function hubPage(lang) {
   const description = t.hubDescription(n);
   const trail = [[ui.brand, BASE], [t.library, root(lang)]];
   const body = [
-    hero(lang, { trail: [trail[0], [t.library]], h1: t.hubH1, text: t.hubLede(n), campaign: 'library', extra: find(lang), aside: figure(lang, ALL.find((e) => e.slug === 'barbell-bench-press')) }),
-    '      <ul class="cards pics found"></ul>',
-    '      <div class="browse">',
-    section(t.byMuscle, groupCards(lang, muscles)),
-    section(t.byGear, groupCards(lang, GROUPS.filter((g) => g.kind === 'gear'))),
-    ...muscles.map((g) => section(groupLabel(lang, g), `<ul class="az">${bestKnown(lang, g.list).map((e) => `<li><a href="${pageUrl(lang, e.slug)}">${esc(e.name[lang])}</a></li>`).join('')}</ul>
+    hero(lang, { trail: [trail[0], [t.library]], h1: t.hubH1, text: t.hubLede(n), campaign: 'library', extra: find(lang), aside: figure(lang, ALL.find((e) => e.slug === 'barbell-bench-press'), { list: true }) }),
+    browse(lang, [
+      section(t.byMuscle, groupCards(lang, muscles)),
+      section(t.byGear, groupCards(lang, GROUPS.filter((g) => g.kind === 'gear'))),
+      ...muscles.map((g) => section(groupLabel(lang, g), `<ul class="az">${bestKnown(lang, g.list).map((e) => `<li><a href="${pageUrl(lang, e.slug)}">${esc(e.name[lang])}</a></li>`).join('')}</ul>
         <p class="az-all"><a href="${pageUrl(lang, g.slug)}">${esc(t.seeAll(g.list.length, groupLabel(lang, g)))}</a></p>`)),
-    '      </div>',
+    ]),
     section(ui.moreH, `<p><a href="${featureUrl(lang, 'exercise-library')}">${esc(ui.allFeatures)}</a></p>`),
   ].join('\n\n');
   return page(lang, { slug: '', title, description, trail, body, campaign: 'library', nodes: itemList(lang, muscles.map((g) => ({ slug: g.slug, name: { [lang]: groupLabel(lang, g) } }))) });
@@ -402,7 +439,10 @@ export function buildAll() {
     for (const e of ALL) out.set(rel(lang, e.slug), exercisePage(lang, e));
   }
   for (const lang of LANGS) out.set(findFile(lang), findIndex[lang]);
-  const finish = (html) => applyPartials(html, { require: SITE }).replace(/<style>([\s\S]*?)<\/style>/g, (_, s) => `<style>${css(s)}</style>`);
+  // Four thousand pages share a handful of style blocks: each is minified once.
+  const small = new Map();
+  const once = (s) => small.get(s) ?? small.set(s, css(s)).get(s);
+  const finish = (html) => applyPartials(html, { require: SITE }).replace(/<style>([\s\S]*?)<\/style>/g, (_, s) => `<style>${once(s)}</style>`);
   return new Map([...out].map(([k, v]) => [k, k.endsWith('.json') ? `${v}\n` : localImages(finish(v), k)]));
 }
 
