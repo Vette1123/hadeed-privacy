@@ -92,6 +92,12 @@ test('no feature page says the app can be had from Google Play during the closed
   assert.doesNotMatch(text, /App Store (or|and) Google Play|App Store (أو |و)Google Play/);
 });
 
+// 31 Dec: 1.17.0 replaced the drawings with 3D figures, and one Arabic sentence kept the old words.
+test('no feature page describes the exercises as drawings', () => {
+  const text = JSON.stringify([FEATURES, UI]);
+  assert.doesNotMatch(text, /drawn figure|drawn as a figure|رسومها المتحركة|رسمه المتحرك|برسم متحرك|شخصية مرسومة/);
+});
+
 // 27 Dec: three places called the videos the only thing that needs a connection. The AI coach asks an
 // online provider.
 test('the AI coach is named wherever a page says what needs a connection', () => {

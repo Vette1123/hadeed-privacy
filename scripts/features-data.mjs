@@ -112,17 +112,17 @@ export const FEATURES = [
       name: 'Exercise library',
       h1: '2,100+ exercises, with figures that move',
       title: 'Exercise Library: 2,100+ Exercises | Hadeed',
-      description: 'Over 1,500 exercises come with a drawn figure that loops through the rep, plus form steps, common mistakes and the muscles worked. Gym or home equipment.',
-      lede: 'A name is not a movement. Each exercise loops as a drawn figure, so you see the rep before you do it.',
+      description: 'Every exercise has a 3D figure that moves through the rep and turns when you drag it, plus form steps, common mistakes and the muscles worked. Free.',
+      lede: 'A name is not a movement. A 3D figure acts out each exercise, so you see the rep before you do it.',
       points: [
-        'More than 2,100 exercises, over 1,500 of them drawn as a figure that loops through the rep.',
+        'More than 2,100 exercises, each with a 3D figure you can turn to see the rep from any side.',
         'Form steps for each one, and the mistakes people make.',
         'The muscles each exercise works.',
         'Barbell, dumbbell, machine, cable, kettlebell, band and bodyweight.',
         'A home gym with one pair of dumbbells works as well as a full gym floor.',
       ],
       faq: [
-        ['How many exercises does Hadeed have?', 'More than 2,100. Over 1,500 come with a drawn figure that loops through the rep.'],
+        ['How many exercises does Hadeed have?', 'More than 2,100, each with its own 3D figure that moves through the rep.'],
         ['Does each exercise show proper form?', 'Yes. Each one has form steps, the common mistakes and the muscles it works.'],
         ['Can I train at home with it?', 'Yes. The library covers dumbbells, bands, kettlebells and bodyweight as well as gym machines.'],
       ],
@@ -131,17 +131,17 @@ export const FEATURES = [
       name: 'مكتبة التمارين',
       h1: 'أكثر من 2100 تمرين، بشخصيات تتحرك',
       title: 'مكتبة تمارين الجيم: أكثر من 2100 تمرين | حديد',
-      description: 'أكثر من 1500 تمرين بشخصية مرسومة تكرر الحركة، مع خطوات الأداء والأخطاء الشائعة والعضلات العاملة. بأدوات الجيم أو البيت. مجاني وبدون إنترنت.',
-      lede: 'الاسم وحده لا يشرح الحركة. كل تمرين يتكرر كشخصية مرسومة، فترى الأداء قبل أن تبدأ.',
+      description: 'لكل تمرين مجسّم 3D يؤدي الحركة وتديره بإصبعك، مع خطوات الأداء والأخطاء الشائعة والعضلات العاملة. بأدوات الجيم أو البيت. مجاني وبدون إنترنت.',
+      lede: 'الاسم وحده لا يشرح الحركة. لكل تمرين مجسّم 3D يؤديه أمامك، فترى الأداء قبل أن تبدأ.',
       points: [
-        'أكثر من 2100 تمرين، منها أكثر من 1500 بشخصية مرسومة تكرر الحركة.',
+        'أكثر من 2100 تمرين، لكل منها مجسّم 3D تديره لترى الحركة من أي جهة.',
         'خطوات أداء لكل تمرين، والأخطاء الشائعة.',
         'العضلات التي يعمل عليها كل تمرين.',
         'بار ودمبل وأجهزة وكابل وكيتلبل وأحزمة مطاطية ووزن الجسم.',
         'جيم منزلي بزوج دمبل يعمل مثل صالة كاملة.',
       ],
       faq: [
-        ['كم تمرينًا في حديد؟', 'أكثر من 2100 تمرين، منها أكثر من 1500 بشخصية مرسومة تكرر الحركة.'],
+        ['كم تمرينًا في حديد؟', 'أكثر من 2100 تمرين، لكل منها مجسّم 3D تديره لترى الحركة من أي جهة.'],
         ['هل يشرح كل تمرين طريقة الأداء الصحيحة؟', 'نعم. لكل تمرين خطوات أداء والأخطاء الشائعة والعضلات العاملة.'],
         ['هل أستطيع التمرين في البيت به؟', 'نعم. المكتبة تشمل الدمبل والأحزمة المطاطية والكيتلبل ووزن الجسم إلى جانب أجهزة الجيم.'],
       ],
@@ -249,12 +249,12 @@ export const FEATURES = [
         'Each day with its moves, sets, reps and rest written in.',
         'A warm-up before and a cool-down after, step by step.',
         'A video of each session, in English or Arabic.',
-        'Every move drawn as a figure that loops through the rep, with form steps.',
+        'Every move acted out by a 3D figure, with form steps.',
       ],
       faq: [
         ['I have never trained. Where do I start?', 'Pick the days you can train and Hadeed gives you a full body plan, with sets, reps and rest written in for each day.'],
         ['Will the plan change as I train more days?', 'Yes. It grows into upper/lower and splits as the days go up.'],
-        ['How do I know how to do a move?', 'Each move is drawn as a figure that loops through the rep, with form steps and common mistakes, and each session has a video.'],
+        ['How do I know how to do a move?', 'A 3D figure acts out each move, with form steps and common mistakes, and each session has a video.'],
       ],
     },
     ar: {
@@ -268,12 +268,12 @@ export const FEATURES = [
         'كل يوم بتمارينه ومجموعاته وتكراراته وراحته مكتوبة.',
         'إحماء قبل التمرين وتهدئة بعده، خطوة بخطوة.',
         'فيديو لكل جلسة، بالعربية أو بالإنجليزية.',
-        'كل تمرين مرسوم كشخصية تكرر الحركة، مع خطوات الأداء.',
+        'لكل تمرين مجسّم 3D يؤدي الحركة، مع خطوات الأداء.',
       ],
       faq: [
         ['لم أتمرن من قبل. من أين أبدأ؟', 'اختر الأيام التي تستطيع التدريب فيها، ويعطيك حديد خطة للجسم كامل مع المجموعات والتكرارات والراحة لكل يوم.'],
         ['هل تتغير الخطة إذا زادت أيام تمريني؟', 'نعم. تتحول إلى علوي وسفلي وتقسيمات كلما زادت الأيام.'],
-        ['كيف أعرف طريقة أداء التمرين؟', 'كل تمرين مرسوم كشخصية تكرر الحركة، مع خطوات الأداء والأخطاء الشائعة، ولكل جلسة فيديو.'],
+        ['كيف أعرف طريقة أداء التمرين؟', 'لكل تمرين مجسّم 3D يؤدي الحركة، مع خطوات الأداء والأخطاء الشائعة، ولكل جلسة فيديو.'],
       ],
     },
   },
@@ -380,7 +380,7 @@ export const UI = {
     shotAlt: {
       week: 'The Hadeed week plan: days trained over six weeks and the sessions for this week',
       session: 'A Hadeed session in progress: bench press sets, reps, weight and the coach cue',
-      exercise: 'The Hadeed bench press page: the drawn figure, muscles worked and form steps',
+      exercise: 'The Hadeed bench press page: the 3D figure, muscles worked and form steps',
       progress: 'The Hadeed progress screen: bodyweight, measurements and a consistency heatmap',
       food: 'The Hadeed food diary: calories left today with protein, carbs and fat',
     },
@@ -391,7 +391,7 @@ export const UI = {
     dir: 'rtl', locale: 'ar_EG', brand: 'حديد',
     features: 'المزايا', breadcrumb: 'مسار التنقل', crumbDownload: 'تحميل حديد',
     whatH: 'ماذا يفعل', faqH: 'أسئلة شائعة', moreH: 'المزيد في حديد', allFeatures: 'كل مزايا حديد',
-    exercises: 'مكتبة التمارين', exercisesLede: 'مئات من تمارين الجيم والبيت برسم متحرك وخطوات واضحة والأخطاء الشائعة. متاحة للقراءة دون التطبيق.',
+    exercises: 'مكتبة التمارين', exercisesLede: 'أكثر من 2000 تمرين للجيم والبيت بمجسّمات 3D وخطوات واضحة والأخطاء الشائعة. متاحة للقراءة دون التطبيق.',
     ctaH: 'اعرف ماذا تتدرب اليوم.', ctaMeta: 'مجاني · بلا إعلانات · بدون حساب', downloadAria: 'تحميل حديد',
     appleAlt: 'حمّل من App Store', playAlt: 'احصل عليه من Google Play', playImg: 'google-play-ar.png',
     hubTitle: 'مزايا حديد: مخطط وسجل تمارين الجيم والسعرات',
@@ -401,7 +401,7 @@ export const UI = {
     shotAlt: {
       week: 'خطة الأسبوع في حديد: أيام التمرين في آخر ستة أسابيع وجلسات هذا الأسبوع',
       session: 'جلسة جارية في حديد: مجموعات البنش برس والتكرارات والوزن ونصيحة المدرب',
-      exercise: 'صفحة البنش برس في حديد: الشخصية المرسومة والعضلات العاملة وخطوات الأداء',
+      exercise: 'صفحة البنش برس في حديد: المجسّم 3D والعضلات العاملة وخطوات الأداء',
       progress: 'شاشة التقدم في حديد: وزن الجسم والقياسات وخريطة الاستمرارية',
       food: 'يوميات الطعام في حديد: السعرات المتبقية اليوم مع البروتين والكربوهيدرات والدهون',
     },
@@ -416,16 +416,16 @@ export const UI = {
 // YouTube). `h` overrides the section heading where offline is the page's own subject.
 const DEPTH = {
   'workout-planner': {
-    en: { p: 'The plan is built on your phone, so it works with no signal. Every move in it, with its drawn figure and form steps, is inside the app. Only the session videos need a connection: they open on YouTube.', faq: ['Can I change the day my week starts?', 'Yes. Your week starts on the day you choose.'] },
-    ar: { p: 'تُبنى الخطة على هاتفك، فتعمل دون إنترنت. كل تمرين فيها، برسمه المتحرك وخطوات أدائه، موجود داخل التطبيق. فقط فيديوهات الجلسات تحتاج إلى اتصال، لأنها تُفتح على يوتيوب.', faq: ['هل أستطيع تغيير يوم بداية الأسبوع؟', 'نعم. يبدأ أسبوعك من اليوم الذي تختاره.'] },
+    en: { p: 'The plan is built on your phone, so it works with no signal. Every move in it, with its 3D figure and form steps, is inside the app. Only the session videos need a connection: they open on YouTube.', faq: ['Can I change the day my week starts?', 'Yes. Your week starts on the day you choose.'] },
+    ar: { p: 'تُبنى الخطة على هاتفك، فتعمل دون إنترنت. كل تمرين فيها، بمجسّمه 3D وخطوات أدائه، موجود داخل التطبيق. فقط فيديوهات الجلسات تحتاج إلى اتصال، لأنها تُفتح على يوتيوب.', faq: ['هل أستطيع تغيير يوم بداية الأسبوع؟', 'نعم. يبدأ أسبوعك من اليوم الذي تختاره.'] },
   },
   'gym-workout-log': {
     en: { p: 'Logging never waits on a connection: sets, the rest timer and your notes save on your phone the moment you tap. A Wear OS app can run the session from your watch.', faq: ['Can I log supersets?', 'Yes. Pair exercises into a superset and log them together.'] },
     ar: { p: 'التسجيل لا ينتظر الاتصال أبدًا: المجموعات ومؤقت الراحة وملاحظاتك تُحفظ على هاتفك لحظة الضغط. ويمكن تشغيل الجلسة من ساعتك عبر تطبيق Wear OS.', faq: ['هل أستطيع تسجيل المجموعات المتعاقبة (سوبر سِت)؟', 'نعم. اجمع التمارين في مجموعة متعاقبة وسجّلها معًا.'] },
   },
   'exercise-library': {
-    en: { p: 'The 2,100+ exercises and their drawn figures are inside the app, so the library opens in a basement gym with no signal. Search, form steps and muscles all work offline.', faq: ['What equipment does it cover?', 'Barbell, dumbbell, machine, cable, kettlebell, band and bodyweight.'] },
-    ar: { p: 'أكثر من 2100 تمرين برسومها المتحركة موجودة داخل التطبيق، فتفتح المكتبة في جيم تحت الأرض بلا إشارة. البحث وخطوات الأداء والعضلات كلها تعمل دون إنترنت.', faq: ['ما المعدات التي تغطيها؟', 'البار والدمبل والأجهزة والكابل والكيتل بل والأحبال المطاطية ووزن الجسم.'] },
+    en: { p: 'The 2,100+ exercises and their 3D figures are inside the app, so the library opens in a basement gym with no signal. Search, form steps and muscles all work offline.', faq: ['What equipment does it cover?', 'Barbell, dumbbell, machine, cable, kettlebell, band and bodyweight.'] },
+    ar: { p: 'أكثر من 2100 تمرين بمجسّماتها 3D موجودة داخل التطبيق، فتفتح المكتبة في جيم تحت الأرض بلا إشارة. البحث وخطوات الأداء والعضلات كلها تعمل دون إنترنت.', faq: ['ما المعدات التي تغطيها؟', 'البار والدمبل والأجهزة والكابل والكيتل بل والأحبال المطاطية ووزن الجسم.'] },
   },
   'progress-tracker': {
     en: { p: 'Records, 1RM and charts are worked out on your phone from your own log, so they update the second you finish a set, signal or not. Your log is never sent to a server.', faq: ['Does it show which muscles I skip?', 'Yes. A muscle map shows what you have been training and what you have been skipping.'] },
@@ -437,7 +437,7 @@ const DEPTH = {
   },
   'beginner-workout-plan': {
     en: { p: 'The plan, the moves and their figures are all inside the app and work with no signal. The session videos, in English or Arabic, open on YouTube and need a connection.', faq: ['Is the beginner plan free?', 'Yes. Hadeed is free, with no ads and nothing behind a paywall.'] },
-    ar: { p: 'الخطة والتمارين ورسومها كلها داخل التطبيق وتعمل دون إنترنت. أما فيديوهات الجلسات، بالعربية أو الإنجليزية، فتُفتح على يوتيوب وتحتاج إلى اتصال.', faq: ['هل خطة المبتدئين مجانية؟', 'نعم. حديد مجاني، بلا إعلانات ولا شيء مدفوع.'] },
+    ar: { p: 'الخطة والتمارين ومجسّماتها كلها داخل التطبيق وتعمل دون إنترنت. أما فيديوهات الجلسات، بالعربية أو الإنجليزية، فتُفتح على يوتيوب وتحتاج إلى اتصال.', faq: ['هل خطة المبتدئين مجانية؟', 'نعم. حديد مجاني، بلا إعلانات ولا شيء مدفوع.'] },
   },
   'custom-routines': {
     en: { p: 'Routines are built and stored on your phone, so you can plan a new split on a plane and train it in a gym with no signal.', faq: ['Can I mix my routines with the plan?', 'Yes. Your routines go on the same week as the plan.'] },
@@ -476,7 +476,7 @@ const MORE = {
       ],
       sections: [
         ['Who the weekly planner is for', 'It is for anyone who has stood on a gym floor wondering what comes next, and for anyone whose week keeps changing. If you can train three days, you pick three. If next month you can manage five, you pick five and the plan is rebuilt around them. Nothing asks you to keep a schedule you cannot keep. Your week also starts on the day you choose, so the week view reads the way you actually live it. If you already run your own program, custom routines sit on this same week.'],
-        ['One training day, start to finish', 'Open today\'s day and it starts with a warm-up, written step by step. Then come the moves in order, each with its sets, reps and rest, and each shown as a drawn figure that loops through the rep. When the last move is done there is a cool-down, again step by step. Finish only some of it and the week records that honestly: a day with 3 of its 6 moves done shows as part done, not as done and not as missed.'],
+        ['One training day, start to finish', 'Open today\'s day and it starts with a warm-up, written step by step. Then come the moves in order, each with its sets, reps and rest, and each acted out by a 3D figure. When the last move is done there is a cool-down, again step by step. Finish only some of it and the week records that honestly: a day with 3 of its 6 moves done shows as part done, not as done and not as missed.'],
         ['What the planner does not do', 'Hadeed plans and records. It does not coach your body toward a number, and nothing on this page promises a result from following it. It does not need an account, so there is nothing to sign in to. Only the session videos, which open on YouTube, and the optional AI coach need a connection. If you have an injury or a health condition, ask a qualified person before you start any program, this one included.'],
       ],
       faq: [
@@ -495,7 +495,7 @@ const MORE = {
       ],
       sections: [
         ['لمن هذا المخطط الأسبوعي', 'هو لكل من وقف في صالة الجيم وتساءل ماذا يفعل بعد ذلك، ولكل من يتغير أسبوعه باستمرار. إن كنت تستطيع التدريب ثلاثة أيام فاختر ثلاثة، وإن استطعت الشهر القادم خمسة فاختر خمسة وتُعاد الخطة حول أيامك الجديدة. لا شيء يطلب منك جدولًا لا تقدر على الالتزام به. ويبدأ أسبوعك من اليوم الذي تختاره، فتُقرأ شاشة الأسبوع كما تعيشه فعلًا. وإن كنت تتبع برنامجك الخاص فالروتينات الخاصة تُوضع على الأسبوع نفسه.'],
-        ['يوم تدريب واحد من أوله إلى آخره', 'عند فتح يوم اليوم تبدأ بإحماء مكتوب خطوة بخطوة. ثم تأتي التمارين بالترتيب، لكل منها مجموعاته وتكراراته وراحته، وكل منها معروض كشخصية مرسومة تكرر الحركة. وبعد آخر تمرين تأتي تهدئة، خطوة بخطوة أيضًا. وإن أنهيت جزءًا فقط سجّل الأسبوع ذلك بصدق: يوم أُنجز منه 3 من 6 تمارين يظهر جزئيًا، لا مكتملًا ولا فائتًا.'],
+        ['يوم تدريب واحد من أوله إلى آخره', 'عند فتح يوم اليوم تبدأ بإحماء مكتوب خطوة بخطوة. ثم تأتي التمارين بالترتيب، لكل منها مجموعاته وتكراراته وراحته، ولكل منها مجسّم 3D يؤديه أمامك. وبعد آخر تمرين تأتي تهدئة، خطوة بخطوة أيضًا. وإن أنهيت جزءًا فقط سجّل الأسبوع ذلك بصدق: يوم أُنجز منه 3 من 6 تمارين يظهر جزئيًا، لا مكتملًا ولا فائتًا.'],
         ['ما لا يفعله المخطط', 'حديد يخطط ويسجل. هو لا يقود جسمك نحو رقم معين، ولا يعد هذا الموقع بنتيجة من اتباعه. ولا يحتاج إلى حساب، فليس هناك ما تسجل الدخول إليه. ولا يحتاج إلى اتصال سوى فيديوهات الجلسات، لأنها تُفتح على يوتيوب، ومدرّب الذكاء الاصطناعي الاختياري. وإن كانت لديك إصابة أو حالة صحية فاسأل مختصًا قبل أن تبدأ أي برنامج، ومنه هذا البرنامج.'],
       ],
       faq: [
@@ -552,18 +552,18 @@ const MORE = {
       how: [
         'Open More, then Exercises.',
         'Search by name, or filter by the equipment you have.',
-        'Open an exercise and watch the drawn figure loop through the rep.',
+        'Open an exercise, watch the 3D figure move through the rep, and drag it to see the other side.',
         'Read the form steps, the mistakes people make and the muscles it works.',
         'Pick the moves that suit your equipment: one pair of dumbbells covers a lot of them.',
       ],
       sections: [
-        ['Seeing the movement, not just a name', 'A name like Romanian deadlift or cable row tells a beginner very little, and a still photo shows one instant of a movement that has a start, a middle and an end. In Hadeed, over 1,500 of the 2,100+ exercises are a drawn figure that loops through the whole rep, so you see the path of the weight before you pick it up. The drawing is a standard rep. It cannot see your body, so treat it as a reference, not a verdict on your own form.'],
+        ['Seeing the movement, not just a name', 'A name like Romanian deadlift or cable row tells a beginner very little, and a still photo shows one instant of a movement that has a start, a middle and an end. In Hadeed, each of the 2,100+ exercises has a 3D figure that moves through the whole rep, so you see the path of the weight before you pick it up. Drag it to look from the side, the front or behind. The figure shows a standard rep. It cannot see your body, so treat it as a reference, not a verdict on your own form.'],
         ['Form steps, mistakes and muscles', 'Under the figure, each exercise lists its form steps in order, then the mistakes people make, then the muscles it works. That is the part you read once, standing at the machine, before the first set. The muscle list also helps when you build a routine: you can see what a move works before you add it. None of this replaces a coach who can watch you, and if a movement hurts, stop and ask someone qualified.'],
         ['Gym equipment or a home setup', 'The library covers barbell, dumbbell, machine, cable, kettlebell, band and bodyweight, so it is not written for one kind of gym. A home gym with one pair of dumbbells works as well as a full gym floor, because the exercises that fit your equipment are in there too. It is all inside the app, so it opens in a gym with no signal, and the exercises feed the plan, your routines and your log.'],
       ],
       faq: [
-        ['Do I need internet to see the exercises?', 'No. The exercises and their drawn figures are inside the app, so the library opens with no signal.'],
-        ['Are the exercises photos or videos?', 'Over 1,500 are a drawn figure that loops through the rep. The session videos are separate and open on YouTube.'],
+        ['Do I need internet to see the exercises?', 'No. The exercises and their 3D figures are inside the app, so the library opens with no signal.'],
+        ['Are the exercises photos or videos?', 'Neither. Each one is a 3D figure that moves through the rep. The session videos are separate and open on YouTube.'],
         ['Can I find exercises that need no equipment?', 'Yes. Bodyweight exercises are in the library alongside dumbbell, band, kettlebell, cable, machine and barbell moves.'],
         ['Does it tell me which muscles an exercise works?', 'Yes. Every exercise lists the muscles it works, next to its form steps and common mistakes.'],
       ],
@@ -572,18 +572,18 @@ const MORE = {
       how: [
         'افتح المزيد ثم التمارين.',
         'ابحث بالاسم، أو صفِّ بحسب المعدات التي لديك.',
-        'افتح تمرينًا وشاهد الشخصية المرسومة تكرر الحركة.',
+        'افتح تمرينًا وشاهد المجسّم يؤدي الحركة، واسحبه لتراها من الجهة الأخرى.',
         'اقرأ خطوات الأداء والأخطاء الشائعة والعضلات العاملة.',
         'اختر التمارين المناسبة لمعداتك: زوج دمبل واحد يغطي الكثير منها.',
       ],
       sections: [
-        ['ترى الحركة لا الاسم فقط', 'اسم مثل الرفعة الميتة الرومانية أو سحب الكابل لا يقول للمبتدئ الكثير، والصورة الثابتة تعرض لحظة واحدة من حركة لها بداية ووسط ونهاية. في حديد أكثر من 1500 تمرين من أصل أكثر من 2100 هي شخصية مرسومة تكرر الحركة كاملة، فترى مسار الوزن قبل أن تحمله. والرسم يمثل تكرارًا معياريًا، ولا يرى جسمك، فاعتبره مرجعًا لا حكمًا على أدائك أنت.'],
+        ['ترى الحركة لا الاسم فقط', 'اسم مثل الرفعة الميتة الرومانية أو سحب الكابل لا يقول للمبتدئ الكثير، والصورة الثابتة تعرض لحظة واحدة من حركة لها بداية ووسط ونهاية. في حديد لكل تمرين من أكثر من 2100 تمرين مجسّم 3D يؤدي الحركة كاملة، فترى مسار الوزن قبل أن تحمله. اسحبه لترى الحركة من الجانب أو من الأمام أو من الخلف. والمجسّم يؤدي تكرارًا معياريًا، ولا يرى جسمك، فاعتبره مرجعًا لا حكمًا على أدائك أنت.'],
         ['خطوات الأداء والأخطاء والعضلات', 'تحت الشخصية يعرض كل تمرين خطوات أدائه بالترتيب، ثم الأخطاء التي يقع فيها الناس، ثم العضلات التي يعمل عليها. وهذا ما تقرؤه مرة واحدة وأنت واقف عند الجهاز، قبل المجموعة الأولى. وتفيدك قائمة العضلات أيضًا عند بناء روتين، فترى ما يعمل عليه التمرين قبل أن تضيفه. ولا يغني ذلك عن مدرب يراقبك، وإن آلمتك حركة فتوقف واسأل مختصًا.'],
         ['معدات الجيم أو تجهيز البيت', 'تشمل المكتبة البار والدمبل والأجهزة والكابل والكيتلبل والأحزمة المطاطية ووزن الجسم، فهي ليست مكتوبة لنوع واحد من الصالات. وجيم منزلي بزوج دمبل يعمل مثل صالة كاملة، لأن التمارين المناسبة لمعداتك موجودة فيها أيضًا. وكل ذلك داخل التطبيق، فيُفتح في جيم بلا إشارة، وتغذي التمارين الخطة والروتينات والسجل.'],
       ],
       faq: [
-        ['هل أحتاج إلى إنترنت لأرى التمارين؟', 'لا. التمارين ورسومها المتحركة داخل التطبيق، فتُفتح المكتبة دون إشارة.'],
-        ['هل التمارين صور أم فيديوهات؟', 'أكثر من 1500 منها شخصية مرسومة تكرر الحركة. أما فيديوهات الجلسات فمنفصلة وتُفتح على يوتيوب.'],
+        ['هل أحتاج إلى إنترنت لأرى التمارين؟', 'لا. التمارين ومجسّماتها داخل التطبيق، فتُفتح المكتبة دون إشارة.'],
+        ['هل التمارين صور أم فيديوهات؟', 'لا هذا ولا ذاك. كل تمرين مجسّم 3D يؤدي الحركة. أما فيديوهات الجلسات فمنفصلة وتُفتح على يوتيوب.'],
         ['هل أجد تمارين لا تحتاج إلى معدات؟', 'نعم. تمارين وزن الجسم موجودة في المكتبة إلى جانب تمارين الدمبل والأحزمة والكيتلبل والكابل والأجهزة والبار.'],
         ['هل يخبرني بالعضلات التي يعمل عليها التمرين؟', 'نعم. كل تمرين يعرض العضلات التي يعمل عليها، بجانب خطوات أدائه وأخطائه الشائعة.'],
       ],
@@ -711,7 +711,7 @@ const MORE = {
         ['كم يومًا في الأسبوع يختار المبتدئ؟', 'اختر الأيام التي تستطيع المواظبة عليها فعلًا. يقبل حديد من يوم إلى سبعة أيام ويبني الخطة حولها.'],
         ['هل أستطيع تنفيذ خطة المبتدئين في البيت؟', 'نعم. قل إنك تتدرب في البيت فتُكتب الخطة للبيت، بالتمارين التي تناسب معداتك.'],
         ['ماذا لو أردت ترك الخطة لاحقًا؟', 'يمكنك بناء روتيناتك الخاصة، من الدفع والسحب والأرجل إلى 5x5، ووضعها على أسبوع الخطة نفسه.'],
-        ['هل تعمل خطة المبتدئين دون إنترنت؟', 'نعم. الخطة والتمارين ورسومها داخل التطبيق. فقط فيديوهات الجلسات تحتاج إلى اتصال.'],
+        ['هل تعمل خطة المبتدئين دون إنترنت؟', 'نعم. الخطة والتمارين ومجسّماتها داخل التطبيق. فقط فيديوهات الجلسات تحتاج إلى اتصال.'],
       ],
     },
   },
@@ -767,7 +767,7 @@ const MORE = {
         'Coming from another workout app? Use Import from another app in Settings.',
       ],
       sections: [
-        ['What works with no signal', 'The plan is built on your phone, and so are the logging, the rest timer, your routines, the food diary and your progress charts. The 2,100+ exercises and their drawn figures are inside the app. That is why Hadeed opens instantly in a basement gym, on a plane or anywhere else the signal drops, and never waits on a connection. Only the session videos, which open on YouTube, and the optional AI coach need one.'],
+        ['What works with no signal', 'The plan is built on your phone, and so are the logging, the rest timer, your routines, the food diary and your progress charts. The 2,100+ exercises and their 3D figures are inside the app. That is why Hadeed opens instantly in a basement gym, on a plane or anywhere else the signal drops, and never waits on a connection. Only the session videos, which open on YouTube, and the optional AI coach need one.'],
         ['What stays on your phone', 'Your training history lives on your phone. There is no account, no email, no ads and nothing behind a paywall. Anonymous usage statistics and crash reports, which help fix bugs, are sent when there is a connection, and they never include your workouts, weights, notes or food. One limit follows from having no account: your history does not follow you to a new phone by itself, which is what the backup file is for.'],
         ['Backups, exports and moving in', 'Back up everything to one file whenever you want, and restore it on another phone. Export a CSV and the sessions open in any spreadsheet. If you are moving from another workout app, Hadeed imports the common export formats, so your history comes with you instead of starting at zero. The app is available in 30 languages, including full right-to-left Arabic, and has big buttons, a dark or light theme and a screen that can stay on mid-set.'],
       ],
@@ -787,7 +787,7 @@ const MORE = {
         'قادم من تطبيق تمارين آخر؟ استخدم الاستيراد من تطبيق آخر في الإعدادات.',
       ],
       sections: [
-        ['ما الذي يعمل دون إشارة', 'تُبنى الخطة على هاتفك، وكذلك التسجيل ومؤقت الراحة وروتيناتك ويوميات الطعام ورسوم تقدمك. وأكثر من 2100 تمرين برسومها المتحركة داخل التطبيق. لهذا يفتح حديد فورًا في جيم تحت الأرض أو في الطائرة أو أي مكان تنقطع فيه الإشارة، ولا ينتظر اتصالًا أبدًا. ولا يحتاج إلى اتصال سوى فيديوهات الجلسات التي تُفتح على يوتيوب ومدرّب الذكاء الاصطناعي الاختياري.'],
+        ['ما الذي يعمل دون إشارة', 'تُبنى الخطة على هاتفك، وكذلك التسجيل ومؤقت الراحة وروتيناتك ويوميات الطعام ورسوم تقدمك. وأكثر من 2100 تمرين بمجسّماتها 3D داخل التطبيق. لهذا يفتح حديد فورًا في جيم تحت الأرض أو في الطائرة أو أي مكان تنقطع فيه الإشارة، ولا ينتظر اتصالًا أبدًا. ولا يحتاج إلى اتصال سوى فيديوهات الجلسات التي تُفتح على يوتيوب ومدرّب الذكاء الاصطناعي الاختياري.'],
         ['ما الذي يبقى على هاتفك', 'تاريخك التدريبي يعيش على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع. وتُرسل إحصاءات الاستخدام المجهولة وتقارير الأعطال، التي تساعد في إصلاح الأخطاء، عند وجود اتصال، ولا تتضمن أبدًا تمارينك أو أوزانك أو ملاحظاتك أو طعامك. وتنتج عن غياب الحساب حدود واحدة: تاريخك لا ينتقل إلى هاتف جديد من تلقاء نفسه، ولهذا وُجد ملف النسخ الاحتياطي.'],
         ['النسخ الاحتياطي والتصدير والانتقال إلى حديد', 'انسخ كل شيء احتياطيًا في ملف واحد متى شئت، واستعده على هاتف آخر. وصدّر ملف CSV فتُفتح الجلسات في أي جدول بيانات. وإن كنت قادمًا من تطبيق تمارين آخر فيستورد حديد صيغ التصدير الشائعة، فيأتي تاريخك معك بدل أن تبدأ من الصفر. والتطبيق متاح بـ30 لغة، منها العربية بدعم كامل لاتجاه اليمين إلى اليسار، وفيه أزرار كبيرة ومظهر داكن أو فاتح وشاشة يمكن إبقاؤها مضاءة أثناء المجموعة.'],
       ],
@@ -819,11 +819,11 @@ UI.en.hubIntroH = 'What Hadeed is';
 UI.ar.hubIntroH = 'ما هو حديد';
 UI.en.hubIntro = [
   'Hadeed is a gym workout tracker and planner that works offline. Open it, pick the days you can train, at the gym or at home, and it lays out the week: what to train each day, how many sets and reps, and how long to rest. Then it tracks each day as you go, so the plan and the log are one thing and not two.',
-  'It shows every move as a drawn figure that loops through the rep, logs your sets with a rest timer that starts itself, and counts your calories next to your training. Records, an estimated 1RM, charts and a muscle map come from the sets you log. It is made for beginners who want to be told what to do today, for lifters chasing progressive overload, and for anyone who kept a gym log in a notebook.',
+  'It shows every move with a 3D figure you can turn, logs your sets with a rest timer that starts itself, and counts your calories next to your training. Records, an estimated 1RM, charts and a muscle map come from the sets you log. It is made for beginners who want to be told what to do today, for lifters chasing progressive overload, and for anyone who kept a gym log in a notebook.',
   'Your training stays on your phone. There is no account, no email, no ads and nothing behind a paywall, and it works without signal. It is on the App Store, and in a closed test on Android, in 30 languages, including right-to-left Arabic. Hadeed is Arabic for iron. Each page below goes into one part of the app.',
 ];
 UI.ar.hubIntro = [
   'حديد تطبيق لتسجيل تمارين الجيم وتخطيطها يعمل دون إنترنت. افتحه واختر الأيام التي تستطيع التدريب فيها، في الجيم أو في البيت، فيرتب لك الأسبوع: ماذا تتدرب كل يوم، وكم مجموعة وتكرارًا، وكم تستريح. ثم يتابع كل يوم أثناء التقدم، فتكون الخطة والسجل شيئًا واحدًا لا شيئين.',
-  'يعرض كل تمرين كشخصية مرسومة تكرر الحركة، ويسجل مجموعاتك بمؤقت راحة يبدأ تلقائيًا، ويحسب سعراتك بجانب تمرينك. والأرقام القياسية وتقدير 1RM والرسوم البيانية وخريطة العضلات كلها تأتي من المجموعات التي تسجلها. وهو مصنوع للمبتدئين الذين يريدون أن يُقال لهم ماذا يفعلون اليوم، وللمتدربين الذين يطاردون التحميل التدريجي، ولكل من كان يدوّن تمارينه في دفتر.',
+  'يعرض كل تمرين بمجسّم 3D يؤدي الحركة، ويسجل مجموعاتك بمؤقت راحة يبدأ تلقائيًا، ويحسب سعراتك بجانب تمرينك. والأرقام القياسية وتقدير 1RM والرسوم البيانية وخريطة العضلات كلها تأتي من المجموعات التي تسجلها. وهو مصنوع للمبتدئين الذين يريدون أن يُقال لهم ماذا يفعلون اليوم، وللمتدربين الذين يطاردون التحميل التدريجي، ولكل من كان يدوّن تمارينه في دفتر.',
   'تدريبك يبقى على هاتفك. لا حساب ولا بريد إلكتروني ولا إعلانات ولا شيء خلف اشتراك مدفوع، ويعمل بدون إشارة. وهو متاح على App Store، وفي اختبار مغلق على أندرويد، بـ30 لغة، منها العربية من اليمين إلى اليسار. وحديد معناها الحديد بالعربية. وكل صفحة في الأسفل تتناول جزءًا واحدًا من التطبيق.',
 ];
